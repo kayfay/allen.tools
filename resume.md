@@ -13,59 +13,55 @@ description: Single-source-of-truth CV for Allen Christopher Tools — Principal
 
 ## Executive Summary
 
-Principal Data Scientist and Agentic Systems Architect with 15+ years of Unix/Linux systems engineering, enterprise data governance, and applied machine learning experience. Specializes in autonomous multi-agent harnesses, quantitative data science enforcing strict Program-Aided Language (PAL) deterministic execution boundaries (`scipy`, `sklearn`, `numpy`, `pandas`), and Specification-Driven Development (EARS specs, 3-tier verification gates, and adversarial maker-checker audits).
+Principal Data Scientist and Agentic Systems Architect with 15+ years in Linux systems engineering, enterprise data governance, and applied ML. Builds autonomous multi-agent harnesses, deterministic Python/PAL pipelines (`scipy`, `sklearn`, `numpy`, `pandas`), and specification-driven systems (EARS specs, 3-tier verification gates, maker-checker audits).
 
 ---
 
 ## Core Competency Triad
 
-- **Autonomous AI Agents & Multi-Agent Systems:** Multi-agent state machine graphs, local model routing (`FreeLLMAPI`), Model Context Protocol (MCP) tool contracts, durable state persistence, FSRS power-law memory decay, rolling SQLite semantic cooldown firewalls, zero-token-waste background telemetry daemons, and adversarial maker-checker verification.
-- **Quantitative Data Science & Deterministic ML (PAL):** Applied econometrics, raw-to-cooked yield depletion modeling, STL time-series forecasting, computer vision segmentation (CIE-LAB quantization, bilateral filtering, Euclidean Distance Transform), NLP, and statistical hypothesis testing offloaded strictly to deterministic Python (`scipy`, `scikit-learn`, `numpy`, `pandas`, SQL).
-- **Specification-Driven Development & Systems Reliability:** EARS-syntax formal specifications, behavioral invariants, 3-tier deterministic sensor gates, centralized `AGENTS.md` blueprints, zero-trust permission boundaries, Debian/Linux administration, C, Python, Bash, Git, Docker sandboxes, AWS/GCP/Azure, Snowflake, Oracle, MSSQL, and Postgres.
+- **Autonomous AI Agents:** State-machine loops, local model routing, MCP tool contracts, FSRS memory decay, SQLite cooldown firewalls, zero-token telemetry daemons, maker-checker audits.
+- **Quantitative DS & Deterministic ML (PAL):** Econometric yield depletion, STL time-series forecasting, CIE-LAB/EDT computer vision, NLP, and hypothesis testing in deterministic Python (`scipy`, `scikit-learn`, `numpy`, `pandas`, SQL).
+- **Spec-Driven Development & Systems:** EARS specifications, behavioral invariants, 3-tier sensor gates, `AGENTS.md` blueprints, Debian/Linux, Python, Bash, Git, Docker, GCP, Snowflake, Oracle, MSSQL, Postgres.
 
 ---
 
-## Production Systems & Architecture Case Studies
+## Production Systems & Case Studies
 
 ### **Commercial Hospitality Operations & POS/COGS Platform** | Confidential Commercial Client
-- Engineered a real-time operational intelligence platform streaming live Clover POS transactions into deterministic Python yield-depletion models tracking 44-52% raw-to-cooked meat shrinkage and trim loss down to ticket portioning.
-- Built automated US Foods MOXE electronic invoice COGS reconciliation and rolling-baseline price-spike anomaly detection.
-- Deployed an autonomous multi-agent Telegram alert loop delivering shift-level interventions directly to floor supervisors.
+- Streamed live Clover POS tickets into deterministic Python yield models tracking 44-52% raw-to-cooked brisket shrinkage and trim loss.
+- Automated US Foods MOXE electronic invoice COGS reconciliation and rolling-baseline price-spike detection.
+- Deployed an autonomous multi-agent Telegram alert loop delivering shift interventions to floor supervisors.
 
-### **OpenJarvis Multi-Agent Telemetry & Persona Harness** | Autonomous Systems Architecture
-- Architected an air-gapped, zero-cost local LLM gateway router (`FreeLLMAPI`) with automatic exponential backoff, jitter, and failover across specialized agent roles.
-- Implemented a rolling 7-day semantic metaphor and issue deduplication firewall in SQLite for the Dr. Cox analytics persona, delegating all math strictly to deterministic Python ML tools.
-- Engineered a 15-minute background telemetry daemon polling operational metrics with zero LLM token spend during nominal states.
+### **OpenJarvis Multi-Agent Telemetry & Persona Harness** | Autonomous Systems
+- Built an air-gapped local LLM gateway router with exponential backoff, jitter, and failover.
+- Implemented a 7-day SQLite semantic cooldown firewall for the Dr. Cox analytics persona with deterministic Python ML tooling.
+- Engineered a 15-minute telemetry daemon consuming zero LLM tokens during nominal operations.
 
 ### **Jessie Colors Sensory-Safe Computer Vision Pipeline** | Android & Python CV
-- Built a native Android graphics app backed by an offline Python v5 facial-attention vectorization engine using bilateral edge filtering and 5x facial-attention CIE-LAB color quantization.
-- Eliminated mobile vector fill seams via crack-free Bezier splines (+0.55px outward normal shift) and computed optimal number badge placement using Euclidean Distance Transform (EDT) Pole of Inaccessibility.
+- Built an offline Python v5 vectorizer using bilateral filtering, 5x facial-attention CIE-LAB quantization, crack-free Bezier splines (+0.55px outward normal shift), and Euclidean Distance Transform (EDT) Pole of Inaccessibility badges.
 
-### **CareerScout Automated Employer Intelligence Engine** | Distributed Data Acquisition
-- Architected a multi-lane job intelligence engine across 140+ enterprise employers featuring automated ATS fingerprinting, reverse-engineered Workday CXS JSON API lanes, and parametric local Firecrawl browser crawls.
+### **CareerScout Automated Employer Intelligence Engine** | Distributed Acquisition
+- Automated ATS fingerprinting across 140+ enterprise employers using reverse-engineered Workday CXS JSON lanes and parametric local Firecrawl crawls.
 
 ---
 
 ## Professional Experience
 
 ### **Principal Consultant, Data Scientist & Systems Architect** | Allen.Tools | 2002 - Present
-- **Data Science & Agentic Systems (2015 - Present):** Deliver bespoke autonomous agent harnesses, econometric depletion models, predictive ML systems (`scikit-learn`, `scipy`, `TensorFlow`), and cloud data pipelines across AWS, GCP, and Azure.
-- **Systems & Infrastructure Engineering (2006 - Present):** Architected and maintained Linux/UNIX servers, firewall/routing topologies, automated encrypted backups, and 99.9%-uptime SMB infrastructure.
+- **Data Science & Agentic Systems (2015 - Present):** Autonomous agent harnesses, econometric depletion models, predictive ML (`scikit-learn`, `scipy`, `TensorFlow`), and GCP data pipelines.
+- **Systems Engineering (2006 - Present):** Linux/UNIX servers, firewall/routing topologies, encrypted backups, and 99.9%-uptime infrastructure.
 
 ### **Data Analyst (Enterprise PII Governance)** | Kemper | 2023
-- Architected automated PII detection workflows and complex regex scanners across production Oracle, MSSQL, Postgres, and Snowflake environments.
-- Orchestrated Informatica compliance scanning pipelines to audit, tag, and remediate regulatory data exposure.
+- Built automated PII regex scanners and Informatica compliance pipelines across Oracle, MSSQL, Postgres, and Snowflake.
 
 ### **IT Automation Intern** | Mercedes-Benz | 2021
-- Engineered Java and Selenium workflow automation eliminating manual data entry defects.
-- Automated multi-department parts routing rules and inventory reporting across SQL, Excel, and Access.
+- Engineered Java/Selenium workflow automation and SQL/Excel/Access parts-routing reports.
 
 ### **Data Scientist (Contract)** | Florida Blue | 2019
-- Led NLP research and clickstream statistical modeling for contact center optimization.
-- Built Python data engineering tools and performed exploratory analysis across SQL and MongoDB environments.
+- Led NLP research and clickstream modeling for contact center optimization across Python, SQL, and MongoDB.
 
 ### **Systems Administrator** | BestBuy | 2014 - 2015
-- Executed infrastructure automation strategies and database administration across manufacturing and non-profit client environments.
+- Executed infrastructure automation and database administration across manufacturing and non-profit environments.
 
 ---
 

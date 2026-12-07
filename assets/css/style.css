@@ -398,20 +398,15 @@ p.lead-paragraph {
   color: var(--accent-rust);
 }
 
-/* ── 3-Pillar Competency Triad ── */
-.triad-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.25rem;
-  margin: 1.6rem 0 2rem;
+/* ── 3-Pillar Competency Triad (Editorial Ledger, Zero Cards) ── */
+.triad-list {
+  margin: 1.4rem 0 2rem;
+  border-top: 1px solid var(--border-hairline);
 }
 
-.triad-card {
-  background: var(--bg-rail);
-  border: 1px solid var(--border-hairline);
-  border-left: 3px solid var(--accent-rust);
-  padding: 1.35rem 1.5rem;
-  border-radius: 2px;
+.triad-item {
+  padding: 1.35rem 0;
+  border-bottom: 1px solid var(--border-hairline);
 }
 
 .triad-pillar-num {
@@ -421,21 +416,21 @@ p.lead-paragraph {
   letter-spacing: 0.1em;
   color: var(--accent-rust);
   display: block;
-  margin-bottom: 0.3rem;
+  margin-bottom: 0.25rem;
 }
 
-.triad-card h3 {
+.triad-item h3 {
   font-family: 'Newsreader', Georgia, serif;
-  font-size: 1.28rem;
+  font-size: 1.3rem;
   font-weight: 600;
-  margin: 0 0 0.55rem;
+  margin: 0 0 0.45rem;
   color: var(--text-ink);
 }
 
-.triad-card p {
+.triad-item p {
   font-size: 0.98rem;
   line-height: 1.58;
-  margin-bottom: 0.7rem;
+  margin-bottom: 0.55rem;
 }
 
 .triad-stack {

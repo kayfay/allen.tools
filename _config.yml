@@ -32,4 +32,5 @@ exclude:
   - eslint.config.js
   - generate_resume.py
   - read_resume_source.py
+  - preview.py
   - "New Bitmap image.bmp"

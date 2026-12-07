@@ -9,16 +9,16 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
   <h2 class="chapter-title">Principal Data Scientist &amp; Agentic Systems Architect</h2>
 
   <p class="lead-paragraph">
-    Principal Data Scientist &amp; Agentic Systems Architect specializing in <strong>autonomous agent harnesses</strong>, <strong>deterministic machine learning (PAL)</strong>, and <strong>specification-driven development</strong>.
+    Architecting <strong>autonomous agent harnesses</strong>, <strong>deterministic ML pipelines (PAL)</strong>, and <strong>specification-driven systems</strong> built for real-world operations.
   </p>
 
   <blockquote class="thesis-quote">
-    &ldquo;Language models are probabilistic reasoning engines, not calculators or unguarded runtimes. Reliable production AI enforces a strict Program-Aided Language boundary: LLMs plan, route, and synthesize while deterministic Python, SQL, and formal verification gates own every number, state transition, and operational action.&rdquo;
-    <cite>&mdash; Allen Christopher Tools, Systems Architecture Philosophy</cite>
+    &ldquo;LLMs plan, route, and synthesize; deterministic Python, SQL, and verification gates own every number, state transition, and operational action.&rdquo;
+    <cite>&mdash; Allen Christopher Tools</cite>
   </blockquote>
 
   <p>
-    Across 15+ years of Unix/Linux systems engineering, enterprise data governance, and applied machine learning, I design autonomous multi-agent loops and quantitative pipelines that survive messy physical operations—where networks drop, vendor invoices drift, perishable inventories shrink by half, and unverified software silently bleeds margin.
+    15+ years across Linux systems engineering, enterprise data governance, and applied ML—shipping resilient autonomous loops and quantitative engines built for high-variance physical operations.
   </p>
 
   <div class="cta-bar">
@@ -33,53 +33,45 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
   <span class="chapter-eyebrow">02 / Core Competency Triad</span>
   <h2 class="chapter-title">Three Pillars of Production Intelligence</h2>
 
-  <p>
-    Modern AI engineering fails when agentic orchestration, statistical rigor, and software reliability are treated as separate silos. My architecture practice integrates all three into a single verifiable engineering loop.
-  </p>
-
-  <div class="triad-grid">
-    <article class="triad-card">
+  <div class="triad-list">
+    <div class="triad-item">
       <span class="triad-pillar-num">Pillar I &bull; Orchestration &amp; Runtime Harnesses</span>
       <h3>Autonomous AI Agents &amp; Multi-Agent Systems</h3>
       <p>
-        Designing hardened multi-agent state machines with local model routing (<code>FreeLLMAPI</code>), Model Context Protocol (MCP) tool contracts, durable externalized state, FSRS power-law memory decay modeling, rolling SQLite semantic cooldown firewalls, zero-token-waste background telemetry daemons, and independent adversarial maker-checker verification.
+        Multi-agent state machines with local model routing, MCP tool contracts, FSRS memory decay, SQLite cooldown firewalls, zero-token telemetry daemons, and maker-checker verification.
       </p>
       <div class="triad-stack">
-        MCP &bull; Multi-Agent State Graphs &bull; FreeLLMAPI &bull; FSRS Decay &bull; SQLite State &bull; Backoff/Jitter Routing &bull; Zero-Token Telemetry Daemons
+        MCP &bull; State Graphs &bull; Local Model Router &bull; FSRS Decay &bull; SQLite State &bull; Backoff/Jitter Routing &bull; 0-Token Daemons
       </div>
-    </article>
+    </div>
 
-    <article class="triad-card">
+    <div class="triad-item">
       <span class="triad-pillar-num">Pillar II &bull; Statistical Rigor &amp; PAL Boundaries</span>
       <h3>Quantitative Data Science &amp; Deterministic ML (PAL)</h3>
       <p>
-        Applied econometrics, raw-to-cooked yield depletion modeling, time-series decomposition and forecasting (STL), computer vision segmentation (CIE-LAB quantization, bilateral filtering, Euclidean Distance Transform), and statistical hypothesis testing—strictly offloaded to deterministic Python scientific execution rather than probabilistic LLM arithmetic.
+        Econometric yield depletion, STL time-series forecasting, CIE-LAB/EDT computer vision, and hypothesis testing—strictly offloaded to deterministic Python rather than probabilistic LLM math.
       </p>
       <div class="triad-stack">
-        Python &bull; scipy &bull; scikit-learn &bull; numpy &bull; pandas &bull; OpenCV / CIE-LAB / EDT &bull; Econometric Depletion &bull; SQL / Snowflake / Postgres
+        Python &bull; scipy &bull; scikit-learn &bull; numpy &bull; pandas &bull; CIE-LAB / EDT &bull; SQL / Snowflake / Postgres
       </div>
-    </article>
+    </div>
 
-    <article class="triad-card">
+    <div class="triad-item">
       <span class="triad-pillar-num">Pillar III &bull; Verification &amp; Systems Discipline</span>
       <h3>Specification-Driven Development (SDD) &amp; Reliability</h3>
       <p>
-        Replacing prompt-and-pray workflows with formal EARS-syntax specifications, explicit behavioral invariants, 3-tier deterministic sensor gates (linters, compilers, privacy assertions, parity verifiers), centralized <code>AGENTS.md</code> standing blueprints, zero-trust permission boundaries, and battle-tested Debian/Linux runtime administration.
+        Formal EARS specifications, behavioral invariants, 3-tier deterministic sensor gates, centralized <code>AGENTS.md</code> blueprints, zero-trust boundaries, and Debian/Linux operations.
       </p>
       <div class="triad-stack">
-        EARS Specs &bull; 3-Tier Test Gates &bull; AGENTS.md &bull; Maker-Checker Audits &bull; Debian/Linux &bull; C / Bash / Git &bull; Docker Sandboxes
+        EARS Specs &bull; 3-Tier Test Gates &bull; AGENTS.md &bull; Maker-Checker Audits &bull; Debian/Linux &bull; Python / Bash / Git &bull; Docker
       </div>
-    </article>
+    </div>
   </div>
 </section>
 
 <section id="case-studies" class="chapter">
   <span class="chapter-eyebrow">03 / Production Systems &amp; Case Studies</span>
   <h2 class="chapter-title">Evidence-Grounded Architecture in Production</h2>
-
-  <p>
-    Selected production systems engineered end-to-end—spanning physical hospitality operations, zero-cost agentic telemetry, sensory-safe computer vision, and distributed employer intelligence. Expand any blueprint below to inspect the system topology and deterministic boundaries.
-  </p>
 
   <!-- Case Study 3.1 -->
   <article class="case-study" id="case-hospitality">
@@ -93,14 +85,10 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
       <span class="metric-chip">Autonomous Telegram Alerts</span>
     </div>
 
-    <p>
-      Commercial smokehouse kitchens operate on razor-thin margins where raw wholesale proteins lose 44% to 52% of their weight across trimming and 14-hour smoke cycles. Off-the-shelf restaurant SaaS assumes static 1:1 recipe ratios, blinding operators to true cooked-yield variance and silent supplier price creep.
-    </p>
-
     <ul class="editorial-list">
-      <li><strong>Real-Time POS &amp; Yield Depletion Engine:</strong> Streams live Clover POS register tickets into a deterministic Python econometric model mapping raw butcher weights through multi-stage smoke yield curves down to plated portioning—isolating trim loss, smoke shrinkage, and unexplained floor variance.</li>
-      <li><strong>Automated Invoice COGS &amp; Anomaly Detection:</strong> Ingests US Foods MOXE electronic billing feeds to reconcile line-item unit costs against rolling baselines, flagging supplier price spikes automatically before margin erodes.</li>
-      <li><strong>Autonomous Supervisor Alert Loop:</strong> Deploys a multi-agent Telegram alert loop that surfaces actionable shift-level interventions (yield drift, invoice anomalies, stockout risk) directly to floor supervisors without dashboard friction.</li>
+      <li><strong>Yield Depletion Engine:</strong> Streams live Clover POS tickets into deterministic Python models tracking 44–52% raw-to-cooked brisket shrinkage, trim loss, and plated variance.</li>
+      <li><strong>Invoice COGS Reconciliation:</strong> Parses US Foods MOXE electronic billing feeds to flag supplier price spikes against rolling baselines.</li>
+      <li><strong>Supervisor Alert Loop:</strong> Multi-agent Telegram loop dispatches concise shift interventions directly to floor supervisors.</li>
     </ul>
 
     <details class="arch-diagram">
@@ -125,7 +113,7 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
                          v
 +-------------------------------------------------+
 |   Autonomous Multi-Agent Telegram Alert Loop    |
-|   -> Concise Shift Interventions to Supervisors |
+|   -&gt; Concise Shift Interventions to Supervisors |
 +-------------------------------------------------+</code></pre>
     </details>
   </article>
@@ -139,17 +127,13 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
       <span class="metric-chip">0 LLM Tokens Nominal State</span>
       <span class="metric-chip">15-Min Telemetry Daemon</span>
       <span class="metric-chip">7-Day SQLite Cooldown Firewall</span>
-      <span class="metric-chip">FreeLLMAPI Air-Gapped Router</span>
+      <span class="metric-chip">Air-Gapped Local Router</span>
     </div>
 
-    <p>
-      Always-on agent loops routinely burn through API budgets polling nominal states and spamming operators with repetitive alerts. OpenJarvis separates deterministic monitoring from LLM reasoning so inference fires strictly when operational thresholds breach.
-    </p>
-
     <ul class="editorial-list">
-      <li><strong>Zero-Cost Gateway Routing (<code>FreeLLMAPI</code>):</strong> Air-gapped local LLM gateway routing specialized agent roles across free-tier and local endpoints with exponential backoff, jitter, and automatic failover.</li>
-      <li><strong>Semantic Anti-Repetition Firewall:</strong> Powers the <em>Dr. Cox</em> analytics persona with a rolling 7-day metaphor and issue deduplication table in SQLite, preventing alert fatigue while delegating all quantitative calculations strictly to deterministic Python ML tools.</li>
-      <li><strong>Zero-Token-Waste Background Daemon:</strong> A scheduled 15-minute telemetry daemon polls POS and operational metrics in pure Python/SQL, consuming zero LLM tokens during nominal operations and waking the agent loop only on verified anomalies.</li>
+      <li><strong>Zero-Cost Routing:</strong> Air-gapped local LLM gateway routing agent roles across local and free-tier endpoints with exponential backoff, jitter, and failover.</li>
+      <li><strong>Anti-Repetition Firewall:</strong> Powers the <em>Dr. Cox</em> analytics persona with a rolling 7-day SQLite metaphor/issue cooldown while delegating all math to deterministic Python ML tools.</li>
+      <li><strong>Zero-Token Telemetry Daemon:</strong> 15-minute Python/SQL daemon polls operational metrics with zero LLM spend during nominal states, waking agents only on threshold breaches.</li>
     </ul>
 
     <details class="arch-diagram">
@@ -168,7 +152,7 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
                                       (scipy / pandas / anomaly)
                                                       |
                                                       v
-                                      [FreeLLMAPI Model Router]
+                                      [Air-Gapped Model Router]
                                       (backoff + jitter + failover)
                                                       |
                                                       v
@@ -189,14 +173,10 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
       <span class="metric-chip">EDT Pole of Inaccessibility</span>
     </div>
 
-    <p>
-      Built a native Android sensory-safe paint-by-number application backed by an offline Python v5 computer vision vectorization engine—replacing brittle raster flood-fills with mathematically crack-free vector geometry tuned for human perceptual salience.
-    </p>
-
     <ul class="editorial-list">
-      <li><strong>Perceptual Color Quantization:</strong> Applies edge-preserving bilateral filtering followed by 5&times; facial-attention weighted clustering in perceptual CIE-LAB color space so portraits preserve expression without visual clutter.</li>
-      <li><strong>Crack-Free Bezier Vectorization:</strong> Extracts closed region contours and shifts adjacent Bezier splines outward along surface normals by <code>+0.55px</code>, eliminating anti-aliasing hairline seams between neighboring fills on high-DPI mobile screens.</li>
-      <li><strong>Optimal Badge Placement:</strong> Computes each region's Pole of Inaccessibility via Euclidean Distance Transform (EDT) to anchor region numbers at the maximum-inscribed interior point rather than naive bounding-box centroids.</li>
+      <li><strong>Perceptual Quantization:</strong> Bilateral edge-preserving filtering + 5&times; facial-attention CIE-LAB clustering preserves portrait expression without visual clutter.</li>
+      <li><strong>Crack-Free Vectorization:</strong> Shifts closed Bezier splines outward by <code>+0.55px</code> along surface normals to eliminate anti-aliasing fill seams on Android screens.</li>
+      <li><strong>Optimal Badge Placement:</strong> Euclidean Distance Transform (EDT) Pole of Inaccessibility anchors region numbers at maximum-inscribed interior points.</li>
     </ul>
 
     <details class="arch-diagram">
@@ -217,7 +197,7 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
       v                               v
 [Bezier Spline Fit]         [Euclidean Distance Transform]
 (+0.55px Outward Normal     (Pole of Inaccessibility
- Shift -> Crack-Free)        -> Optimal Number Badge XY)
+ Shift -&gt; Crack-Free)        -&gt; Optimal Number Badge XY)
       |                               |
       +---------------+---------------+
                       v
@@ -237,13 +217,9 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
       <span class="metric-chip">Automated ATS Fingerprinting</span>
     </div>
 
-    <p>
-      Enterprise job boards hide structured compensation and role data behind fragmented Applicant Tracking Systems (ATS) and JavaScript-heavy career portals. CareerScout automates high-yield structured acquisition across 140+ target employers without brittle scrapers.
-    </p>
-
     <ul class="editorial-list">
-      <li><strong>Multi-Lane Acquisition Architecture:</strong> Automatically fingerprints each employer's ATS platform and dispatches to the highest-yield lane—hitting reverse-engineered Workday CXS JSON API endpoints directly whenever available, and falling back to parametric local Firecrawl headless browser crawls for bespoke portals.</li>
-      <li><strong>Deterministic Normalization &amp; Deduplication:</strong> Parses heterogeneous payloads into a unified local schema with idempotent job-ID hashing, delta change tracking, and structured role-fit filtering.</li>
+      <li><strong>Multi-Lane Acquisition:</strong> Fingerprints ATS platforms across 140+ enterprise employers—hitting reverse-engineered Workday CXS JSON endpoints directly and falling back to parametric local Firecrawl crawls.</li>
+      <li><strong>Idempotent Normalization:</strong> Standardizes heterogeneous payloads with job-ID hashing, delta tracking, and structured role-fit filtering.</li>
     </ul>
 
     <details class="arch-diagram">
@@ -271,10 +247,10 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
 
 <section id="history" class="chapter">
   <span class="chapter-eyebrow">04 / Foundational Systems History (15+ Years)</span>
-  <h2 class="chapter-title">Battle-Tested Systems &amp; Enterprise Data Roots</h2>
+  <h2 class="chapter-title">Systems &amp; Enterprise Data Roots</h2>
 
   <p>
-    Reliable agentic and data architectures rest on 15+ years of hands-on Unix/Linux systems administration, network operations, enterprise PII governance, and software engineering (Debian, C, Python, Shell scripting, Git, Docker sandboxes).
+    15+ years of Debian/Linux administration, network operations, enterprise PII governance, and software engineering (Python, Bash, Git, Docker).
   </p>
 
   <div class="trajectory-item">
@@ -284,8 +260,8 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
     </div>
     <div class="trajectory-org">Allen.Tools &bull; Tampa &amp; Jacksonville, FL</div>
     <p class="trajectory-desc">
-      <strong>Data Science &amp; Agentic Architecture (2015&ndash;Present):</strong> Partner with commercial clients to architect autonomous multi-agent harnesses, econometric depletion models, predictive ML pipelines (<code>scikit-learn</code>, <code>scipy</code>, <code>TensorFlow</code>), and cloud data infrastructure across AWS, GCP, and Azure.<br>
-      <strong>Systems &amp; Infrastructure Engineering (2006&ndash;Present):</strong> Designed and operated Linux/UNIX servers, firewall/routing topologies, automated encrypted backups, and 99.9%-uptime SMB infrastructure.
+      <strong>Data Science &amp; Agentic Systems (2015&ndash;Present):</strong> Autonomous agent harnesses, econometric depletion models, predictive ML (<code>scikit-learn</code>, <code>scipy</code>, <code>TensorFlow</code>), and GCP data pipelines.<br>
+      <strong>Systems Engineering (2006&ndash;Present):</strong> Linux/UNIX servers, firewall/routing topologies, encrypted backups, and 99.9%-uptime infrastructure.
     </p>
   </div>
 
@@ -296,7 +272,7 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
     </div>
     <div class="trajectory-org">Kemper &bull; Jacksonville, FL</div>
     <p class="trajectory-desc">
-      Architected automated Personally Identifiable Information (PII) detection workflows and high-precision regular expression scanners across production Oracle, MSSQL, Postgres, and Snowflake data lakes. Orchestrated Informatica compliance pipelines to audit, tag, and remediate regulatory exposure.
+      Built automated PII regex scanners and Informatica compliance pipelines across production Oracle, MSSQL, Postgres, and Snowflake data lakes.
     </p>
   </div>
 
@@ -307,7 +283,7 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
     </div>
     <div class="trajectory-org">Mercedes-Benz &bull; Jacksonville, FL</div>
     <p class="trajectory-desc">
-      Engineered Java and Selenium automation pipelines streamlining enterprise web workflows and eliminating manual entry defects. Automated multi-department parts routing rules and inventory reporting across SQL, Excel, and Access.
+      Engineered Java/Selenium workflow automation and SQL/Excel/Access parts-routing reports, eliminating manual data-entry defects.
     </p>
   </div>
 
@@ -318,7 +294,7 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
     </div>
     <div class="trajectory-org">Florida Blue &bull; Jacksonville, FL</div>
     <p class="trajectory-desc">
-      Led Natural Language Processing (NLP) research and clickstream modeling for contact center optimization, building reliable Python data tooling and conducting exploratory analysis across SQL and MongoDB environments to quantify advocate workflow friction.
+      Led NLP research and clickstream modeling for contact center optimization across Python, SQL, and MongoDB.
     </p>
   </div>
 
@@ -329,14 +305,14 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
     </div>
     <div class="trajectory-org">BestBuy &bull; Infrastructure Operations</div>
     <p class="trajectory-desc">
-      Executed mid-to-long-term automation strategies and database administration across manufacturing and non-profit client environments, strengthening infrastructure resilience and data integrity.
+      Executed infrastructure automation and database administration across manufacturing and non-profit client environments.
     </p>
   </div>
 
   <h3 class="section-heading">Education</h3>
   <ul class="editorial-list">
-    <li><strong>Master of Applied Business Analytics</strong> &mdash; Jacksonville University (2022). Focus: Machine Learning, Deep Learning, Natural Language Processing (NLP), Statistical Modeling, Multivariate Regression &amp; Clustering.</li>
-    <li><strong>Bachelor of Science in Information Studies (Data Science &amp; Analytics)</strong> &mdash; University of South Florida (2018). Dean&rsquo;s List of Scholars; Bernard Osher Lifelong Learning Scholarship Recipient.</li>
+    <li><strong>Master of Applied Business Analytics</strong> &mdash; Jacksonville University (2022)</li>
+    <li><strong>BS in Information Studies (Data Science &amp; Analytics)</strong> &mdash; University of South Florida (2018; Dean&rsquo;s List, Bernard Osher Scholar)</li>
   </ul>
 </section>
 
@@ -344,14 +320,10 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
   <span class="chapter-eyebrow">05 / Downloadable CV &amp; Direct Dialogue</span>
   <h2 class="chapter-title">Principal Roles &amp; Agentic Architecture Advisory</h2>
 
-  <p class="lead-paragraph">
-    Available for Principal Data Scientist, Agentic Systems Architect, and Lead AI/ML Engineering roles—as well as focused technical advisory on multi-agent harnesses, PAL deterministic pipelines, and specification-driven delivery.
-  </p>
-
   <div class="signoff-box">
     <h3>Start a Direct Engineering Conversation</h3>
     <p>
-      No recruiter gatekeeping or slide-deck theater. Reach out directly by email, inspect code on GitHub, or download the single-source CV in PDF or plain-text ATS format.
+      Open for Principal Data Scientist, Agentic Systems Architect, and Lead AI/ML Engineering roles or focused technical advisory.
     </p>
     <div class="signoff-actions">
       <button type="button" class="btn-editorial" data-copy-email="mr@allen.tools">Copy Email: mr@allen.tools</button>

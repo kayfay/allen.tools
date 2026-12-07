@@ -31,7 +31,6 @@ REQUIRED_PARITY_TOKENS = [
     "github.com/kayfay",
     "Principal Data Scientist",
     "Agentic Systems Architect",
-    "FreeLLMAPI",
     "FSRS",
     "PAL",
     "EARS",
