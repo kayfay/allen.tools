@@ -1,0 +1,73 @@
+{
+  "contract": {
+    "goal": "reposition allen.tools around Data Science, AI Agents, and Spec-Driven Design with strict privacy protection",
+    "stack": "Jekyll + GitHub Pages (Warm Editorial theme) + Zero-Dependency Python Generator Scripts",
+    "target_roles": [
+      "Principal Data Scientist",
+      "Agentic Systems Architect",
+      "Lead AI/ML Engineer"
+    ],
+    "primary_cta": "Direct email (mr@allen.tools with copy-to-clipboard) + Downloadable CV (PDF/TXT) + GitHub (@kayfay), framed around Principal DS / Agentic Architecture roles & advisory",
+    "architecture_diagrams": "Collapsible <details> blocks with crisp ASCII system diagrams embedded in each case study",
+    "privacy_rule": "Strictly zero mention of private restaurant or brand names; describe solely as Commercial Hospitality & Smokehouse POS/COGS Platform (Confidential Commercial Client)",
+    "core_sections": [
+      "Executive Positioning & AI Agent Philosophy",
+      "Core Competencies: AI Agents, Data Science, Spec-Driven Engineering",
+      "Production Systems & Architecture Case Studies",
+      "Foundational Systems History (15+ Years)",
+      "Downloadable CV & Contact CTA"
+    ],
+    "done_when": [
+      "Jekyll structure & YAML front matter valid (Tier 1)",
+      "Privacy grep gate exits 0 with zero leaks (Tier 1)",
+      "generate_resume.py exits 0 and emits PDF + TXT (Tier 2)",
+      "read_resume_source.py parity check exits 0 (Tier 2)",
+      "Mobile 390px zero-overflow layout verified (Tier 2)",
+      "Critic subagent rating >= 9.5/10"
+    ]
+  },
+  "stories": [
+    {
+      "id": "S1",
+      "title": "Jekyll Root Architecture & Warm Editorial Layout",
+      "files": ["_config.yml", "_layouts/default.html", "assets/css/style.css"],
+      "acceptance": "GitHub Pages Jekyll config, sticky-rail Warm Editorial layout, responsive 390px-4K CSS, <details> ASCII diagram styling, copy-to-clipboard email button.",
+      "passes": true
+    },
+    {
+      "id": "S2",
+      "title": "Executive Positioning & 3-Pillar Competency Triad",
+      "files": ["index.md", "resume.md"],
+      "acceptance": "Principal DS & Agentic Systems Architect headline, operating philosophy, and 3-pillar matrix (AI Agents, Quantitative DS/PAL, Spec-Driven Engineering).",
+      "passes": true
+    },
+    {
+      "id": "S3",
+      "title": "Sanitized Production Case Studies with Expandable ASCII Diagrams",
+      "files": ["index.md", "resume.md"],
+      "acceptance": "4 evidence-grounded case studies (Commercial Hospitality POS/COGS, OpenJarvis/FreeLLMAPI, Jessie Colors Vision, CareerScout) with collapsible <details> ASCII diagrams and zero client brand leaks.",
+      "passes": true
+    },
+    {
+      "id": "S4",
+      "title": "Foundational Systems History (15+ Years) & Education",
+      "files": ["index.md", "resume.md"],
+      "acceptance": "Chronological career history (Allen.Tools, Kemper, Mercedes-Benz, Florida Blue, BestBuy) and MS/BS degrees framed as systems foundation.",
+      "passes": true
+    },
+    {
+      "id": "S5",
+      "title": "Single-Source Resume Compiler & Parity Verification",
+      "files": ["generate_resume.py", "read_resume_source.py", "assets/downloads/Allen_Tools_Resume.pdf", "assets/downloads/Allen_Tools_Resume.txt"],
+      "acceptance": "Zero-dependency Python script compiles resume.md to clean PDF and TXT, runs built-in privacy check, and verifies factual parity with index.md.",
+      "passes": true
+    },
+    {
+      "id": "S6",
+      "title": "Deterministic Testing Gates & Adversarial Critic Sign-Off",
+      "files": [".loop/log.md"],
+      "acceptance": "All Tier 1/2 tests pass with printed output and adversarial Critic rates portfolio >= 9.5/10.",
+      "passes": true
+    }
+  ]
+}

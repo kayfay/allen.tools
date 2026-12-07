@@ -1,0 +1,35 @@
+title: "Allen Christopher Tools — Principal Data Scientist & Agentic Systems Architect"
+description: "Principal Data Scientist, Autonomous Agentic Systems Architect, and Specification-Driven Engineering Lead."
+url: "https://allen.tools"
+baseurl: ""
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+exclude:
+  - backups/
+  - legacy-jekyll/
+  - .loop/
+  - node_modules/
+  - src/
+  - dist/
+  - public/
+  - SDD.md
+  - SPEC.md
+  - DESIGN.md
+  - PLAN.md
+  - AGENTS.md
+  - README.md
+  - package.json
+  - package-lock.json
+  - tsconfig.json
+  - tsconfig.app.json
+  - tsconfig.node.json
+  - vite.config.ts
+  - tailwind.config.js
+  - postcss.config.js
+  - eslint.config.js
+  - generate_resume.py
+  - read_resume_source.py
+  - "New Bitmap image.bmp"

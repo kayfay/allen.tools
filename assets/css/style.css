@@ -1,0 +1,754 @@
+:root {
+  --bg-paper: #FBF9F5;
+  --bg-rail: #F3EFE7;
+  --text-ink: #1B1A19;
+  --text-secondary: #5D5953;
+  --border-hairline: #DFD8CC;
+  --accent-rust: #943820;
+  --code-bg: #EAE5DB;
+  --sidebar-width: 290px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-paper);
+}
+
+body {
+  background-color: var(--bg-paper);
+  color: var(--text-ink);
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 19px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* ── Main Layout Container ── */
+.dossier-wrapper {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 3rem 2rem 6rem;
+  display: grid;
+  grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+  column-gap: 4.5rem;
+  row-gap: 3rem;
+}
+
+/* ── Sticky Left Rail ── */
+.sidebar {
+  position: sticky;
+  top: 3rem;
+  align-self: start;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.85rem;
+  border-right: 1px solid var(--border-hairline);
+  padding-right: 2.5rem;
+}
+
+.brand-block {
+  margin-bottom: 2rem;
+}
+
+.brand-home-link {
+  text-decoration: none;
+  color: inherit;
+  display: inline-block;
+}
+
+.avatar-wrapper {
+  width: 72px;
+  height: 72px;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 1.15rem;
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-rail);
+}
+
+.avatar-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.identity-name {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 1.48rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--text-ink);
+  margin-bottom: 0.35rem;
+}
+
+.identity-tagline {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-rust);
+  line-height: 1.45;
+}
+
+.sidebar-nav {
+  margin: 1.9rem 0;
+  border-top: 1px solid var(--border-hairline);
+  padding-top: 1.4rem;
+}
+
+.sidebar-nav h4,
+.contact-block h4 {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-secondary);
+  margin-bottom: 0.8rem;
+}
+
+.contact-block h4.sub-heading {
+  margin-top: 1.25rem;
+}
+
+.sidebar-nav ul {
+  list-style: none;
+}
+
+.sidebar-nav li {
+  margin-bottom: 0.55rem;
+}
+
+.sidebar-nav a {
+  color: var(--text-ink);
+  text-decoration: none;
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  transition: color 0.15s ease;
+  font-size: 0.84rem;
+}
+
+.sidebar-nav a span.nav-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  color: var(--accent-rust);
+}
+
+.sidebar-nav a:hover {
+  color: var(--accent-rust);
+}
+
+.contact-block {
+  border-top: 1px solid var(--border-hairline);
+  padding-top: 1.4rem;
+  margin-top: 1.4rem;
+}
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.contact-links a {
+  display: inline-block;
+  color: var(--text-ink);
+  text-decoration: none;
+  font-size: 0.82rem;
+  border-bottom: 1px solid transparent;
+  width: fit-content;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.contact-links a:hover {
+  color: var(--accent-rust);
+  border-bottom-color: var(--accent-rust);
+}
+
+.copy-email-inline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  width: 100%;
+  background: var(--bg-rail);
+  border: 1px solid var(--border-hairline);
+  border-radius: 2px;
+  padding: 0.4rem 0.6rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.76rem;
+  color: var(--text-ink);
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.copy-email-inline:hover,
+.copy-email-inline.is-copied {
+  border-color: var(--accent-rust);
+}
+
+.copy-email-inline .copy-tag {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-rust);
+}
+
+.cv-download-row {
+  display: flex;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.cv-pill {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--text-ink);
+  background: var(--bg-rail);
+  border: 1px solid var(--border-hairline);
+  padding: 0.28rem 0.6rem;
+  border-radius: 2px;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.cv-pill:hover {
+  background: var(--text-ink);
+  color: var(--bg-paper);
+  border-color: var(--text-ink);
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 1.35rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  color: var(--text-secondary);
+  background: var(--bg-rail);
+  padding: 0.35rem 0.65rem;
+  border-radius: 3px;
+  border: 1px solid var(--border-hairline);
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #2E7D32;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+/* ── Editorial Right Column ── */
+.dossier-content {
+  max-width: 740px;
+  min-width: 0;
+}
+
+.chapter {
+  margin-bottom: 4.2rem;
+  padding-top: 0.5rem;
+}
+
+.chapter:not(:first-child) {
+  border-top: 1px solid var(--border-hairline);
+  padding-top: 3.2rem;
+}
+
+.chapter-eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-rust);
+  margin-bottom: 0.55rem;
+  display: block;
+}
+
+.dossier-content h1,
+h2.chapter-title {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 2.15rem;
+  font-weight: 600;
+  line-height: 1.22;
+  letter-spacing: -0.025em;
+  color: var(--text-ink);
+  margin-bottom: 1.4rem;
+}
+
+.dossier-content h2:not(.chapter-title) {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 1.55rem;
+  font-weight: 600;
+  line-height: 1.28;
+  color: var(--text-ink);
+  margin: 2.2rem 0 0.85rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.dossier-content h3,
+h3.section-heading {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 1.38rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--text-ink);
+  margin: 1.8rem 0 0.7rem;
+}
+
+p {
+  margin-bottom: 1.3rem;
+  color: var(--text-ink);
+}
+
+p.lead-paragraph {
+  font-size: 1.2rem;
+  line-height: 1.62;
+  color: #111;
+}
+
+/* ── Manifesto Pull Quote ── */
+.thesis-quote {
+  margin: 2rem 0;
+  padding: 0;
+  border: none;
+  font-size: 1.22rem;
+  line-height: 1.58;
+  font-style: italic;
+  color: var(--text-ink);
+  letter-spacing: -0.01em;
+}
+
+.thesis-quote cite {
+  display: block;
+  margin-top: 0.65rem;
+  font-style: normal;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-secondary);
+}
+
+/* ── CTA Action Bars ── */
+.cta-bar,
+.signoff-actions {
+  display: flex;
+  gap: 0.85rem;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.btn-editorial,
+.btn-editorial-secondary {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.62rem 1.1rem;
+  text-decoration: none;
+  border-radius: 2px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: all 0.15s ease;
+  line-height: 1.2;
+}
+
+.btn-editorial {
+  background: var(--text-ink);
+  color: var(--bg-paper);
+  border: 1px solid var(--text-ink);
+}
+
+.btn-editorial:hover,
+.btn-editorial.is-copied {
+  background: var(--accent-rust);
+  border-color: var(--accent-rust);
+  color: var(--bg-paper);
+}
+
+.btn-editorial-secondary {
+  background: transparent;
+  border: 1px solid var(--text-ink);
+  color: var(--text-ink);
+  font-weight: 500;
+}
+
+.btn-editorial-secondary:hover {
+  border-color: var(--accent-rust);
+  color: var(--accent-rust);
+}
+
+/* ── 3-Pillar Competency Triad ── */
+.triad-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin: 1.6rem 0 2rem;
+}
+
+.triad-card {
+  background: var(--bg-rail);
+  border: 1px solid var(--border-hairline);
+  border-left: 3px solid var(--accent-rust);
+  padding: 1.35rem 1.5rem;
+  border-radius: 2px;
+}
+
+.triad-pillar-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent-rust);
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+.triad-card h3 {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 1.28rem;
+  font-weight: 600;
+  margin: 0 0 0.55rem;
+  color: var(--text-ink);
+}
+
+.triad-card p {
+  font-size: 0.98rem;
+  line-height: 1.58;
+  margin-bottom: 0.7rem;
+}
+
+.triad-stack {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+/* ── Editorial Lists ── */
+.editorial-list,
+.dossier-content ul {
+  list-style: none;
+  margin: 1rem 0 1.6rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.editorial-list li,
+.dossier-content ul li {
+  position: relative;
+  padding-left: 1.3rem;
+  font-size: 1.02rem;
+  line-height: 1.62;
+  color: var(--text-ink);
+}
+
+.editorial-list li::before,
+.dossier-content ul li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--accent-rust);
+  font-weight: 600;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+}
+
+/* ── Production Case Studies ── */
+.case-study {
+  padding: 1.8rem 0;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.case-study:first-of-type {
+  margin-top: 1.4rem;
+}
+
+.case-meta {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-rust);
+  margin-bottom: 0.35rem;
+  display: block;
+}
+
+.case-study h3 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-size: 1.45rem;
+}
+
+.metric-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.8rem 0 1.15rem;
+}
+
+.metric-chip {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  background: var(--code-bg);
+  color: var(--text-ink);
+  padding: 0.25rem 0.55rem;
+  border-radius: 2px;
+  border: 1px solid var(--border-hairline);
+}
+
+/* ── Collapsible <details> ASCII Architecture Diagrams ── */
+details.arch-diagram {
+  margin: 1.25rem 0 0.5rem;
+  border: 1px solid var(--border-hairline);
+  border-radius: 2px;
+  background: var(--bg-rail);
+  overflow: hidden;
+}
+
+details.arch-diagram summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 0.72rem 1rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--text-ink);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  user-select: none;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+details.arch-diagram summary::-webkit-details-marker {
+  display: none;
+}
+
+details.arch-diagram summary::after {
+  content: "+ Expand";
+  font-size: 0.7rem;
+  color: var(--accent-rust);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  flex-shrink: 0;
+}
+
+details.arch-diagram[open] summary::after {
+  content: "− Collapse";
+}
+
+details.arch-diagram summary:hover {
+  color: var(--accent-rust);
+}
+
+details.arch-diagram[open] summary {
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+details.arch-diagram pre {
+  margin: 0;
+  padding: 1.1rem 1.15rem;
+  background: var(--code-bg);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  max-width: 100%;
+}
+
+details.arch-diagram pre code {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-size: 0.74rem;
+  line-height: 1.48;
+  background: transparent;
+  padding: 0;
+  color: var(--text-ink);
+  white-space: pre;
+  display: block;
+}
+
+/* ── Trajectory / Career History Ledger ── */
+.trajectory-item {
+  padding: 1.45rem 0;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.trajectory-item:first-of-type {
+  border-top: 1px solid var(--border-hairline);
+}
+
+.trajectory-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.35rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.trajectory-role {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 1.26rem;
+  font-weight: 600;
+  color: var(--text-ink);
+}
+
+.trajectory-meta {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+}
+
+.trajectory-org {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent-rust);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.55rem;
+}
+
+.trajectory-desc {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-ink);
+  margin-bottom: 0;
+}
+
+/* ── Inline Code & Editorial Links ── */
+code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.82em;
+  background: var(--code-bg);
+  padding: 0.14em 0.35em;
+  border-radius: 2px;
+  color: var(--text-ink);
+}
+
+a {
+  color: var(--accent-rust);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.15s ease;
+}
+
+a:hover {
+  color: var(--text-ink);
+}
+
+.sidebar a,
+.btn-editorial,
+.btn-editorial-secondary,
+.cv-pill {
+  text-decoration: none;
+}
+
+/* ── Signoff CTA Box ── */
+.signoff-box {
+  background-color: var(--bg-rail);
+  border: 1px solid var(--border-hairline);
+  padding: 2rem;
+  margin-top: 1.6rem;
+  border-radius: 2px;
+}
+
+.signoff-box h3 {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 1.55rem;
+  font-weight: 600;
+  margin: 0 0 0.7rem;
+  color: var(--text-ink);
+}
+
+/* ── Responsive Mobile Rules (390px–860px) ── */
+@media (max-width: 860px) {
+  body {
+    font-size: 17px;
+  }
+
+  .dossier-wrapper {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 1.75rem 1.15rem 4rem;
+    column-gap: 0;
+    row-gap: 2rem;
+  }
+
+  .sidebar {
+    position: static;
+    border-right: none;
+    border-bottom: 1px solid var(--border-hairline);
+    padding-right: 0;
+    padding-bottom: 1.75rem;
+  }
+
+  .sidebar-nav {
+    display: none;
+  }
+
+  .dossier-content {
+    max-width: 100%;
+  }
+
+  .dossier-content h1,
+  h2.chapter-title {
+    font-size: 1.72rem;
+  }
+
+  .signoff-box {
+    padding: 1.4rem;
+  }
+
+  details.arch-diagram pre code {
+    font-size: 0.68rem;
+  }
+}
+
+/* ── Print Stylesheet ── */
+@media print {
+  body {
+    background: #FFF;
+    font-size: 11pt;
+    line-height: 1.45;
+  }
+
+  .dossier-wrapper {
+    display: block;
+    padding: 0;
+    max-width: 100%;
+  }
+
+  .sidebar,
+  .cta-bar,
+  .signoff-actions {
+    display: none;
+  }
+
+  details.arch-diagram {
+    break-inside: avoid;
+  }
+}

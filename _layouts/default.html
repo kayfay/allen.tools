@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} — {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="icon" type="image/jpeg" href="{{ '/me.jpg' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+
+  <div class="dossier-wrapper">
+
+    <!-- Sticky Left Rail: Identity, Navigation, Direct Channels & CV Downloads -->
+    <aside class="sidebar" aria-label="Portfolio navigation and contact">
+      <div class="brand-block">
+        <a href="{{ '/' | relative_url }}" class="brand-home-link">
+          <div class="avatar-wrapper">
+            <img src="{{ '/me.jpg' | relative_url }}" alt="Allen Christopher Tools">
+          </div>
+          <h1 class="identity-name">Allen C. Tools</h1>
+        </a>
+        <p class="identity-tagline">Principal Data Scientist<br>Agentic Systems &bull; SDD</p>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Dossier sections">
+        <h4>Dossier Index</h4>
+        <ul>
+          <li><a href="{{ '/#positioning' | relative_url }}"><span class="nav-num">01</span> Executive Positioning</a></li>
+          <li><a href="{{ '/#competencies' | relative_url }}"><span class="nav-num">02</span> Competency Triad</a></li>
+          <li><a href="{{ '/#case-studies' | relative_url }}"><span class="nav-num">03</span> Production Systems</a></li>
+          <li><a href="{{ '/#history' | relative_url }}"><span class="nav-num">04</span> Systems Foundation</a></li>
+          <li><a href="{{ '/#contact' | relative_url }}"><span class="nav-num">05</span> Direct Dialogue</a></li>
+        </ul>
+      </nav>
+
+      <div class="contact-block">
+        <h4>Direct Channels</h4>
+        <div class="contact-links">
+          <button type="button" class="copy-email-inline" data-copy-email="mr@allen.tools" aria-label="Copy email address mr@allen.tools">
+            <span class="copy-label">mr@allen.tools</span>
+            <span class="copy-tag">Copy</span>
+          </button>
+          <a href="mailto:mr@allen.tools?subject=Principal%20DS%20%2F%20Agentic%20Systems%20Inquiry">Open Mail Client &rarr;</a>
+          <a href="https://github.com/kayfay" target="_blank" rel="noopener noreferrer">github.com/kayfay</a>
+        </div>
+
+        <h4 class="sub-heading">Curriculum Vitae</h4>
+        <div class="cv-download-row">
+          <a href="{{ '/assets/downloads/Allen_Tools_Resume.pdf' | relative_url }}" class="cv-pill" download>PDF</a>
+          <a href="{{ '/assets/downloads/Allen_Tools_Resume.txt' | relative_url }}" class="cv-pill" download>TXT</a>
+          <a href="{{ '/resume' | relative_url }}" class="cv-pill">Web CV</a>
+        </div>
+
+        <div class="status-badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Principal DS / Agentic Advisory</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Right Flowing Editorial Dossier -->
+    <main class="dossier-content">
+      {{ content }}
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      function copyText(text, onDone) {
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(onDone).catch(function () { fallbackCopy(text, onDone); });
+        } else {
+          fallbackCopy(text, onDone);
+        }
+      }
+      function fallbackCopy(text, onDone) {
+        var el = document.createElement('textarea');
+        el.value = text;
+        el.setAttribute('readonly', '');
+        el.style.position = 'fixed';
+        el.style.left = '-9999px';
+        document.body.appendChild(el);
+        el.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(el);
+        onDone();
+      }
+      document.querySelectorAll('[data-copy-email]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var email = btn.getAttribute('data-copy-email');
+          var tag = btn.querySelector('.copy-tag') || btn;
+          var original = tag.textContent;
+          copyText(email, function () {
+            tag.textContent = btn.classList.contains('copy-email-inline') ? 'Copied' : 'Copied: ' + email;
+            btn.classList.add('is-copied');
+            setTimeout(function () {
+              tag.textContent = original;
+              btn.classList.remove('is-copied');
+            }, 2200);
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
