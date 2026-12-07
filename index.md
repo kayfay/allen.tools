@@ -5,67 +5,46 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
 ---
 
 <section id="positioning" class="chapter">
-  <!-- Mobile-Only Masthead, Hairline Bento Hero & Jump Strip (< 768px) -->
-  <div class="mobile-only">
+  <!-- Mobile-Only Clean Editorial Hero (< 768px) -->
+  <div class="mobile-only mobile-hero">
     <div class="mobile-masthead">
       <strong>ALLEN.TOOLS</strong>
       <span>DOSSIER 2026</span>
     </div>
 
-    <div class="mobile-bento">
-      <div class="bento-cell bento-cell--full">
-        <div class="bento-identity">
-          <div class="bento-avatar">
-            <img src="{{ '/me.jpg' | relative_url }}" alt="Allen Christopher Tools" width="56" height="56" decoding="async" fetchpriority="high">
-          </div>
-          <div>
-            <h1 class="bento-name">Allen C. Tools</h1>
-            <p class="bento-role">Principal Data Scientist &amp; Agentic Systems Architect</p>
-          </div>
-        </div>
-        <div class="bento-status" role="status">
-          <span class="status-dot" aria-hidden="true"></span>
-          <span>Principal DS / Agentic Advisory &bull; Jacksonville, FL</span>
-        </div>
+    <div class="mobile-hero-header">
+      <div class="bento-avatar">
+        <img src="{{ '/me.jpg' | relative_url }}" alt="Allen Christopher Tools" width="60" height="60" decoding="async" fetchpriority="high">
       </div>
-
-      <div class="bento-cell bento-cell--stat">
-        <span class="bento-eyebrow">Tenure</span>
-        <span class="bento-metric">15<sup>+</sup> YRS</span>
-        <span class="bento-metric-sub">Linux, Data &amp; ML</span>
-      </div>
-
-      <div class="bento-cell bento-cell--stat">
-        <span class="bento-eyebrow">Production</span>
-        <span class="bento-metric">4 SYSTEMS</span>
-        <span class="bento-metric-sub">Shipped End-to-End</span>
-      </div>
-
-      <div class="bento-cell bento-cell--stat">
-        <span class="bento-eyebrow">Runtime</span>
-        <span class="bento-metric">0-TOKEN</span>
-        <span class="bento-metric-sub">Nominal Telemetry</span>
-      </div>
-
-      <div class="bento-cell bento-cell--stat">
-        <span class="bento-eyebrow">Boundary</span>
-        <span class="bento-metric">PAL</span>
-        <span class="bento-metric-sub">Deterministic Python</span>
-      </div>
-
-      <div class="bento-cell bento-cell--full">
-        <p class="bento-manifesto">
-          &ldquo;LLMs plan, route, and synthesize; deterministic Python, SQL, and verification gates own every number, state transition, and operational action.&rdquo;
-        </p>
+      <div>
+        <h1 class="bento-name">Allen C. Tools</h1>
+        <p class="bento-role">Principal Data Scientist &amp; Agentic Systems Architect</p>
       </div>
     </div>
 
-    <nav class="mobile-jump-strip" aria-label="Section shortcuts">
-      <a href="#competencies"><span>01</span> Triad</a>
-      <a href="#case-studies"><span>02</span> Systems</a>
-      <a href="#history"><span>03</span> History</a>
-      <a href="{{ '/resume' | relative_url }}"><span>04</span> Web CV</a>
-    </nav>
+    <div class="bento-status" role="status">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span>Principal DS / Agentic Advisory &bull; Jacksonville, FL</span>
+    </div>
+
+    <div class="mobile-metrics-row">
+      <div class="mobile-metric-item">
+        <span class="bento-metric">15<sup>+</sup> YRS</span>
+        <span class="bento-metric-sub">Linux, Data &amp; ML</span>
+      </div>
+      <div class="mobile-metric-item">
+        <span class="bento-metric">4 SYSTEMS</span>
+        <span class="bento-metric-sub">Production Shipped</span>
+      </div>
+      <div class="mobile-metric-item">
+        <span class="bento-metric">0-TOKEN</span>
+        <span class="bento-metric-sub">Nominal Telemetry</span>
+      </div>
+    </div>
+
+    <p class="bento-manifesto">
+      &ldquo;LLMs plan, route, and synthesize; deterministic Python, SQL, and verification gates own every number, state transition, and operational action.&rdquo;
+    </p>
   </div>
 
   <span class="chapter-eyebrow">01 / Executive Positioning &amp; Agent Philosophy</span>
@@ -135,9 +114,8 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
 <section id="case-studies" class="chapter">
   <span class="chapter-eyebrow">03 / Production Systems &amp; Case Studies</span>
   <h2 class="chapter-title">Evidence-Grounded Architecture in Production</h2>
-  <span id="case-swipe-counter" class="exp-hint mobile-only">01 of 04 &bull; Swipe horizontally or tap a tab below</span>
 
-  <div class="case-swipe-track" role="region" aria-label="Production Case Studies — swipe horizontally" tabindex="0">
+  <div class="case-swipe-track">
   <!-- Case Study 3.1 -->
   <article class="case-study" id="case-hospitality">
     <span class="case-meta">Case 01 &bull; Operational Intelligence &amp; Econometric Depletion</span>
@@ -309,13 +287,6 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
     </details>
   </article>
   </div>
-
-  <nav class="case-jump-bar mobile-only" aria-label="Case study quick jump">
-    <a href="#case-hospitality" class="is-active" data-case-tab="case-hospitality"><span>01</span>POS</a>
-    <a href="#case-openjarvis" data-case-tab="case-openjarvis"><span>02</span>Jarvis</a>
-    <a href="#case-jessie-colors" data-case-tab="case-jessie-colors"><span>03</span>Vision</a>
-    <a href="#case-careerscout" data-case-tab="case-careerscout"><span>04</span>ATS</a>
-  </nav>
 </section>
 
 <section id="history" class="chapter">
