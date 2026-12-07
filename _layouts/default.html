@@ -160,6 +160,21 @@
           });
         }, { root: track, threshold: 0.6 });
         cards.forEach(function (card) { obs.observe(card); });
+
+        /* Smooth horizontal-only scroll on tab tap (prevents outer page vertical jump) */
+        document.querySelectorAll('[data-case-tab]').forEach(function (tab) {
+          tab.addEventListener('click', function (e) {
+            var targetId = tab.getAttribute('data-case-tab');
+            var target = document.getElementById(targetId);
+            if (!target) return;
+            e.preventDefault();
+            var padLeft = parseFloat(getComputedStyle(track).paddingLeft) || 0;
+            track.scrollTo({
+              left: Math.max(0, target.offsetLeft - track.offsetLeft - padLeft),
+              behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+            });
+          });
+        });
       }
     })();
   </script>
