@@ -1,48 +1,71 @@
+---
+layout: default
+title: Curriculum Vitae
+description: Single-source-of-truth CV for Allen Christopher Tools — Principal Data Scientist & Agentic Systems Architect.
+---
+
 # Allen Christopher Tools
-## Data Scientist & AI Specialist
+## Principal Data Scientist & Agentic Systems Architect
 
-**Email:** EMAIL@ALLEN.TOOLS | **Phone:** 2096777869 | **Location:** Jacksonville | **Website:** HTTPS://ALLEN.TOOLS
-
----
-
-## Professional Summary
-
-Versatile Data Scientist and AI Specialist with extensive experience in analytics, system engineering, and cloud technologies. Proven track record of delivering machine learning and software engineering solutions for enterprise clients including Florida Blue and Mercedes-Benz. Expertise in LLMs, prompt engineering, and automating complex business workflows.
+**Email:** mr@allen.tools | **Location:** Jacksonville, FL | **Web:** https://allen.tools | **GitHub:** https://github.com/kayfay
 
 ---
 
-## Technical Skills
+## Executive Summary
 
-- **AI & LLMs**: Prompt Engineering, NLP, LangChain, TensorFlow, Scikit-learn, OpenAI API
-- **Data Science**: Python, R, SQL, Predictive Modeling, Regression, Clustering, Visualization
-- **Cloud & Tech**: AWS, Azure, GCP, Linux/Unix, Git, Docker, Java/Selenium, Informatica
+Principal Data Scientist and Agentic Systems Architect with 15+ years in Linux systems engineering, enterprise data governance, and applied ML. Builds autonomous multi-agent harnesses, deterministic Python/PAL pipelines (`scipy`, `sklearn`, `numpy`, `pandas`), and specification-driven systems (EARS specs, 3-tier verification gates, maker-checker audits).
+
+---
+
+## Core Competency Triad
+
+- **Autonomous AI Agents:** State-machine loops, local model routing, MCP tool contracts, FSRS memory decay, SQLite cooldown firewalls, zero-token telemetry daemons, maker-checker audits.
+- **Quantitative DS & Deterministic ML (PAL):** Econometric yield depletion, STL time-series forecasting, CIE-LAB/EDT computer vision, NLP, and hypothesis testing in deterministic Python (`scipy`, `scikit-learn`, `numpy`, `pandas`, SQL).
+- **Spec-Driven Development & Systems:** EARS specifications, behavioral invariants, 3-tier sensor gates, `AGENTS.md` blueprints, Debian/Linux, Python, Bash, Git, Docker, GCP, Snowflake, Oracle, MSSQL, Postgres.
+
+---
+
+## Production Systems & Case Studies
+
+### **Commercial Hospitality Operations & POS/COGS Platform** | Confidential Commercial Client
+- Streamed live Clover POS tickets into deterministic Python yield models tracking 44-52% raw-to-cooked brisket shrinkage and trim loss.
+- Automated US Foods MOXE electronic invoice COGS reconciliation and rolling-baseline price-spike detection.
+- Deployed an autonomous multi-agent Telegram alert loop delivering shift interventions to floor supervisors.
+
+### **OpenJarvis Multi-Agent Telemetry & Persona Harness** | Autonomous Systems
+- Built an air-gapped local LLM gateway router with exponential backoff, jitter, and failover.
+- Implemented a 7-day SQLite semantic cooldown firewall for the Dr. Cox analytics persona with deterministic Python ML tooling.
+- Engineered a 15-minute telemetry daemon consuming zero LLM tokens during nominal operations.
+
+### **Jessie Colors Sensory-Safe Computer Vision Pipeline** | Android & Python CV
+- Built an offline Python v5 vectorizer using bilateral filtering, 5x facial-attention CIE-LAB quantization, crack-free Bezier splines (+0.55px outward normal shift), and Euclidean Distance Transform (EDT) Pole of Inaccessibility badges.
+
+### **CareerScout Automated Employer Intelligence Engine** | Distributed Acquisition
+- Automated ATS fingerprinting across 140+ enterprise employers using reverse-engineered Workday CXS JSON lanes and parametric local Firecrawl crawls.
 
 ---
 
 ## Professional Experience
 
-### **Business Owner & Consultant** | Allen.Tools | 2002 - Present
-- **Data Scientist (2015-Present)**: Delivered freelance analytics and engineering solutions. Built distributed computing pipelines on AWS/Azure/GCP. Developed ML models using TensorFlow and Scikit-learn.
-- **IT Consultant (2006-Present)**: Managed large-scale infrastructure and system architecture for small businesses.
+### **Principal Consultant, Data Scientist & Systems Architect** | Allen.Tools | 2002 - Present
+- **Data Science & Agentic Systems (2015 - Present):** Autonomous agent harnesses, econometric depletion models, predictive ML (`scikit-learn`, `scipy`, `TensorFlow`), and GCP data pipelines.
+- **Systems Engineering (2006 - Present):** Linux/UNIX servers, firewall/routing topologies, encrypted backups, and 99.9%-uptime infrastructure.
 
-### **Junior Data Analyst** | Kemper | 2023
-- Executed PII detection across Oracle, MSSQL, Postgres, and Snowflake databases.
-- Developed Regex patterns for data matching and automated reporting workflows in Informatica.
+### **Data Analyst (Enterprise PII Governance)** | Kemper | 2023
+- Built automated PII regex scanners and Informatica compliance pipelines across Oracle, MSSQL, Postgres, and Snowflake.
 
-### **IT Intern** | Mercedes-Benz | 2021
-- Automating website workflows using Java and Selenium.
-- Generated and optimized complex parts reports using Excel, Access, and SQL.
+### **IT Automation Intern** | Mercedes-Benz | 2021
+- Engineered Java/Selenium workflow automation and SQL/Excel/Access parts-routing reports.
 
 ### **Data Scientist (Contract)** | Florida Blue | 2019
-- Provided engineering solutions using Python and conducted NLP research for contact center optimization.
-- Performed rigorous data exploration in SQL and MongoDB environments.
+- Led NLP research and clickstream modeling for contact center optimization across Python, SQL, and MongoDB.
 
 ### **Systems Administrator** | BestBuy | 2014 - 2015
-- Maintained database systems and developed automation strategies for diverse clients.
+- Executed infrastructure automation and database administration across manufacturing and non-profit environments.
 
 ---
 
 ## Education
 
-**Master of Applied Business Analytics** | Jacksonville University | 2022
-**BS Information Studies (Data Science)** | University of South Florida | 2018
+- **Master of Applied Business Analytics** | Jacksonville University | 2022
+- **BS Information Studies (Data Science & Analytics)** | University of South Florida | 2018 (Dean's List; Bernard Osher Scholar)

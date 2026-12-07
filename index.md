@@ -1,161 +1,336 @@
 ---
 layout: default
-title: Home
+title: Executive Dossier
+description: Principal Data Scientist, Autonomous Agentic Systems Architect, and Specification-Driven Engineering Lead.
 ---
 
-# Allen Christopher Tools
-## Data Scientist & AI Specialist
+<section id="positioning" class="chapter">
+  <span class="chapter-eyebrow">01 / Executive Positioning &amp; Agent Philosophy</span>
+  <h2 class="chapter-title">Principal Data Scientist &amp; Agentic Systems Architect</h2>
 
-<div class="contact-header">
-    <div class="contact-item">
-        <i class="fas fa-envelope"></i>
-        <span>email@allen.tools</span>
+  <p class="lead-paragraph">
+    Architecting <strong>autonomous agent harnesses</strong>, <strong>deterministic ML pipelines (PAL)</strong>, and <strong>specification-driven systems</strong> built for real-world operations.
+  </p>
+
+  <blockquote class="thesis-quote">
+    &ldquo;LLMs plan, route, and synthesize; deterministic Python, SQL, and verification gates own every number, state transition, and operational action.&rdquo;
+    <cite>&mdash; Allen Christopher Tools</cite>
+  </blockquote>
+
+  <p>
+    15+ years across Linux systems engineering, enterprise data governance, and applied ML—shipping resilient autonomous loops and quantitative engines built for high-variance physical operations.
+  </p>
+
+  <div class="cta-bar">
+    <button type="button" class="btn-editorial" data-copy-email="mr@allen.tools">Copy Email: mr@allen.tools</button>
+    <a href="{{ '/assets/downloads/Allen_Tools_Resume.pdf' | relative_url }}" class="btn-editorial-secondary" download>Download CV (PDF)</a>
+    <a href="{{ '/assets/downloads/Allen_Tools_Resume.txt' | relative_url }}" class="btn-editorial-secondary" download>Plain Text CV</a>
+    <a href="https://github.com/kayfay" target="_blank" rel="noopener noreferrer" class="btn-editorial-secondary">GitHub: @kayfay</a>
+  </div>
+</section>
+
+<section id="competencies" class="chapter">
+  <span class="chapter-eyebrow">02 / Core Competency Triad</span>
+  <h2 class="chapter-title">Three Pillars of Production Intelligence</h2>
+
+  <div class="triad-list">
+    <div class="triad-item">
+      <span class="triad-pillar-num">Pillar I &bull; Orchestration &amp; Runtime Harnesses</span>
+      <h3>Autonomous AI Agents &amp; Multi-Agent Systems</h3>
+      <p>
+        Multi-agent state machines with local model routing, MCP tool contracts, FSRS memory decay, SQLite cooldown firewalls, zero-token telemetry daemons, and maker-checker verification.
+      </p>
+      <div class="triad-stack">
+        MCP &bull; State Graphs &bull; Local Model Router &bull; FSRS Decay &bull; SQLite State &bull; Backoff/Jitter Routing &bull; 0-Token Daemons
+      </div>
     </div>
-    <div class="contact-item">
-        <i class="fas fa-phone"></i>
-        <span>209-677-7869</span>
+
+    <div class="triad-item">
+      <span class="triad-pillar-num">Pillar II &bull; Statistical Rigor &amp; PAL Boundaries</span>
+      <h3>Quantitative Data Science &amp; Deterministic ML (PAL)</h3>
+      <p>
+        Econometric yield depletion, STL time-series forecasting, CIE-LAB/EDT computer vision, and hypothesis testing—strictly offloaded to deterministic Python rather than probabilistic LLM math.
+      </p>
+      <div class="triad-stack">
+        Python &bull; scipy &bull; scikit-learn &bull; numpy &bull; pandas &bull; CIE-LAB / EDT &bull; SQL / Snowflake / Postgres
+      </div>
     </div>
-    <div class="contact-item">
-        <i class="fas fa-map-marker-alt"></i>
-        <span>Jacksonville, FL</span>
+
+    <div class="triad-item">
+      <span class="triad-pillar-num">Pillar III &bull; Verification &amp; Systems Discipline</span>
+      <h3>Specification-Driven Development (SDD) &amp; Reliability</h3>
+      <p>
+        Formal EARS specifications, behavioral invariants, 3-tier deterministic sensor gates, centralized <code>AGENTS.md</code> blueprints, zero-trust boundaries, and Debian/Linux operations.
+      </p>
+      <div class="triad-stack">
+        EARS Specs &bull; 3-Tier Test Gates &bull; AGENTS.md &bull; Maker-Checker Audits &bull; Debian/Linux &bull; Python / Bash / Git &bull; Docker
+      </div>
     </div>
-    <div class="contact-item">
-        <i class="fas fa-globe"></i>
-        <span>allen.tools</span>
+  </div>
+</section>
+
+<section id="case-studies" class="chapter">
+  <span class="chapter-eyebrow">03 / Production Systems &amp; Case Studies</span>
+  <h2 class="chapter-title">Evidence-Grounded Architecture in Production</h2>
+
+  <!-- Case Study 3.1 -->
+  <article class="case-study" id="case-hospitality">
+    <span class="case-meta">Case 01 &bull; Operational Intelligence &amp; Econometric Depletion</span>
+    <h3>Commercial Hospitality Operations &amp; POS/COGS Platform <span class="trajectory-meta">(Confidential Commercial Client)</span></h3>
+
+    <div class="metric-strip">
+      <span class="metric-chip">44–52% Brisket Shrink Modeled</span>
+      <span class="metric-chip">Live Clover POS Stream</span>
+      <span class="metric-chip">US Foods MOXE COGS</span>
+      <span class="metric-chip">Autonomous Telegram Alerts</span>
     </div>
-</div>
 
----
+    <ul class="editorial-list">
+      <li><strong>Yield Depletion Engine:</strong> Streams live Clover POS tickets into deterministic Python models tracking 44–52% raw-to-cooked brisket shrinkage, trim loss, and plated variance.</li>
+      <li><strong>Invoice COGS Reconciliation:</strong> Parses US Foods MOXE electronic billing feeds to flag supplier price spikes against rolling baselines.</li>
+      <li><strong>Supervisor Alert Loop:</strong> Multi-agent Telegram loop dispatches concise shift interventions directly to floor supervisors.</li>
+    </ul>
 
-## Professional Summary
+    <details class="arch-diagram">
+      <summary>System Architecture Blueprint: Hospitality POS/COGS &amp; Supervisor Loop</summary>
+      <pre><code>+-------------------+     +-----------------------+
+| Clover POS Stream |     | US Foods MOXE Billing |
++---------+---------+     +-----------+-----------+
+          | (live tickets)            | (electronic invoices)
+          v                           v
++-------------------------------------------------+
+|     Deterministic Python ETL &amp; PAL Engine       |
+|  - Raw-to-Cooked Yield Curves (44-52% shrink)   |
+|  - Trim Loss &amp; Portion Depletion Reconciliation |
+|  - Rolling Baseline COGS Price-Spike Detection  |
++------------------------+------------------------+
+                         | (structured anomaly JSON)
+                         v
++-------------------------------------------------+
+|     SQLite State Store &amp; Cooldown Firewall      |
++------------------------+------------------------+
+                         | (threshold breach only)
+                         v
++-------------------------------------------------+
+|   Autonomous Multi-Agent Telegram Alert Loop    |
+|   -&gt; Concise Shift Interventions to Supervisors |
++-------------------------------------------------+</code></pre>
+    </details>
+  </article>
 
-Versatile Data Scientist and AI Specialist with extensive experience in architecting advanced analytics solutions and integrating Large Language Models (LLMs) into enterprise workflows. Proven track record of leveraging robust technical skills in Python, SQL, and Machine Learning to transform complex data environments into actionable strategic insights. Expert in prompt engineering and software engineering, dedicated to optimizing organizational performance through the deployment of scalable, automated intelligence systems.
+  <!-- Case Study 3.2 -->
+  <article class="case-study" id="case-openjarvis">
+    <span class="case-meta">Case 02 &bull; Multi-Agent Harness &amp; Zero-Cost Model Routing</span>
+    <h3>OpenJarvis Multi-Agent Telemetry &amp; Persona Harness</h3>
 
-**Key Strengths:**
-- **Generative AI & LLMs**: Developing RAG pipelines and optimizing system prompts.
-- **Data Engineering**: Building distributed computing architectures on AWS and Azure.
-- **Predictive Analytics**: Implementing sophisticated regression and clustering models.
-- **Process Automation**: Streamlining business operations through custom software solutions.
+    <div class="metric-strip">
+      <span class="metric-chip">0 LLM Tokens Nominal State</span>
+      <span class="metric-chip">15-Min Telemetry Daemon</span>
+      <span class="metric-chip">7-Day SQLite Cooldown Firewall</span>
+      <span class="metric-chip">Air-Gapped Local Router</span>
+    </div>
 
----
+    <ul class="editorial-list">
+      <li><strong>Zero-Cost Routing:</strong> Air-gapped local LLM gateway routing agent roles across local and free-tier endpoints with exponential backoff, jitter, and failover.</li>
+      <li><strong>Anti-Repetition Firewall:</strong> Powers the <em>Dr. Cox</em> analytics persona with a rolling 7-day SQLite metaphor/issue cooldown while delegating all math to deterministic Python ML tools.</li>
+      <li><strong>Zero-Token Telemetry Daemon:</strong> 15-minute Python/SQL daemon polls operational metrics with zero LLM spend during nominal states, waking agents only on threshold breaches.</li>
+    </ul>
 
-## Technical Skills
+    <details class="arch-diagram">
+      <summary>System Architecture Blueprint: OpenJarvis Zero-Token Telemetry &amp; Routing</summary>
+      <pre><code>[15-Min Telemetry Daemon (Pure Python/SQL — 0 LLM Tokens)]
+                         |
+           +-------------+-------------+
+           | Nominal                   | Threshold Breach
+           v                           v
+    (Log &amp; Sleep)        [SQLite 7-Day Cooldown Firewall]
+                                       |
+                        +--------------+--------------+
+                        | Duplicate                   | Novel Event
+                        v                             v
+                 (Suppress Alert)     [Deterministic Python ML]
+                                      (scipy / pandas / anomaly)
+                                                      |
+                                                      v
+                                      [Air-Gapped Model Router]
+                                      (backoff + jitter + failover)
+                                                      |
+                                                      v
+                                      [Dr. Cox Persona Synthesizer]
+                                      -&gt; Operator Dispatch &amp; Log</code></pre>
+    </details>
+  </article>
 
-### **Artificial Intelligence & Generative AI**
-- **Core Competencies**: Prompt Engineering, Fine-tuning, Chain-of-Thought Reasoning
-- **Frameworks & Tools**: LangChain, OpenAI API, Hugging Face, Gemini API
-- **Application**: Automated Agents, Context Management, LLM Evaluation
+  <!-- Case Study 3.3 -->
+  <article class="case-study" id="case-jessie-colors">
+    <span class="case-meta">Case 03 &bull; Computer Vision &amp; Computational Geometry</span>
+    <h3>Jessie Colors Sensory-Safe Computer Vision Pipeline</h3>
 
-### **Data Science & Advanced Analytics**
-- **Languages**: Python (Advanced), R, SQL, JavaScript
-- **Libraries**: pandas, NumPy, scikit-learn, TensorFlow, Keras
-- **Modeling**: Time Series Analysis, Multivariate Regression, Classification/Clustering, Hypothesis Testing
+    <div class="metric-strip">
+      <span class="metric-chip">5&times; Facial-Attention Weighting</span>
+      <span class="metric-chip">CIE-LAB Quantization</span>
+      <span class="metric-chip">+0.55px Outward Normal Shift</span>
+      <span class="metric-chip">EDT Pole of Inaccessibility</span>
+    </div>
 
-### **Software Engineering & Infrastructure**
-- **Engineering**: API Usage, RESTful Architectures, Git/Version Control, CI/CD Concepts
-- **Data Infrastructure**: ETL/ELT Pipeline Design, Data Warehousing, Dimensional Modeling
-- **Cloud Platforms**: AWS (EC2, S3), Microsoft Azure, Google Cloud Platform (GCP)
-- **System Admin**: Linux/Unix Administration, Bash Scripting, Docker
+    <ul class="editorial-list">
+      <li><strong>Perceptual Quantization:</strong> Bilateral edge-preserving filtering + 5&times; facial-attention CIE-LAB clustering preserves portrait expression without visual clutter.</li>
+      <li><strong>Crack-Free Vectorization:</strong> Shifts closed Bezier splines outward by <code>+0.55px</code> along surface normals to eliminate anti-aliasing fill seams on Android screens.</li>
+      <li><strong>Optimal Badge Placement:</strong> Euclidean Distance Transform (EDT) Pole of Inaccessibility anchors region numbers at maximum-inscribed interior points.</li>
+    </ul>
 
-### **Business Intelligence & Visualization**
-- **Tools**: Tableau, Excel (Advanced), Looker
-- **Visualization**: Matplotlib, Seaborn, ggplot2, Interactive Dashboards
-- **Reporting**: Automated Reporting Frameworks, Executive-Level Data Storytelling
+    <details class="arch-diagram">
+      <summary>System Architecture Blueprint: Offline Python v5 Vision Vectorizer</summary>
+      <pre><code>[Source Image]
+      |
+      v
+[Bilateral Edge-Preserving Filter]
+      |
+      v
+[CIE-LAB Conversion + 5x Facial-Attention Weighting]
+      |
+      v
+[Region Segmentation &amp; Connected Components]
+      |
+      +-------------------------------+
+      |                               |
+      v                               v
+[Bezier Spline Fit]         [Euclidean Distance Transform]
+(+0.55px Outward Normal     (Pole of Inaccessibility
+ Shift -&gt; Crack-Free)        -&gt; Optimal Number Badge XY)
+      |                               |
+      +---------------+---------------+
+                      v
+        [Native Android Vector Renderer]</code></pre>
+    </details>
+  </article>
 
----
+  <!-- Case Study 3.4 -->
+  <article class="case-study" id="case-careerscout">
+    <span class="case-meta">Case 04 &bull; Distributed Acquisition &amp; Reverse-Engineered APIs</span>
+    <h3>CareerScout Automated Employer Intelligence Engine</h3>
 
-## Professional Experience
+    <div class="metric-strip">
+      <span class="metric-chip">140+ Enterprise Employers</span>
+      <span class="metric-chip">Workday CXS JSON Reverse-Eng</span>
+      <span class="metric-chip">Parametric Local Firecrawl</span>
+      <span class="metric-chip">Automated ATS Fingerprinting</span>
+    </div>
 
-### **Business Owner & Consultant** | Allen.Tools | Tampa & Jacksonville, FL | 2002 - Present
-**Data Scientist (2015 - Present)**
-- **Advanced Analytics Solutions**: Partner with corporate clients to deliver bespoke data science solutions, utilizing **scikit-learn** and **TensorFlow** to build predictive models that drive strategic decision-making.
-- **Cloud Architecture**: Architect and deploy distributed computing pipelines across **AWS, GCP, and Azure**, ensuring scalable and robust data processing capabilities for high-volume datasets.
-- **Machine Learning**: Develop an deploy custom machine learning algorithms for classification and regression tasks, directly translating raw data into competitive advantages for clients.
+    <ul class="editorial-list">
+      <li><strong>Multi-Lane Acquisition:</strong> Fingerprints ATS platforms across 140+ enterprise employers—hitting reverse-engineered Workday CXS JSON endpoints directly and falling back to parametric local Firecrawl crawls.</li>
+      <li><strong>Idempotent Normalization:</strong> Standardizes heterogeneous payloads with job-ID hashing, delta tracking, and structured role-fit filtering.</li>
+    </ul>
 
-**IT Consultant (2006 - Present)**
-- **Infrastructure Management**: Lead the end-to-end implementation of hardware maintenance, system upgrades, and network security for small-to-medium businesses.
-- **Systems Architecture**: Design and maintain complex enterprise-grade system architectures, including UNIX firewall configurations and routing optimization, ensuring 99.9% system uptime.
+    <details class="arch-diagram">
+      <summary>System Architecture Blueprint: CareerScout Multi-Lane ATS Acquisition</summary>
+      <pre><code>[140+ Enterprise Employer Targets]
+                 |
+                 v
+     [Automated ATS Fingerprinter]
+                 |
+     +-----------+-----------+
+     | Workday CXS           | Bespoke / JS-Heavy ATS
+     v                       v
+[Direct Reverse-Eng     [Parametric Local Firecrawl
+ JSON API Lane]          Headless Browser Lane]
+     |                       |
+     +-----------+-----------+
+                 v
+ [Deterministic Schema Normalizer &amp; Idempotent Dedup]
+                 |
+                 v
+ [Structured Employer &amp; Role Intelligence Store]</code></pre>
+    </details>
+  </article>
+</section>
 
-### **Junior Data Analyst** | Kemper | Jacksonville, FL | 2023
-- **Data Integrity & Security**: Architected automated PII (Personally Identifiable Information) detection workflows, writing complex regular expressions to identify sensitive data patterns across **Oracle, MSSQL, Postgres, and Snowflake** environments.
-- **Automated Reporting**: Leveraged **Informatica** to orchestrate seamless scanning pipelines, significantly reducing manual auditing time and ensuring compliance with data privacy regulations.
-- **Data Curation**: Curated and validated comprehensive datasets of matching queries using Excel, providing leadership with critical insights for risk mitigation.
+<section id="history" class="chapter">
+  <span class="chapter-eyebrow">04 / Foundational Systems History (15+ Years)</span>
+  <h2 class="chapter-title">Systems &amp; Enterprise Data Roots</h2>
 
-### **IT Intern** | Mercedes-Benz | Jacksonville, FL | 2021
-- **Process Automation**: Engineered robust automation scripts using **Java and Selenium** to streamline website workflows, reducing manual data entry efforts and eliminating human error.
-- **Operational Reporting**: Collaborated with cross-functional teams to generate complex parts reports in **Excel and Access**, optimizing inventory management processes.
-- **Data Optimization**: Developed tools to update parts routing rules, directly contributing to the efficiency of the logistics supply chain.
+  <p>
+    15+ years of Debian/Linux administration, network operations, enterprise PII governance, and software engineering (Python, Bash, Git, Docker).
+  </p>
 
-### **Data Scientist (Contract)** | Florida Blue | Jacksonville, FL | 2019
-- **NLP Research & Implementation**: Led research initiatives on **Natural Language Processing (NLP)** for contact center optimization, creating frameworks for click-stream analysis that improved customer advocate workflows.
-- **Data Engineering**: Designed and implemented software engineering solutions using **Python**, ensuring the reliability and scalability of internal data tools.
-- **Exploratory Data Analysis**: Conducted rigorous data exploration within **SQL and MongoDB** environments to quantify database structures and identify opportunities for optimization.
+  <div class="trajectory-item">
+    <div class="trajectory-header">
+      <span class="trajectory-role">Principal Consultant, Data Scientist &amp; Systems Architect</span>
+      <span class="trajectory-meta">2002 &ndash; Present</span>
+    </div>
+    <div class="trajectory-org">Allen.Tools &bull; Tampa &amp; Jacksonville, FL</div>
+    <p class="trajectory-desc">
+      <strong>Data Science &amp; Agentic Systems (2015&ndash;Present):</strong> Autonomous agent harnesses, econometric depletion models, predictive ML (<code>scikit-learn</code>, <code>scipy</code>, <code>TensorFlow</code>), and GCP data pipelines.<br>
+      <strong>Systems Engineering (2006&ndash;Present):</strong> Linux/UNIX servers, firewall/routing topologies, encrypted backups, and 99.9%-uptime infrastructure.
+    </p>
+  </div>
 
-### **Systems Administrator** | BestBuy | 2014 - 2015
-- **Automation Strategy**: Developed and executed mid-to-long term automation strategies to enhance infrastructure reliability and performance for diverse client industries including non-profits and manufacturing.
-- **Database Administration**: Installed, configured, and maintained complex database systems, ensuring data integrity and accessibility.
+  <div class="trajectory-item">
+    <div class="trajectory-header">
+      <span class="trajectory-role">Data Analyst &bull; Enterprise PII Governance</span>
+      <span class="trajectory-meta">2023</span>
+    </div>
+    <div class="trajectory-org">Kemper &bull; Jacksonville, FL</div>
+    <p class="trajectory-desc">
+      Built automated PII regex scanners and Informatica compliance pipelines across production Oracle, MSSQL, Postgres, and Snowflake data lakes.
+    </p>
+  </div>
 
----
+  <div class="trajectory-item">
+    <div class="trajectory-header">
+      <span class="trajectory-role">IT Automation Intern &bull; Supply Chain Workflows</span>
+      <span class="trajectory-meta">2021</span>
+    </div>
+    <div class="trajectory-org">Mercedes-Benz &bull; Jacksonville, FL</div>
+    <p class="trajectory-desc">
+      Engineered Java/Selenium workflow automation and SQL/Excel/Access parts-routing reports, eliminating manual data-entry defects.
+    </p>
+  </div>
 
-## Education & Professional Development
+  <div class="trajectory-item">
+    <div class="trajectory-header">
+      <span class="trajectory-role">Data Scientist (Contract) &bull; NLP &amp; Clickstream Analytics</span>
+      <span class="trajectory-meta">2019</span>
+    </div>
+    <div class="trajectory-org">Florida Blue &bull; Jacksonville, FL</div>
+    <p class="trajectory-desc">
+      Led NLP research and clickstream modeling for contact center optimization across Python, SQL, and MongoDB.
+    </p>
+  </div>
 
-### **Master of Applied Business Analytics** | Jacksonville University | 2022
-- **Key Focus Areas**: Machine Learning, Deep Learning, Natural Language Processing (NLP), Linear Regression, Clustering
-- **Advanced Modeling**: Applied sophisticated statistical techniques to solve real-world business problems.
+  <div class="trajectory-item">
+    <div class="trajectory-header">
+      <span class="trajectory-role">Systems Administrator</span>
+      <span class="trajectory-meta">2014 &ndash; 2015</span>
+    </div>
+    <div class="trajectory-org">BestBuy &bull; Infrastructure Operations</div>
+    <p class="trajectory-desc">
+      Executed infrastructure automation and database administration across manufacturing and non-profit client environments.
+    </p>
+  </div>
 
-### **Bachelor of Science in Information Studies** | University of South Florida | 2018
-- **Concentration**: Data Science & Analytics
-- **Recognition**: Dean’s List of Scholars, Bernard Oscher Lifelong Learning Scholarship Recipient
-- **Notable Project**: Designed comprehensive data pipelines and visualization systems to analyze complex behavior patterns.
----
+  <h3 class="section-heading">Education</h3>
+  <ul class="editorial-list">
+    <li><strong>Master of Applied Business Analytics</strong> &mdash; Jacksonville University (2022)</li>
+    <li><strong>BS in Information Studies (Data Science &amp; Analytics)</strong> &mdash; University of South Florida (2018; Dean&rsquo;s List, Bernard Osher Scholar)</li>
+  </ul>
+</section>
 
-## Recent Projects
+<section id="contact" class="chapter">
+  <span class="chapter-eyebrow">05 / Downloadable CV &amp; Direct Dialogue</span>
+  <h2 class="chapter-title">Principal Roles &amp; Agentic Architecture Advisory</h2>
 
-### **Advanced Time Series Analysis Dashboard**
-**Restaurant Sales Forecasting & Strategic Decision Making**
-
-A comprehensive business intelligence solution demonstrating advanced statistical analysis in real-world applications.
-
-**Key Deliverables:**
-- Advanced time series decomposition (STL) implementation
-- Interactive data visualization system
-- Seasonal pattern analysis and forecasting models
-- 12-week predictive forecasting capability
-- Strategic business insights and recommendations
-
-**Business Impact:**
-- Enhanced decision-making through data-driven insights
-- Improved forecasting accuracy for business planning
-- Streamlined reporting and analysis processes
-
-**[Explore the Dashboard](https://upsidetimeseries.allen.tools)** | **[Read the Technical Analysis](https://upsidetimeseries.allen.tools)**
-
----
-
-## Professional Services
-
-### **Business Intelligence & Analytics**
-- Predictive Analytics & Forecasting
-- Statistical Analysis & Modeling
-- Business Intelligence Solutions
-- Data Strategy & Implementation
-
-### **Technical Solutions**
-- Interactive Dashboard Development
-- Data Visualization & Reporting
-- Database Design & Optimization
-- System Integration & Automation
-
-### **Advanced Analytics**
-- Performance Analytics
-- Market Analysis & Insights
-- Operational Efficiency Optimization
-- Strategic Planning Support
-
----
-
-## Get In Touch
-
-Ready to transform your data into actionable business insights? Let's discuss how advanced analytics and business intelligence can drive your organization's success.
-
-**[Schedule a Consultation](/contact)** | **[Connect on LinkedIn](https://linkedin.com/in/allentools)**
+  <div class="signoff-box">
+    <h3>Start a Direct Engineering Conversation</h3>
+    <p>
+      Open for Principal Data Scientist, Agentic Systems Architect, and Lead AI/ML Engineering roles or focused technical advisory.
+    </p>
+    <div class="signoff-actions">
+      <button type="button" class="btn-editorial" data-copy-email="mr@allen.tools">Copy Email: mr@allen.tools</button>
+      <a href="mailto:mr@allen.tools?subject=Principal%20DS%20%2F%20Agentic%20Systems%20Inquiry" class="btn-editorial-secondary">Open Mail Client</a>
+      <a href="{{ '/assets/downloads/Allen_Tools_Resume.pdf' | relative_url }}" class="btn-editorial-secondary" download>Download CV (PDF)</a>
+      <a href="{{ '/assets/downloads/Allen_Tools_Resume.txt' | relative_url }}" class="btn-editorial-secondary" download>Download CV (TXT)</a>
+      <a href="https://github.com/kayfay" target="_blank" rel="noopener noreferrer" class="btn-editorial-secondary">GitHub: @kayfay</a>
+    </div>
+  </div>
+</section>
