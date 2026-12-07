@@ -1,94 +1,40 @@
-# DESIGN.md — Warm Editorial Architecture & Style Guide (`allen.tools`)
+# DESIGN.md — Stitch Design DNA & Warm Editorial Tokens (`allen.tools`)
 
-**Status:** Draft (Pending Phase 5 Approval)  
-**Aesthetic:** Warm Editorial Executive Dossier (ported from `ui-redesign` onto Jekyll)
-
----
-
-## 1. 2D Structural Layout Blueprint
-
-```text
-+--------------------------------------------------------------------------------------+
-|                                 allen.tools (1140px)                                 |
-+---------------------------+----------------------------------------------------------+
-|  STICKY LEFT RAIL (290px) |               FLOWING EDITORIAL DOSSIER                  |
-|  -----------------------  |                                                          |
-|  [Avatar: me.jpg 72x72]   |  [01 / EXECUTIVE POSITIONING & AGENT PHILOSOPHY]         |
-|  Allen Christopher Tools  |  Headline: Principal Data Scientist & Agentic Systems    |
-|  Principal DS • Agentic   |            Architect                                     |
-|  Systems • Spec-Driven    |  Lead Thesis + Operating Philosophy Blockquote           |
-|                           |  Top CTA Bar: [Copy Email] [Download PDF] [TXT] [GitHub] |
-|  DOSSIER INDEX            |  ------------------------------------------------------  |
-|  01 Executive Thesis      |  [02 / THE CORE COMPETENCY TRIAD]                        |
-|  02 Competency Triad      |  3-Pillar Structured Matrix:                             |
-|  03 Production Systems    |    I.   Autonomous AI Agents & Multi-Agent Harnesses     |
-|  04 Systems Foundation    |    II.  Quantitative Data Science & Deterministic ML     |
-|  05 Direct Dialogue       |    III. Specification-Driven Development & Reliability   |
-|                           |  ------------------------------------------------------  |
-|  DIRECT CHANNELS          |  [03 / PRODUCTION SYSTEMS & CASE STUDIES]                |
-|  • mr@allen.tools [Copy]  |  Each Case Study:                                        |
-|  • github.com/kayfay      |    - Title, Domain Eyebrow, Quantified Engineering Scope |
-|  • Resume: [PDF] [TXT]    |    - Problem / Architecture / Deterministic Outcomes     |
-|  • Web CV: [/resume]      |    - <details> [+] View System Architecture Diagram      |
-|                           |        └── Crisp Monospace ASCII Pipeline Blueprint      |
-|  [●] Open for Principal   |  Case Studies:                                           |
-|      DS / Agentic Roles   |    3.1 Commercial Hospitality & Smokehouse POS/COGS      |
-|      & Advisory           |    3.2 OpenJarvis Multi-Agent Harness & FreeLLMAPI       |
-|                           |    3.3 Jessie Colors Sensory-Safe Vision Pipeline        |
-|                           |    3.4 CareerScout Distributed Scraping Engine           |
-|                           |  ------------------------------------------------------  |
-|                           |  [04 / FOUNDATIONAL SYSTEMS HISTORY (15+ YEARS)]         |
-|                           |  Allen.Tools (2002–Present) • Kemper (2023) •            |
-|                           |  Mercedes-Benz (2021) • Florida Blue (2019) •            |
-|                           |  BestBuy (2014–2015) + Education (MS Analytics, BS IS)   |
-|                           |  ------------------------------------------------------  |
-|                           |  [05 / DOWNLOADABLE CV & DIRECT DIALOGUE CTA]            |
-|                           |  Signoff Box: [Copy mr@allen.tools] [Download PDF]       |
-|                           |               [Plain Text CV] [GitHub @kayfay]           |
-+---------------------------+----------------------------------------------------------+
-  Mobile (<= 860px): Single column; rail stacks cleanly on top; <pre> scrolls X-axis.
-```
+**Stitch Project:** `projects/8364753835162326406` (`allen.tools Mobile Dossier`)  
+**Stitch Design System:** `assets/3a9ef4d1268e4d32bdef1b1d7d8e4a96`  
+**Reference Exports:** `.loop/stitch_exports/batch1_mobile_dossier.{html,png}`  
+**Scope:** Mobile-only (`@media (max-width: 767px)`) interactive dossier; desktop (`>= 768px`) untouched.
 
 ---
 
-## 2. Design Tokens (Warm Editorial System)
+## 1. Color Tokens & WCAG Contrast Matrix
 
-| Token | Value | Usage |
-| :--- | :--- | :--- |
-| `--bg-paper` | `#FBF9F5` | Primary page canvas (warm archival paper) |
-| `--bg-rail` | `#F3EFE7` | Callout boxes, `<details>` panels, signoff box |
-| `--text-ink` | `#1B1A19` | Primary body & headings |
-| `--text-secondary` | `#5D5953` | Eyebrows, metadata, captions, secondary labels |
-| `--border-hairline` | `#DFD8CC` | 1px editorial dividers, table borders, rail border |
-| `--accent-rust` | `#943820` | Interactive links, eyebrows, primary hover accent |
-| `--code-bg` | `#EAE5DB` | Inline code & ASCII diagram surface |
-| `--sidebar-width` | `290px` | Desktop sticky rail width |
+| CSS Custom Property | Value | Role | Contrast on `#FBF9F5` |
+| :--- | :--- | :--- | :--- |
+| `--bg-paper` | `#FBF9F5` | Primary warm archival canvas (never `#FFFFFF`) | — |
+| `--bg-rail` | `#F3EFE7` | Secondary Bento stat cells, `[open]` accordion wash | — |
+| `--code-bg` | `#EAE5DB` | Inline `<code>`, ASCII `<pre>`, `:active` tap tint | — |
+| `--text-ink` | `#1B1A19` | Primary headings, body, solid primary dock CTA | `16.4:1` (AAA) |
+| `--text-secondary` | `#5D5953` | Eyebrows, metadata, stack lines, captions | `6.7:1` (AA+) |
+| `--border-hairline` | `#DFD8CC` | `1px` collapsed Bento dividers, ledger rules | — |
+| `--accent-rust` | `#943820` | Single restrained accent: numerals, links, `+`/`−` | `6.6:1` (AA+) |
+| `--status-green` | `#2E7D32` | Static `6px` availability dot only | `5.1:1` (AA) |
 
-### Typography
-- **Editorial Display & Body:** `'Newsreader', Georgia, serif` (`19px` desktop / `17px` mobile, `line-height: 1.72`)
-- **UI, Navigation, Metadata, Buttons:** `'Inter', -apple-system, BlinkMacSystemFont, sans-serif`
-- **Monospace (Code, Stack Tags, ASCII Diagrams):** `'JetBrains Mono', ui-monospace, SFMono-Regular, monospace`
+## 2. Typography Tokens (Anti-Template Stack)
 
----
+- `--font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;` (`font-optical-sizing: auto; font-kerning: normal;`)
+- `--font-ui: -apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, system-ui, sans-serif;` *(NO Inter, Geist, Space Grotesk, or Lucide)*
+- `--font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;` (`font-variant-numeric: tabular-nums` on metrics/dates; `font-variant-ligatures: none` on ASCII `<pre>`)
 
-## 3. Expandable `<details>` ASCII Architecture Component
+### Mobile Type Scale (`< 768px`)
+- Masthead / Eyebrows: `0.68rem` (`10.9px`) `JetBrains Mono`, uppercase, `letter-spacing: 0.1em`
+- Bento Display H1: `1.55rem` (`24.8px`) `Newsreader` 600, `line-height: 1.18`, `letter-spacing: -0.025em`, `text-wrap: balance`
+- Bento Metric Figures: `1.3rem` (`20.8px`) `JetBrains Mono` 500, `tabular-nums`
+- Chapter H2: `1.45rem` (`23.2px`) `Newsreader` 600, `line-height: 1.22`
+- Accordion / Card H3: `1.15rem` (`18.4px`) `Newsreader` 600, `line-height: 1.28`
+- Body Prose: `1rem` (`16px`–`17px`) `Newsreader` 400, `line-height: 1.6`, `text-wrap: pretty`
 
-Each production case study embeds a native HTML `<details class="arch-diagram">` block (zero JS required, accessible by keyboard):
-
-```html
-<details class="arch-diagram">
-  <summary>System Architecture Blueprint (Expand ASCII Diagram)</summary>
-  <pre><code>...crisp 68-column max ASCII diagram...</code></pre>
-</details>
-```
-
-- **Styling:** Hairline border (`var(--border-hairline)`), warm rail header (`var(--bg-rail)`), rust caret/indicator (`var(--accent-rust)`), monospace `<pre>` with `font-size: 0.76rem`, `line-height: 1.45`, and `overflow-x: auto` so mobile viewports (`390px`) never experience horizontal page overflow.
-- **Width Discipline:** ASCII diagrams target `<= 72` characters per line so they fit cleanly on desktop without horizontal scrolling.
-
----
-
-## 4. Resume Deliverable Design (`Allen_Tools_Resume.pdf` & `.txt`)
-
-- **Single Source:** `resume.md` (with Jekyll front matter so `/resume` also renders cleanly on the web).
-- **PDF Output (`assets/downloads/Allen_Tools_Resume.pdf`):** Generated via pure-Python stdlib PDF 1.4 writer (`generate_resume.py`). Clean US Letter (`612 x 792 pt`), `0.6 in` margins, dark navy/charcoal typographic hierarchy (`Helvetica-Bold` / `Helvetica`), automatic line wrapping and pagination, ATS-selectable text streams.
-- **Plain Text Output (`assets/downloads/Allen_Tools_Resume.txt`):** Clean 80-column formatted plaintext CV for direct recruiter/ATS pasting.
+## 3. Spatial Scale & Radius
+- `8px` rhythm: `--sp-1: 0.25rem`, `--sp-2: 0.5rem`, `--sp-3: 0.75rem`, `--sp-4: 1rem`, `--sp-5: 1.5rem`, `--sp-6: 2rem`
+- Unified corner radius: `--radius-editorial: 2px` (zero `16px+` rounded SaaS cards, zero drop shadows, zero glassmorphism).
+- Touch target floor: `min-height: 48px` on all links/buttons/jump-tabs; `min-height: 56px` on `<details>` experience summaries.

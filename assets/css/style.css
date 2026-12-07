@@ -47,7 +47,7 @@ body {
   position: sticky;
   top: 3rem;
   align-self: start;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
   font-size: 0.85rem;
   border-right: 1px solid var(--border-hairline);
   padding-right: 2.5rem;
@@ -197,7 +197,7 @@ body {
 }
 
 .copy-email-inline .copy-tag {
-  font-family: 'Inter', sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
   font-size: 0.68rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -320,7 +320,7 @@ p {
 p.lead-paragraph {
   font-size: 1.2rem;
   line-height: 1.62;
-  color: #111;
+  color: var(--text-ink);
 }
 
 /* ── Manifesto Pull Quote ── */
@@ -359,7 +359,7 @@ p.lead-paragraph {
 
 .btn-editorial,
 .btn-editorial-secondary {
-  font-family: 'Inter', sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
   font-size: 0.82rem;
   font-weight: 600;
   padding: 0.62rem 1.1rem;
@@ -619,7 +619,7 @@ details.arch-diagram pre code {
 }
 
 .trajectory-org {
-  font-family: 'Inter', sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
   font-size: 0.82rem;
   font-weight: 600;
   color: var(--accent-rust);
@@ -723,6 +723,114 @@ a:hover {
   }
 }
 
+/* ── Mobile-Only Visibility & Accessibility Utilities ── */
+.mobile-only {
+  display: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: var(--text-ink);
+  color: var(--bg-paper);
+  padding: 0.75rem 1rem;
+  min-height: 48px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  text-decoration: none;
+}
+
+.skip-link:focus-visible {
+  left: 0.75rem;
+  top: 0.75rem;
+}
+
+/* Desktop keeps experience <details> permanently flat and open */
+@media (min-width: 768px) {
+  .exp-accordion {
+    padding: 1.45rem 0;
+    border-bottom: 1px solid var(--border-hairline);
+  }
+  .exp-accordion:first-of-type {
+    border-top: 1px solid var(--border-hairline);
+  }
+  .exp-accordion summary {
+    list-style: none;
+    pointer-events: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+  .exp-accordion summary::-webkit-details-marker {
+    display: none;
+  }
+  .exp-summary-title {
+    font-family: 'Newsreader', Georgia, serif;
+    font-size: 1.26rem;
+    font-weight: 600;
+    color: var(--text-ink);
+    display: block;
+  }
+  .exp-summary-org {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--accent-rust);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    display: block;
+    margin-top: 0.15rem;
+  }
+  .exp-summary-date {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.76rem;
+    color: var(--text-secondary);
+  }
+  .exp-body {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text-ink);
+  }
+}
+
+/* ── Global Accessibility: Focus Visible & Reduced Motion ── */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+[tabindex="0"]:focus-visible {
+  outline: 2px solid var(--accent-rust);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 /* ── Print Stylesheet ── */
 @media print {
   body {
@@ -739,8 +847,10 @@ a:hover {
 
   .sidebar,
   .cta-bar,
-  .signoff-actions {
-    display: none;
+  .signoff-actions,
+  .mobile-dock,
+  .mobile-only {
+    display: none !important;
   }
 
   details.arch-diagram {

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>allen.tools — Mobile Dossier Visual Diff Gallery</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 2rem;
+      background: #F3EFE7;
+      color: #1B1A19;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    }
+    h1 {
+      font-size: 1.4rem;
+      margin: 0 0 0.35rem;
+    }
+    p.meta {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      color: #5D5953;
+      margin: 0 0 1.75rem;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: flex-start;
+    }
+    .frame-card {
+      background: #FBF9F5;
+      border: 1px solid #DFD8CC;
+      padding: 1rem;
+    }
+    .frame-label {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #943820;
+      margin-bottom: 0.65rem;
+    }
+    iframe {
+      border: 1px solid #DFD8CC;
+      background: #FBF9F5;
+      display: block;
+    }
+    .stitch-ref img {
+      width: 375px;
+      height: auto;
+      border: 1px solid #DFD8CC;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <h1>allen.tools — Mobile Dossier Visual Diff Gallery</h1>
+  <p class="meta">Serve via <code>python3 preview.py</code> and open <code>/progress.html</code> to inspect live viewports side-by-side against the Stitch reference export.</p>
+
+  <div class="gallery">
+    <div class="frame-card stitch-ref">
+      <div class="frame-label">Stitch Reference Render (390px @2x)</div>
+      <img src=".loop/stitch_exports/batch1_mobile_dossier.png" alt="Google Stitch Mobile Dossier Reference Render">
+    </div>
+
+    <div class="frame-card">
+      <div class="frame-label">Live Mobile — 375 &times; 812 (iPhone Standard)</div>
+      <iframe src="/" width="375" height="812" title="375x812 mobile preview"></iframe>
+    </div>
+
+    <div class="frame-card">
+      <div class="frame-label">Live Mobile — 390 &times; 844 (iPhone 14/15)</div>
+      <iframe src="/" width="390" height="844" title="390x844 mobile preview"></iframe>
+    </div>
+
+    <div class="frame-card">
+      <div class="frame-label">Live Mobile — 320 &times; 568 (Ultra-Narrow)</div>
+      <iframe src="/" width="320" height="568" title="320x568 mobile preview"></iframe>
+    </div>
+
+    <div class="frame-card">
+      <div class="frame-label">Live Desktop Baseline — 1280 &times; 800 (Zero Regressions)</div>
+      <iframe src="/" width="1280" height="800" title="1280x800 desktop preview"></iframe>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Allen C. Tools — Executive Digital Dossier</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "outline": "#89726c",
+            "surface": "#fdf8f6",
+            "inverse-primary": "#ffb4a2",
+            "on-tertiary-fixed": "#001f29",
+            "background": "#fdf8f6",
+            "surface-container": "#f2edeb",
+            "on-tertiary-fixed-variant": "#004d63",
+            "tertiary": "#004457",
+            "on-secondary-container": "#217128",
+            "surface-dim": "#ddd9d7",
+            "outline-variant": "#ddc0b9",
+            "surface-container-low": "#f7f3f0",
+            "secondary-fixed": "#a3f69c",
+            "on-secondary-fixed-variant": "#005312",
+            "secondary": "#1b6d24",
+            "on-primary": "#ffffff",
+            "on-primary-fixed": "#3c0800",
+            "on-secondary": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "surface-variant": "#e6e2df",
+            "primary-fixed": "#ffdbd2",
+            "secondary-container": "#a0f399",
+            "primary-container": "#943820",
+            "on-surface": "#1c1b1a",
+            "primary-fixed-dim": "#ffb4a2",
+            "surface-tint": "#9f4028",
+            "on-primary-container": "#ffbbaa",
+            "on-tertiary-container": "#90d4f1",
+            "secondary-fixed-dim": "#88d982",
+            "surface-container-lowest": "#ffffff",
+            "inverse-on-surface": "#f4f0ee",
+            "on-error": "#ffffff",
+            "on-primary-fixed-variant": "#802913",
+            "tertiary-fixed": "#bbe9ff",
+            "on-secondary-fixed": "#002204",
+            "surface-container-highest": "#e6e2df",
+            "on-background": "#1c1b1a",
+            "tertiary-container": "#005d76",
+            "surface-container-high": "#ece7e5",
+            "error-container": "#ffdad6",
+            "on-surface-variant": "#56423d",
+            "error": "#ba1a1a",
+            "on-error-container": "#93000a",
+            "tertiary-fixed-dim": "#8cd0ed",
+            "inverse-surface": "#31302f",
+            "primary": "#75210b",
+            "surface-bright": "#fdf8f6"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin": "1.25rem",
+            "gutter": "1rem",
+            "space-xl": "2.5rem",
+            "space-md": "1rem",
+            "space-lg": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "body-md": ["Newsreader"],
+            "headline-sm": ["Newsreader"],
+            "control-sm": ["system-ui"],
+            "label-eyebrow": ["JetBrains Mono"],
+            "body-lg": ["Newsreader"],
+            "body-sm": ["Newsreader"],
+            "control-md": ["system-ui"],
+            "headline-md": ["Newsreader"],
+            "display-lg": ["Newsreader"],
+            "headline-lg": ["Newsreader"],
+            "label-code": ["JetBrains Mono"],
+            "label-metric": ["JetBrains Mono"]
+          },
+          "fontSize": {
+            "body-md": ["15px", { "lineHeight": "23px", "fontWeight": "400" }],
+            "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "500" }],
+            "control-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "label-eyebrow": ["11px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "body-lg": ["17px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "body-sm": ["13px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "control-md": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+            "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "display-lg": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "headline-lg": ["26px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "label-code": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "label-metric": ["14px", { "lineHeight": "20px", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    details > summary {
+      list-style: none;
+    }
+    details > summary::-webkit-details-marker {
+      display: none;
+    }
+    details[open] .toggle-plus {
+      display: none;
+    }
+    details:not([open]) .toggle-minus {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-surface-container-high selection:text-on-surface">
+<div class="max-w-[375px] mx-auto min-h-screen bg-surface border-x border-outline-variant relative pb-24">
+<header class="w-full px-margin py-2.5 border-b border-outline-variant flex items-center justify-between bg-surface">
+<span class="font-label-eyebrow text-label-eyebrow text-on-surface-variant">ALLEN.TOOLS / DOSSIER 2026</span>
+<span class="font-label-eyebrow text-label-eyebrow text-primary-container">REV. 04</span>
+</header>
+<main>
+<section class="border-b border-outline-variant" id="triad">
+<div class="p-margin border-b border-outline-variant flex items-start gap-3.5">
+<img alt="Allen C. Tools" class="w-14 h-14 object-cover border border-outline-variant rounded-[2px] shrink-0 grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbjqXEkbfmNNDn0DZ-Qyan7qaoiHoTNyDpoIy-_TD_xhzYpkAE2HEoeEsntRiasBdMR9B8dvHrsTp3o6kbWqrgqBL9Is-uDrInvsjt1twhvz5IM4_U28460gfV9c3TbrVx1amfyxnd6ZRogULcyTsmWECy7G2fwVs8DcrdP-6wNfwYgnqcOY-2aCUrY0L0m458djYLtCOXvH3m-1C1vY4Lt0FunsZ2qzo09qs4Q9vkkQ0dyW97gcBrbbeIvRM7zw"/>
+<div class="min-w-0 flex-1">
+<h1 class="font-headline-md text-headline-md text-on-surface">Allen C. Tools</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Principal Data Scientist &amp; Agentic Systems Architect</p>
+<div class="flex items-center gap-1.5 mt-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary shrink-0"></span>
+<span class="font-label-eyebrow text-label-eyebrow text-on-surface-variant truncate">Principal DS / Agentic Advisory • Jacksonville, FL</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 border-b border-outline-variant">
+<div class="px-margin py-3 border-r border-outline-variant">
+<div class="font-label-metric text-label-metric text-on-surface tabular-nums">15+ YRS</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Linux, Data &amp; ML</div>
+</div>
+<div class="px-margin py-3">
+<div class="font-label-metric text-label-metric text-on-surface tabular-nums">4 SYSTEMS</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Production Shipped</div>
+</div>
+</div>
+<div class="grid grid-cols-2 border-b border-outline-variant">
+<div class="px-margin py-3 border-r border-outline-variant">
+<div class="font-label-metric text-label-metric text-on-surface tabular-nums">0-TOKEN</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Nominal Telemetry</div>
+</div>
+<div class="px-margin py-3">
+<div class="font-label-metric text-label-metric text-on-surface tabular-nums">PAL</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Deterministic Python</div>
+</div>
+</div>
+<div class="px-margin py-4 border-b border-outline-variant bg-surface-container-low">
+<blockquote class="font-body-md text-body-md italic text-on-surface">
+            “LLMs plan, route, and synthesize; deterministic Python, SQL, and verification gates own every number, state transition, and operational action.”
+          </blockquote>
+</div>
+<nav aria-label="Dossier Index" class="px-margin h-12 flex items-center justify-between font-label-eyebrow text-label-eyebrow">
+<a class="text-on-surface hover:text-primary-container transition-colors py-2" href="#triad"><span class="text-primary-container">01</span> Triad</a>
+<span class="text-outline-variant">·</span>
+<a class="text-on-surface hover:text-primary-container transition-colors py-2" href="#systems"><span class="text-primary-container">02</span> Systems</a>
+<span class="text-outline-variant">·</span>
+<a class="text-on-surface hover:text-primary-container transition-colors py-2" href="#history"><span class="text-primary-container">03</span> History</a>
+<span class="text-outline-variant">·</span>
+<a class="text-on-surface hover:text-primary-container transition-colors py-2" href="#cv"><span class="text-primary-container">04</span> CV</a>
+</nav>
+</section>
+<section class="pt-space-xl border-b border-outline-variant" id="systems">
+<div class="px-margin pb-3 border-b border-outline-variant flex items-baseline gap-2.5">
+<span class="font-label-eyebrow text-label-eyebrow text-primary-container">02</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Three Pillars of Production Intelligence</h2>
+</div>
+<div class="divide-y divide-outline-variant">
+<article class="px-margin py-4">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">I. Autonomous AI Agents</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1.5">
+              Multi-step tool-use orchestration with strict state machines, bounded retries, and deterministic verification gates before external side effects.
+            </p>
+<p class="font-label-code text-label-code text-on-surface-variant mt-2.5">
+              Python · LangGraph · Pydantic · MCP · Tool-Calling
+            </p>
+</article>
+<article class="px-margin py-4">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">II. Quantitative DS &amp; Deterministic ML</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1.5">
+              Program-Aided Language (PAL) pipelines where symbolic math, SQL aggregations, and statistical models execute outside the token stream.
+            </p>
+<p class="font-label-code text-label-code text-on-surface-variant mt-2.5">
+              SQL · DuckDB · Polars · scikit-learn · PyTorch
+            </p>
+</article>
+<article class="px-margin py-4">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">III. Spec-Driven Development &amp; Reliability</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1.5">
+              Zero-token nominal telemetry, contract-first schemas, and automated regression harnesses engineered for regulated enterprise environments.
+            </p>
+<p class="font-label-code text-label-code text-on-surface-variant mt-2.5">
+              Linux · Docker · CI/CD · OpenTelemetry · Pytest
+            </p>
+</article>
+</div>
+</section>
+<section class="pt-space-xl" id="history">
+<div class="px-margin pb-3 border-b border-outline-variant">
+<div class="flex items-baseline justify-between">
+<div class="flex items-baseline gap-2.5">
+<span class="font-label-eyebrow text-label-eyebrow text-primary-container">03</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Experience Ledger</h2>
+</div>
+<span class="font-label-eyebrow text-label-eyebrow text-on-surface-variant">5 ROLES · TAP TO EXPAND</span>
+</div>
+</div>
+<div class="divide-y divide-outline-variant border-b border-outline-variant">
+<details class="group open:bg-surface-container-low open:border-l-2 open:border-l-primary-container transition-colors" open="">
+<summary class="px-margin min-h-[56px] py-3 flex items-center justify-between cursor-pointer select-none">
+<div class="min-w-0 pr-3">
+<div class="font-headline-sm text-headline-sm text-on-surface">Allen.Tools</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Principal Advisory &amp; Systems</div>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<span class="font-label-metric text-label-metric text-on-surface-variant tabular-nums">2002–Present</span>
+<span class="font-label-metric text-label-metric text-primary-container w-3 text-center toggle-plus">+</span>
+<span class="font-label-metric text-label-metric text-primary-container w-3 text-center toggle-minus">-</span>
+</div>
+</summary>
+<div class="px-margin pb-4 pt-1 space-y-2.5">
+<div>
+<div class="flex items-baseline justify-between">
+<span class="font-body-md text-body-md text-on-surface font-medium">Data Science &amp; Agentic Systems</span>
+<span class="font-label-code text-label-code text-on-surface-variant tabular-nums">2015–Present</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                  Architected deterministic LLM routing, PAL analytics engines, and production RAG/agentic workflows for executive decision support.
+                </p>
+</div>
+<div>
+<div class="flex items-baseline justify-between">
+<span class="font-body-md text-body-md text-on-surface font-medium">Systems Engineering</span>
+<span class="font-label-code text-label-code text-on-surface-variant tabular-nums">2006–Present</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                  Linux infrastructure, automated deployment pipelines, and high-availability data storage architecture.
+                </p>
+</div>
+</div>
+</details>
+<details class="group open:bg-surface-container-low open:border-l-2 open:border-l-primary-container transition-colors">
+<summary class="px-margin min-h-[56px] py-3 flex items-center justify-between cursor-pointer select-none">
+<div class="min-w-0 pr-3">
+<div class="font-headline-sm text-headline-sm text-on-surface">Kemper</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Enterprise PII Governance</div>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<span class="font-label-metric text-label-metric text-on-surface-variant tabular-nums">2023</span>
+<span class="font-label-metric text-label-metric text-primary-container w-3 text-center toggle-plus">+</span>
+<span class="font-label-metric text-label-metric text-primary-container w-3 text-center toggle-minus">-</span>
+</div>
+</summary>
+<div class="px-margin pb-4 pt-1">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Led automated PII classification, data lineage auditing, and compliance guardrails across enterprise insurance data lakes.
+              </p>
+</div>
+</details>
+<details class="group open:bg-surface-container-low open:border-l-2 open:border-l-primary-container transition-colors">
+<summary class="px-margin min-h-[56px] py-3 flex items-center justify-between cursor-pointer select-none">
+<div class="min-w-0 pr-3">
+<div class="font-headline-sm text-headline-sm text-on-surface">Mercedes-Benz</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Supply Chain Workflows</div>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<span class="font-label-metric text-label-metric text-on-surface-variant tabular-nums">2021</span>
+<span class="font-label-metric text-label-metric text-primary-container w-3 text-center toggle-plus">+</span>
+<span class="font-label-metric text-label-metric text-primary-container w-3 text-center toggle-minus">-</span>
+</div>
+</summary>
+<div class="px-margin pb-4 pt-1">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Engineered predictive inventory routing and logistics exception workflows for North American parts distribution.
+              </p>
+</div>
+</details>
+<details class="group open:bg-surface-container-low open:border-l-2 open:border-l-primary-container transition-colors">
+<summary class="px-margin min-h-[56px] py-3 flex items-center justify-between cursor-pointer select-none">
+<div class="min-w-0 pr-3">
+<div class="font-headline-sm text-headline-sm text-on-surface">Florida Blue</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">NLP &amp; Clickstream Analytics</div>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<span class="font-label-metric text-label-metric text-on-surface-variant tabular-nums">2019</span>
+<span class="font-label-metric text-label-metric text-primary-container w-3 text-center toggle-plus">+</span>
+<span class="font-label-metric text-label-metric text-primary-container w-3 text-center toggle-minus">-</span>
+</div>
+</summary>
+<div class="px-margin pb-4 pt-1">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Built member-portal clickstream attribution models and clinical text NLP pipelines for healthcare operations.
+              </p>
+</div>
+</details>
+<details class="group open:bg-surface-container-low open:border-l-2 open:border-l-primary-container transition-colors">
+<summary class="px-margin min-h-[56px] py-3 flex items-center justify-between cursor-pointer select-none">
+<div class="min-w-0 pr-3">
+<div class="font-headline-sm text-headline-sm text-on-surface">BestBuy</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Infrastructure Operations</div>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<span class="font-label-metric text-label-metric text-on-surface-variant tabular-nums">2014–2015</span>
+<span class="font-label-metric text-label-metric text-primary-container w-3 text-center toggle-plus">+</span>
+<span class="font-label-metric text-label-metric text-primary-container w-3 text-center toggle-minus">-</span>
+</div>
+</summary>
+<div class="px-margin pb-4 pt-1">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Managed retail systems reliability, hardware diagnostics, and POS network operations.
+              </p>
+</div>
+</details>
+</div>
+<div class="px-margin py-4 border-b border-outline-variant" id="cv">
+<div class="font-label-eyebrow text-label-eyebrow text-on-surface-variant mb-2.5">EDUCATION</div>
+<div class="space-y-2">
+<div class="flex items-baseline justify-between gap-2">
+<div>
+<div class="font-body-md text-body-md text-on-surface">MS Applied Business Analytics</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Jacksonville University</div>
+</div>
+<span class="font-label-metric text-label-metric text-on-surface-variant tabular-nums shrink-0">2022</span>
+</div>
+<div class="flex items-baseline justify-between gap-2 pt-2 border-t border-outline-variant">
+<div>
+<div class="font-body-md text-body-md text-on-surface">BS Information Studies</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">University of South Florida</div>
+</div>
+<span class="font-label-metric text-label-metric text-on-surface-variant tabular-nums shrink-0">2018</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[375px] bg-surface border-t border-x border-outline-variant z-50 pb-[env(safe-area-inset-bottom)]">
+<div class="grid grid-cols-3 divide-x divide-outline-variant">
+<button class="min-h-[54px] bg-on-surface text-surface flex flex-col items-center justify-center px-2 py-2 hover:bg-inverse-surface active:bg-on-surface-variant transition-colors cursor-pointer" id="copy-email-btn" type="button">
+<span class="font-label-eyebrow text-label-eyebrow">EMAIL</span>
+<span class="font-control-sm text-control-sm text-surface-container-high mt-0.5" id="copy-email-caption">Copy</span>
+</button>
+<a class="min-h-[54px] bg-surface text-on-surface flex flex-col items-center justify-center px-2 py-2 hover:bg-surface-container-low active:bg-surface-container-high transition-colors" href="https://github.com/kayfay" rel="noopener noreferrer" target="_blank">
+<span class="font-label-eyebrow text-label-eyebrow">GITHUB</span>
+<span class="font-control-sm text-control-sm text-on-surface-variant mt-0.5">@kayfay</span>
+</a>
+<a class="min-h-[54px] bg-surface text-on-surface flex flex-col items-center justify-center px-2 py-2 hover:bg-surface-container-low active:bg-surface-container-high transition-colors" href="#cv">
+<span class="font-label-eyebrow text-label-eyebrow">PDF CV</span>
+<span class="font-control-sm text-control-sm text-primary-container mt-0.5">Download</span>
+</a>
+</div>
+</footer>
+</div>
+<script>
+    (function () {
+      const emailBtn = document.getElementById('copy-email-btn');
+      const emailCaption = document.getElementById('copy-email-caption');
+      if (emailBtn && emailCaption) {
+        emailBtn.addEventListener('click', function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText('allen@allen.tools').catch(function () {});
+          }
+          emailCaption.textContent = 'Copied';
+          setTimeout(function () {
+            emailCaption.textContent = 'Copy';
+          }, 1800);
+        });
+      }
+    })();
+  </script>
+</body></html>

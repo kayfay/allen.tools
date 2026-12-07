@@ -1,42 +1,30 @@
-# AGENTS.md — Standing Blueprint for `allen.tools`
+# AGENTS.md — Cross-Harness Router (`allen.tools` Mobile Dossier)
 
-## 1. Mission & Positioning
-- **Repository:** `kayfay/allen.tools` (GitHub Pages / Jekyll static site at `https://allen.tools`)
-- **Identity:** Allen Christopher Tools — **Principal Data Scientist, Autonomous Agentic Systems Architect, and Specification-Driven Engineering Lead**
-- **Core Triad:**
-  1. Autonomous AI Agents & Multi-Agent Harness Architecture
-  2. Quantitative Data Science & Deterministic ML (PAL boundaries)
-  3. Specification-Driven Development (SDD) & Systems Reliability
+## 1. Project Overview & Zero-Build Invariant
+- **Repository:** `kayfay/allen.tools` (GitHub Pages static site: `_layouts/default.html`, `index.md`, `resume.md`, `assets/css/style.css`).
+- **Zero-Build Invariant:** Static HTML/CSS only. No bundlers, no React/Next.js, no Node/npm build pipeline.
+- **Desktop Sacred Invariant:** All mobile dossier UI MUST be isolated behind `@media (max-width: 767px)`. Desktop (`>= 768px`) remains completely untouched.
 
-## 2. Architecture & Asset Directories
-- `_config.yml` — Jekyll site configuration (GitHub Pages compatible, zero unsupported plugins)
-- `_layouts/default.html` — Warm Editorial two-column sticky-rail layout (responsive 390px–4K)
-- `assets/css/style.css` — Design tokens, typography, `<details>` ASCII diagram styling, print/mobile rules
-- `assets/downloads/` — Compiled resume deliverables (`Allen_Tools_Resume.pdf`, `Allen_Tools_Resume.txt`)
-- `index.md` — Executive portfolio & sanitized production case studies
-- `resume.md` — Single-source-of-truth Markdown CV (compiles to PDF + TXT via Python)
-- `generate_resume.py` — Zero-external-dependency Python compiler (`resume.md` -> PDF + TXT)
-- `read_resume_source.py` — Parser/parity verifier for `resume.md` and `index.md`
-- `backups/` — Pre-overhaul baseline archives (excluded from site output)
-- `.loop/` — Durable externalized state (`prd.json`, `patterns.md`, `log.md`)
+## 2. Design & Anti-Slop Rules (Restrained Editorial Craft)
+- **Surface & Palette:** Warm-neutral near-white (`#FBF9F5` / `#F3EFE7`) or refined dark if chosen in Phase 1, high-contrast ink (`#1B1A19`), **one** restrained accent (`#943820`). Never pure `#FFFFFF` page background.
+- **Typography:** Hierarchy via typography, spacing, and alignment (`Newsreader`, system sans, `JetBrains Mono` for code/metrics). **Never** use Inter, Geist, Space Grotesk, or Lucide defaults.
+- **Real Content Only:** Source all copy, metrics, roles, and case studies strictly from `index.md` / `resume.md`. Never invent testimonials, logos, or metrics.
+- **Mobile Ergonomics:** `>= 48px` touch targets, `touch-action: pan-y` on horizontal swipe containers, `env(safe-area-inset-bottom)` on the Sticky Thumb-Zone Dock, `prefers-reduced-motion` respected.
+- **Forbidden Clutter:** No harsh gradients, neon/purple-black themes, radial orbs, dot grids, liquid glass, decorative stripes, sparkle icons, emojis, animated arrows, or heavy drop shadows.
 
-## 3. Build & Verification Commands
-- **Jekyll Build (when Ruby/Bundler installed):** `bundle exec jekyll build`
-- **Resume Compilation (Tier 1/2):** `python3 generate_resume.py`
-- **Source Parity Check:** `python3 read_resume_source.py --verify-parity`
-- **Privacy Guardrail (Mandatory Tier 1 Gate):**
-  ```bash
-  ! grep -riE "yellow[ -]?rose|yrbbq" index.md resume.md _layouts/ assets/ generate_resume.py read_resume_source.py
-  ```
-  Must exit `0` (zero matches).
+## 3. Google Stitch MCP Protocol
+- Config: `.agents/mcp_config.json` (`https://stitch.googleapis.com/mcp`, `X-Goog-Api-Key: ${STITCH_API_KEY}`).
+- Workflow: `generate_screen_from_text` → `extract_design_context` (save to `DESIGN.md`) → `fetch_screen_code` & `fetch_screen_image` (save to `.loop/stitch_exports/`).
 
-## 4. Hard Invariants & Guardrails
-- **Privacy Invariant:** Strictly zero mentions of private hospitality/restaurant brand names or trade marks anywhere in published site files, comments, metadata, or generated CV deliverables. Refer solely to **Commercial Hospitality & Smokehouse POS/COGS Platform (Confidential Commercial Client)**.
-- **Contact Invariant:** Use `mr@allen.tools` (with copy-to-clipboard UX) and `https://github.com/kayfay`. Do NOT include deactivated LinkedIn or `science.allen.tools` links.
-- **No Production Edits Before Spec Approval:** All changes to `_config.yml`, `_layouts/`, `assets/`, `index.md`, `resume.md`, `generate_resume.py`, and `read_resume_source.py` are gated behind user approval of `SPEC.md`, `DESIGN.md`, and `PLAN.md`.
-- **Single-Source Parity:** `index.md` and `resume.md` must stay factually aligned on titles, dates, metrics, and case studies.
+## 4. Reference Routing Table (Route, Don't Dump)
+- **Design DNA:** `DESIGN.md`
+- **Active Specs:** `docs/specs/mobile-dossier/{requirements.md, design.md, tasks.md}`
+- **Loop State & Catalog:** `.loop/{contract.json, patterns.md, log.md, recommendations_300.md, stitch_exports/}`
+- **Deterministic Guardrails:** `.agents/mcp_config.json`, `.agents/hooks.json`, `.claude/settings.json`, `.agents/hooks/`
+- **Resume Compiler & Parity:** `generate_resume.py`, `read_resume_source.py`
 
-## 5. Tone, Voice & Engineering Standards
-- **Voice:** Quantitative, systems-first, authoritative, and evidence-grounded.
-- **Forbidden Fluff:** No generic "vibe coding" hype, no vague "passionate about AI" filler. Foreground concrete mechanisms: latency/token budgets, FSRS decay, SQLite cooldown firewalls, deterministic Python math (`scipy`, `numpy`, `sklearn`, `pandas`), CIE-LAB/EDT vision math, and EARS/3-tier verification gates.
-- **Visual Aesthetic:** Warm Editorial (`#FBF9F5` paper, `#F3EFE7` rail, `#1B1A19` ink, `#943820` rust accent, `Newsreader` + `Inter` + `JetBrains Mono`). Zero heavy JS frameworks.
+## 5. Verification & Anti-Scope-Creep Guardrails
+- Always diff changes against `docs/specs/mobile-dossier/tasks.md` before finishing.
+- `.agents/hooks/` and `.github/` are strictly read-only after Phase 0.
+- `PostToolUse` sensors verify `@media (max-width: 767px)` isolation and zero horizontal overflow (`320px`, `375x812`, `390x844`, `1280x800`).
+- **Privacy Invariant:** Zero mentions of private hospitality brand names (`yellow[ -]?rose|yrbbq`). Refer solely to **Commercial Hospitality & Smokehouse POS/COGS Platform (Confidential Commercial Client)**.

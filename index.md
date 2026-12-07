@@ -5,6 +5,69 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
 ---
 
 <section id="positioning" class="chapter">
+  <!-- Mobile-Only Masthead, Hairline Bento Hero & Jump Strip (< 768px) -->
+  <div class="mobile-only">
+    <div class="mobile-masthead">
+      <strong>ALLEN.TOOLS</strong>
+      <span>DOSSIER 2026</span>
+    </div>
+
+    <div class="mobile-bento">
+      <div class="bento-cell bento-cell--full">
+        <div class="bento-identity">
+          <div class="bento-avatar">
+            <img src="{{ '/me.jpg' | relative_url }}" alt="Allen Christopher Tools" width="56" height="56" decoding="async" fetchpriority="high">
+          </div>
+          <div>
+            <h1 class="bento-name">Allen C. Tools</h1>
+            <p class="bento-role">Principal Data Scientist &amp; Agentic Systems Architect</p>
+          </div>
+        </div>
+        <div class="bento-status" role="status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Principal DS / Agentic Advisory &bull; Jacksonville, FL</span>
+        </div>
+      </div>
+
+      <div class="bento-cell bento-cell--stat">
+        <span class="bento-eyebrow">Tenure</span>
+        <span class="bento-metric">15<sup>+</sup> YRS</span>
+        <span class="bento-metric-sub">Linux, Data &amp; ML</span>
+      </div>
+
+      <div class="bento-cell bento-cell--stat">
+        <span class="bento-eyebrow">Production</span>
+        <span class="bento-metric">4 SYSTEMS</span>
+        <span class="bento-metric-sub">Shipped End-to-End</span>
+      </div>
+
+      <div class="bento-cell bento-cell--stat">
+        <span class="bento-eyebrow">Runtime</span>
+        <span class="bento-metric">0-TOKEN</span>
+        <span class="bento-metric-sub">Nominal Telemetry</span>
+      </div>
+
+      <div class="bento-cell bento-cell--stat">
+        <span class="bento-eyebrow">Boundary</span>
+        <span class="bento-metric">PAL</span>
+        <span class="bento-metric-sub">Deterministic Python</span>
+      </div>
+
+      <div class="bento-cell bento-cell--full">
+        <p class="bento-manifesto">
+          &ldquo;LLMs plan, route, and synthesize; deterministic Python, SQL, and verification gates own every number, state transition, and operational action.&rdquo;
+        </p>
+      </div>
+    </div>
+
+    <nav class="mobile-jump-strip" aria-label="Section shortcuts">
+      <a href="#competencies"><span>01</span> Triad</a>
+      <a href="#case-studies"><span>02</span> Systems</a>
+      <a href="#history"><span>03</span> History</a>
+      <a href="{{ '/resume' | relative_url }}"><span>04</span> Web CV</a>
+    </nav>
+  </div>
+
   <span class="chapter-eyebrow">01 / Executive Positioning &amp; Agent Philosophy</span>
   <h2 class="chapter-title">Principal Data Scientist &amp; Agentic Systems Architect</h2>
 
@@ -72,7 +135,9 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
 <section id="case-studies" class="chapter">
   <span class="chapter-eyebrow">03 / Production Systems &amp; Case Studies</span>
   <h2 class="chapter-title">Evidence-Grounded Architecture in Production</h2>
+  <span id="case-swipe-counter" class="exp-hint mobile-only">01 of 04 &bull; Swipe horizontally or tap a tab below</span>
 
+  <div class="case-swipe-track" role="region" aria-label="Production Case Studies — swipe horizontally" tabindex="0">
   <!-- Case Study 3.1 -->
   <article class="case-study" id="case-hospitality">
     <span class="case-meta">Case 01 &bull; Operational Intelligence &amp; Econometric Depletion</span>
@@ -243,6 +308,14 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
  [Structured Employer &amp; Role Intelligence Store]</code></pre>
     </details>
   </article>
+  </div>
+
+  <nav class="case-jump-bar mobile-only" aria-label="Case study quick jump">
+    <a href="#case-hospitality" class="is-active" data-case-tab="case-hospitality"><span>01</span>POS</a>
+    <a href="#case-openjarvis" data-case-tab="case-openjarvis"><span>02</span>Jarvis</a>
+    <a href="#case-jessie-colors" data-case-tab="case-jessie-colors"><span>03</span>Vision</a>
+    <a href="#case-careerscout" data-case-tab="case-careerscout"><span>04</span>ATS</a>
+  </nav>
 </section>
 
 <section id="history" class="chapter">
@@ -253,67 +326,90 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
     15+ years of Debian/Linux administration, network operations, enterprise PII governance, and software engineering (Python, Bash, Git, Docker).
   </p>
 
-  <div class="trajectory-item">
-    <div class="trajectory-header">
-      <span class="trajectory-role">Principal Consultant, Data Scientist &amp; Systems Architect</span>
-      <span class="trajectory-meta">2002 &ndash; Present</span>
-    </div>
-    <div class="trajectory-org">Allen.Tools &bull; Tampa &amp; Jacksonville, FL</div>
-    <p class="trajectory-desc">
+  <span class="exp-hint mobile-only">5 Roles &bull; Tap to expand</span>
+
+  <details class="exp-accordion" open>
+    <summary>
+      <div class="exp-summary-main">
+        <span class="exp-summary-title">Principal Consultant, Data Scientist &amp; Systems Architect</span>
+        <span class="exp-summary-org">Allen.Tools &bull; Tampa &amp; Jacksonville, FL</span>
+      </div>
+      <div class="exp-summary-right">
+        <span class="exp-summary-date">2002&ndash;Present</span>
+      </div>
+    </summary>
+    <div class="exp-body">
       <strong>Data Science &amp; Agentic Systems (2015&ndash;Present):</strong> Autonomous agent harnesses, econometric depletion models, predictive ML (<code>scikit-learn</code>, <code>scipy</code>, <code>TensorFlow</code>), and GCP data pipelines.<br>
       <strong>Systems Engineering (2006&ndash;Present):</strong> Linux/UNIX servers, firewall/routing topologies, encrypted backups, and 99.9%-uptime infrastructure.
-    </p>
-  </div>
-
-  <div class="trajectory-item">
-    <div class="trajectory-header">
-      <span class="trajectory-role">Data Analyst &bull; Enterprise PII Governance</span>
-      <span class="trajectory-meta">2023</span>
     </div>
-    <div class="trajectory-org">Kemper &bull; Jacksonville, FL</div>
-    <p class="trajectory-desc">
+  </details>
+
+  <details class="exp-accordion" data-mobile-collapse="true" open>
+    <summary>
+      <div class="exp-summary-main">
+        <span class="exp-summary-title">Data Analyst &bull; Enterprise PII Governance</span>
+        <span class="exp-summary-org">Kemper &bull; Jacksonville, FL</span>
+      </div>
+      <div class="exp-summary-right">
+        <span class="exp-summary-date">2023</span>
+      </div>
+    </summary>
+    <div class="exp-body">
       Built automated PII regex scanners and Informatica compliance pipelines across production Oracle, MSSQL, Postgres, and Snowflake data lakes.
-    </p>
-  </div>
-
-  <div class="trajectory-item">
-    <div class="trajectory-header">
-      <span class="trajectory-role">IT Automation Intern &bull; Supply Chain Workflows</span>
-      <span class="trajectory-meta">2021</span>
     </div>
-    <div class="trajectory-org">Mercedes-Benz &bull; Jacksonville, FL</div>
-    <p class="trajectory-desc">
+  </details>
+
+  <details class="exp-accordion" data-mobile-collapse="true" open>
+    <summary>
+      <div class="exp-summary-main">
+        <span class="exp-summary-title">IT Automation Intern &bull; Supply Chain Workflows</span>
+        <span class="exp-summary-org">Mercedes-Benz &bull; Jacksonville, FL</span>
+      </div>
+      <div class="exp-summary-right">
+        <span class="exp-summary-date">2021</span>
+      </div>
+    </summary>
+    <div class="exp-body">
       Engineered Java/Selenium workflow automation and SQL/Excel/Access parts-routing reports, eliminating manual data-entry defects.
-    </p>
-  </div>
-
-  <div class="trajectory-item">
-    <div class="trajectory-header">
-      <span class="trajectory-role">Data Scientist (Contract) &bull; NLP &amp; Clickstream Analytics</span>
-      <span class="trajectory-meta">2019</span>
     </div>
-    <div class="trajectory-org">Florida Blue &bull; Jacksonville, FL</div>
-    <p class="trajectory-desc">
+  </details>
+
+  <details class="exp-accordion" data-mobile-collapse="true" open>
+    <summary>
+      <div class="exp-summary-main">
+        <span class="exp-summary-title">Data Scientist (Contract) &bull; NLP &amp; Clickstream Analytics</span>
+        <span class="exp-summary-org">Florida Blue &bull; Jacksonville, FL</span>
+      </div>
+      <div class="exp-summary-right">
+        <span class="exp-summary-date">2019</span>
+      </div>
+    </summary>
+    <div class="exp-body">
       Led NLP research and clickstream modeling for contact center optimization across Python, SQL, and MongoDB.
-    </p>
-  </div>
-
-  <div class="trajectory-item">
-    <div class="trajectory-header">
-      <span class="trajectory-role">Systems Administrator</span>
-      <span class="trajectory-meta">2014 &ndash; 2015</span>
     </div>
-    <div class="trajectory-org">BestBuy &bull; Infrastructure Operations</div>
-    <p class="trajectory-desc">
+  </details>
+
+  <details class="exp-accordion" data-mobile-collapse="true" open>
+    <summary>
+      <div class="exp-summary-main">
+        <span class="exp-summary-title">Systems Administrator</span>
+        <span class="exp-summary-org">BestBuy &bull; Infrastructure Operations</span>
+      </div>
+      <div class="exp-summary-right">
+        <span class="exp-summary-date">2014&ndash;2015</span>
+      </div>
+    </summary>
+    <div class="exp-body">
       Executed infrastructure automation and database administration across manufacturing and non-profit client environments.
-    </p>
-  </div>
+    </div>
+  </details>
 
   <h3 class="section-heading">Education</h3>
   <ul class="editorial-list">
     <li><strong>Master of Applied Business Analytics</strong> &mdash; Jacksonville University (2022)</li>
     <li><strong>BS in Information Studies (Data Science &amp; Analytics)</strong> &mdash; University of South Florida (2018; Dean&rsquo;s List, Bernard Osher Scholar)</li>
   </ul>
+  <a href="{{ '/resume' | relative_url }}" class="mobile-utility-link mobile-only">View Full Web CV &rarr;</a>
 </section>
 
 <section id="contact" class="chapter">
@@ -333,4 +429,5 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
       <a href="https://github.com/kayfay" target="_blank" rel="noopener noreferrer" class="btn-editorial-secondary">GitHub: @kayfay</a>
     </div>
   </div>
+  <a href="#positioning" class="mobile-utility-link mobile-only">Back to Top &uarr;</a>
 </section>

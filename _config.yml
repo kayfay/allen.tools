@@ -33,4 +33,5 @@ exclude:
   - generate_resume.py
   - read_resume_source.py
   - preview.py
+  - progress.html
   - "New Bitmap image.bmp"

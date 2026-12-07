@@ -1,0 +1,31 @@
+{
+  "goal": "Transform allen.tools into a spec-driven, mobile-only (< 768px) interactive digital dossier via Google Stitch MCP with zero build pipeline and zero desktop regressions.",
+  "inputs": [
+    "index.md",
+    "resume.md",
+    "_layouts/default.html",
+    "assets/css/style.css",
+    "Google Stitch MCP (https://stitch.googleapis.com/mcp)"
+  ],
+  "output": [
+    "AGENTS.md",
+    "DESIGN.md",
+    "docs/specs/mobile-dossier/{requirements.md, design.md, tasks.md}",
+    ".loop/recommendations_300.md",
+    "Static mobile-only (< 768px) CSS/HTML dossier + progress.html"
+  ],
+  "constraints": [
+    "Zero build pipeline (static HTML/CSS only)",
+    "All mobile UI isolated behind @media (max-width: 767px); desktop >= 768px untouched",
+    "Restrained Editorial Design Craft (no Inter/Geist/Space Grotesk/Lucide, no AI-template clutter)",
+    ">= 48px touch targets, touch-action: pan-y, env(safe-area-inset-bottom)",
+    "Real content only from allen.tools; strict privacy invariant (zero private client brand names)",
+    ".agents/hooks/** and .github/** strictly read-only after Phase 0"
+  ],
+  "done_when": [
+    "Zero horizontal overflow at 320px, 375x812, 390x844, and 1280x800",
+    "Zero desktop regressions (>= 768px)",
+    "progress.html visual gallery generated",
+    "3-Reviewer Read-Only Critic Panel scores >= 9/10 across all 3 lenses"
+  ]
+}

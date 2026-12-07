@@ -2,16 +2,20 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FBF9F5">
+  <meta name="format-detection" content="telephone=no">
   <title>{% if page.title %}{{ page.title }} — {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
   <link rel="icon" type="image/jpeg" href="{{ '/me.jpg' | relative_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/mobile-dossier.css' | relative_url }}" media="(max-width: 767px)">
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to dossier content</a>
 
   <div class="dossier-wrapper">
 
@@ -20,7 +24,7 @@
       <div class="brand-block">
         <a href="{{ '/' | relative_url }}" class="brand-home-link">
           <div class="avatar-wrapper">
-            <img src="{{ '/me.jpg' | relative_url }}" alt="Allen Christopher Tools">
+            <img src="{{ '/me.jpg' | relative_url }}" alt="Allen Christopher Tools" width="72" height="72" decoding="async">
           </div>
           <h1 class="identity-name">Allen C. Tools</h1>
         </a>
@@ -64,11 +68,29 @@
     </aside>
 
     <!-- Right Flowing Editorial Dossier -->
-    <main class="dossier-content">
+    <main id="main-content" class="dossier-content">
       {{ content }}
     </main>
 
   </div>
+
+  <!-- Mobile-Only Sticky Thumb-Zone Dock (< 768px) -->
+  <nav class="mobile-dock mobile-only" aria-label="Primary recruiter actions">
+    <button type="button" class="dock-item dock-item--primary" data-copy-email="mr@allen.tools" aria-label="Copy email address mr@allen.tools">
+      <span class="dock-label copy-tag">EMAIL</span>
+      <span class="dock-sub">Copy</span>
+    </button>
+    <a href="https://github.com/kayfay" target="_blank" rel="noopener noreferrer" class="dock-item" aria-label="GitHub profile kayfay, opens in new tab">
+      <span class="dock-label">GITHUB</span>
+      <span class="dock-sub">@kayfay</span>
+    </a>
+    <a href="{{ '/assets/downloads/Allen_Tools_Resume.pdf' | relative_url }}" class="dock-item" download="Allen_Tools_Resume.pdf" aria-label="Download PDF Curriculum Vitae">
+      <span class="dock-label">PDF CV</span>
+      <span class="dock-sub">Download</span>
+    </a>
+  </nav>
+
+  <div id="copy-live-status" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 
   <script>
     (function () {
@@ -97,8 +119,10 @@
           var tag = btn.querySelector('.copy-tag') || btn;
           var original = tag.textContent;
           copyText(email, function () {
-            tag.textContent = btn.classList.contains('copy-email-inline') ? 'Copied' : 'Copied: ' + email;
+            tag.textContent = btn.classList.contains('copy-email-inline') ? 'Copied ✓' : 'Copied ✓';
             btn.classList.add('is-copied');
+            var live = document.getElementById('copy-live-status');
+            if (live) live.textContent = 'Copied ' + email + ' to clipboard';
             setTimeout(function () {
               tag.textContent = original;
               btn.classList.remove('is-copied');
@@ -106,6 +130,37 @@
           });
         });
       });
+
+      /* Apply exclusive accordion & collapse secondary roles strictly on mobile (< 768px) */
+      if (window.matchMedia && window.matchMedia('(max-width: 767px)').matches) {
+        document.querySelectorAll('details.exp-accordion').forEach(function (el) {
+          el.setAttribute('name', 'experience-ledger');
+          if (el.getAttribute('data-mobile-collapse') === 'true') {
+            el.removeAttribute('open');
+          }
+        });
+      }
+
+      /* Highlight active case study tab & update 01-04 counter as user swipes horizontally */
+      var track = document.querySelector('.case-swipe-track');
+      if (track && 'IntersectionObserver' in window) {
+        var cards = Array.prototype.slice.call(track.querySelectorAll('.case-study'));
+        var counterEl = document.getElementById('case-swipe-counter');
+        var obs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting && entry.target.id) {
+              var idx = cards.indexOf(entry.target);
+              if (counterEl && idx >= 0) {
+                counterEl.innerHTML = '0' + (idx + 1) + ' of 0' + cards.length + ' &bull; Swipe horizontally or tap a tab below';
+              }
+              document.querySelectorAll('[data-case-tab]').forEach(function (tab) {
+                tab.classList.toggle('is-active', tab.getAttribute('data-case-tab') === entry.target.id);
+              });
+            }
+          });
+        }, { root: track, threshold: 0.6 });
+        cards.forEach(function (card) { obs.observe(card); });
+      }
     })();
   </script>
 </body>
