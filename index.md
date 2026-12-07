@@ -27,21 +27,6 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
       <span>Principal DS / Agentic Advisory &bull; Jacksonville, FL</span>
     </div>
 
-    <div class="mobile-metrics-row">
-      <div class="mobile-metric-item">
-        <span class="bento-metric">15<sup>+</sup> YRS</span>
-        <span class="bento-metric-sub">Linux, Data &amp; ML</span>
-      </div>
-      <div class="mobile-metric-item">
-        <span class="bento-metric">4 SYSTEMS</span>
-        <span class="bento-metric-sub">Production Shipped</span>
-      </div>
-      <div class="mobile-metric-item">
-        <span class="bento-metric">0-TOKEN</span>
-        <span class="bento-metric-sub">Nominal Telemetry</span>
-      </div>
-    </div>
-
     <p class="bento-manifesto">
       &ldquo;LLMs plan, route, and synthesize; deterministic Python, SQL, and verification gates own every number, state transition, and operational action.&rdquo;
     </p>
@@ -114,6 +99,14 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
 <section id="case-studies" class="chapter">
   <span class="chapter-eyebrow">03 / Production Systems &amp; Case Studies</span>
   <h2 class="chapter-title">Evidence-Grounded Architecture in Production</h2>
+
+  <nav class="case-jump-bar mobile-only" aria-label="Switch production case studies">
+    <a href="#case-hospitality" class="is-active" data-case-tab="case-hospitality"><span>01</span>POS</a>
+    <a href="#case-openjarvis" data-case-tab="case-openjarvis"><span>02</span>Jarvis</a>
+    <a href="#case-jessie-colors" data-case-tab="case-jessie-colors"><span>03</span>Vision</a>
+    <a href="#case-careerscout" data-case-tab="case-careerscout"><span>04</span>ATS</a>
+  </nav>
+  <span id="case-swipe-counter" class="exp-hint mobile-only">01 of 04 &bull; Swipe or tap tabs above</span>
 
   <div class="case-swipe-track">
   <!-- Case Study 3.1 -->
