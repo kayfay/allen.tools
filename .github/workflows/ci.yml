@@ -1,0 +1,37 @@
+name: Site Verification CI
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+    branches: [master, main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify Python scripts compile
+        run: |
+          python3 -m py_compile generate_resume.py read_resume_source.py preview.py
+
+      - name: Verify privacy invariant
+        run: |
+          if grep -riE "yellow[ -]?rose|yrbbq" index.md resume.md _layouts/ assets/ case-studies/ writing/; then
+            echo "ERROR: Private brand name detected in published site sources."
+            exit 1
+          fi
+
+      - name: Verify required site artifacts exist
+        run: |
+          test -f index.md
+          test -f resume.md
+          test -f robots.txt
+          test -f sitemap.xml
