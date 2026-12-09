@@ -1,73 +1,26 @@
-# React + TypeScript + Vite
+# allen.tools — Executive Dossier & Specification-Driven Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Live site: **[https://allen.tools](https://allen.tools)**
 
-Currently, two official plugins are available:
+A zero-build, specification-driven static portfolio and resume compiler for **Allen Christopher Tools** (Principal Data Scientist & Agentic Systems Architect).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Architecture & Tradeoffs
 
-## React Compiler
+- **Zero-Build Static HTML/CSS over SPA Frameworks:** Chose plain Jekyll/Markdown + static CSS (`_layouts/default.html`, `index.md`, `resume.md`, `assets/css/style.css`) instead of React/Next.js. *Tradeoff:* less client-side interactivity in exchange for sub-second HTML loads (`< 0.5s`), 100% crawler/ATS readability without JavaScript, and zero bundler maintenance.
+- **Desktop-Sacred Mobile Isolation:** All mobile dossier UI is isolated behind `@media (max-width: 767px)` so desktop (`>= 768px`) remains completely unaffected by mobile layout iterations.
+- **Single-Source Resume Compilation:** `generate_resume.py` and `read_resume_source.py` compile `resume.md` into ATS-friendly PDF and plain-text downloads (`assets/downloads/`) so web, PDF, and TXT stay in sync.
+- **Deterministic Verification Gates:** GitHub Actions CI (`.github/workflows/ci.yml`) validates Python script compilation, required site artifacts (`index.md`, `resume.md`, `robots.txt`, `sitemap.xml`), and enforces strict privacy invariants on every push.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Local Preview & Verification
 
-## Expanding the ESLint configuration
+```bash
+# Local preview server on http://localhost:8787
+python3 preview.py
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+# Compile PDF & plain-text resume artifacts
+python3 generate_resume.py
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## License
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+MIT — see [LICENSE](LICENSE).
