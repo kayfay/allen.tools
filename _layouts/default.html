@@ -7,6 +7,22 @@
   <meta name="format-detection" content="telephone=no">
   <title>{% if page.title %}{{ page.title }} — {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
+  <meta property="og:title" content="{% if page.title %}{{ page.title }} — {% endif %}{{ site.title }}">
+  <meta property="og:description" content="{{ page.description | default: site.description }}">
+  <meta property="og:image" content="https://allen.tools/me.jpg">
+  <meta property="og:type" content="website">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Allen Christopher Tools",
+    "jobTitle": "Principal Data Scientist & Agentic Systems Architect",
+    "url": "https://allen.tools",
+    "email": "mailto:mr@allen.tools",
+    "telephone": "+1-209-677-7869",
+    "sameAs": ["https://github.com/kayfay"]
+  }
+  </script>
   <link rel="icon" type="image/jpeg" href="{{ '/me.jpg' | relative_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,7 +42,7 @@
           <div class="avatar-wrapper">
             <img src="{{ '/me.jpg' | relative_url }}" alt="Allen Christopher Tools" width="72" height="72" decoding="async">
           </div>
-          <h1 class="identity-name">Allen C. Tools</h1>
+          <div class="identity-name">Allen C. Tools</div>
         </a>
         <p class="identity-tagline">Principal Data Scientist<br>Agentic Systems &bull; SDD</p>
       </div>
@@ -37,8 +53,11 @@
           <li><a href="{{ '/#positioning' | relative_url }}"><span class="nav-num">01</span> Executive Positioning</a></li>
           <li><a href="{{ '/#competencies' | relative_url }}"><span class="nav-num">02</span> Competency Triad</a></li>
           <li><a href="{{ '/#case-studies' | relative_url }}"><span class="nav-num">03</span> Production Systems</a></li>
-          <li><a href="{{ '/#history' | relative_url }}"><span class="nav-num">04</span> Systems Foundation</a></li>
-          <li><a href="{{ '/#contact' | relative_url }}"><span class="nav-num">05</span> Direct Dialogue</a></li>
+          <li><a href="{{ '/projects/hospitality-pos-intelligence' | relative_url }}"><span class="nav-num">03a</span> POS/COGS Case Study</a></li>
+          <li><a href="{{ '/projects/openjarvis-agent-harness' | relative_url }}"><span class="nav-num">03b</span> OpenJarvis Case Study</a></li>
+          <li><a href="{{ '/writing' | relative_url }}"><span class="nav-num">04</span> Architecture Notes</a></li>
+          <li><a href="{{ '/#history' | relative_url }}"><span class="nav-num">05</span> Systems Foundation</a></li>
+          <li><a href="{{ '/contact' | relative_url }}"><span class="nav-num">06</span> Contact</a></li>
         </ul>
       </nav>
 

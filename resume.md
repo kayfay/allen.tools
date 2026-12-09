@@ -7,25 +7,25 @@ description: Single-source-of-truth CV for Allen Christopher Tools — Principal
 # Allen Christopher Tools
 ## Principal Data Scientist & Agentic Systems Architect
 
-**Email:** mr@allen.tools | **Location:** Jacksonville, FL | **Web:** https://allen.tools | **GitHub:** https://github.com/kayfay
+**Phone:** 209-677-7869 | **Email:** mr@allen.tools | **Location:** Jacksonville, FL | **Web:** https://allen.tools | **GitHub:** https://github.com/kayfay
 
 ---
 
 ## Executive Summary
 
-Principal Data Scientist and Agentic Systems Architect with 15+ years in Linux systems engineering, enterprise data governance, and applied ML. Builds autonomous multi-agent harnesses, deterministic Python/PAL pipelines (`scipy`, `sklearn`, `numpy`, `pandas`), and specification-driven systems (EARS specs, 3-tier verification gates, maker-checker audits).
+Principal Data Scientist and Agentic Systems Architect with 10+ years in Linux systems engineering, enterprise data governance, and applied ML. Builds autonomous multi-agent harnesses, deterministic Python/PAL pipelines (`scipy`, `sklearn`, `numpy`, `pandas`), and specification-driven systems (EARS specs, 3-tier verification gates, maker-checker audits).
 
 ---
 
-## Core Competency Triad
+## Skills
 
 - **Autonomous AI Agents:** State-machine loops, local model routing, MCP tool contracts, FSRS memory decay, SQLite cooldown firewalls, zero-token telemetry daemons, maker-checker audits.
-- **Quantitative DS & Deterministic ML (PAL):** Econometric yield depletion, STL time-series forecasting, CIE-LAB/EDT computer vision, NLP, and hypothesis testing in deterministic Python (`scipy`, `scikit-learn`, `numpy`, `pandas`, SQL).
+- **Quantitative DS & Deterministic ML (PAL):** Econometric yield depletion, STL time-series forecasting, CIE-LAB/EDT computer vision, NLP, Tableau dashboards, and hypothesis testing in deterministic Python (`scipy`, `scikit-learn`, `PyTorch`, `TensorFlow`, `numpy`, `pandas`, SQL).
 - **Spec-Driven Development & Systems:** EARS specifications, behavioral invariants, 3-tier sensor gates, `AGENTS.md` blueprints, Debian/Linux, Python, Bash, Git, Docker, GCP, Snowflake, Oracle, MSSQL, Postgres.
 
 ---
 
-## Production Systems & Case Studies
+## Projects
 
 ### **Commercial Hospitality Operations & POS/COGS Platform** | Confidential Commercial Client
 - Streamed live Clover POS tickets into deterministic Python yield models tracking 44-52% raw-to-cooked brisket shrinkage and trim loss.
@@ -45,10 +45,10 @@ Principal Data Scientist and Agentic Systems Architect with 15+ years in Linux s
 
 ---
 
-## Professional Experience
+## Experience
 
 ### **Principal Consultant, Data Scientist & Systems Architect** | Allen.Tools | 2002 - Present
-- **Data Science & Agentic Systems (2015 - Present):** Autonomous agent harnesses, econometric depletion models, predictive ML (`scikit-learn`, `scipy`, `TensorFlow`), and GCP data pipelines.
+- **Data Science & Agentic Systems (2015 - Present):** Autonomous agent harnesses, econometric depletion models, predictive ML (`scikit-learn`, `scipy`, `PyTorch`, `TensorFlow`), Tableau executive reporting, Git CI/CD workflows, and GCP data pipelines.
 - **Systems Engineering (2006 - Present):** Linux/UNIX servers, firewall/routing topologies, encrypted backups, and 99.9%-uptime infrastructure.
 
 ### **Data Analyst (Enterprise PII Governance)** | Kemper | 2023
