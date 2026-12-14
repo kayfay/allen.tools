@@ -28,20 +28,20 @@ Principal Data Scientist and Agentic Systems Architect with 10+ years in Linux s
 ## Projects
 
 ### **Commercial Hospitality Operations & POS/COGS Platform** | Confidential Commercial Client
-- Streamed live Clover POS tickets into deterministic Python yield models tracking 44-52% raw-to-cooked brisket shrinkage and trim loss.
+- Streamed live Clover POS tickets into deterministic Python (NumPy, pandas, scipy) yield models tracking 44-52% raw-to-cooked brisket shrinkage and trim loss.
 - Automated US Foods MOXE electronic invoice COGS reconciliation and rolling-baseline price-spike detection.
 - Deployed an autonomous multi-agent Telegram alert loop delivering shift interventions to floor supervisors.
 
 ### **OpenJarvis Multi-Agent Telemetry & Persona Harness** | Autonomous Systems
 - Built an air-gapped local LLM gateway router with exponential backoff, jitter, and failover.
 - Implemented a 7-day SQLite semantic cooldown firewall for the Dr. Cox analytics persona with deterministic Python ML tooling.
-- Engineered a 15-minute telemetry daemon consuming zero LLM tokens during nominal operations.
+- Engineered a 15-minute observability and telemetry daemon with local RAG semantic memory consuming zero LLM tokens during nominal operations.
 
 ### **Jessie Colors Sensory-Safe Computer Vision Pipeline** | Android & Python CV
 - Built an offline Python v5 vectorizer using bilateral filtering, 5x facial-attention CIE-LAB quantization, crack-free Bezier splines (+0.55px outward normal shift), and Euclidean Distance Transform (EDT) Pole of Inaccessibility badges.
 
 ### **CareerScout Automated Employer Intelligence Engine** | Distributed Acquisition
-- Automated ATS fingerprinting across 140+ enterprise employers using reverse-engineered Workday CXS JSON lanes and parametric local Firecrawl crawls.
+- Automated ATS fingerprinting and FastAPI job-intelligence workflows across 140+ enterprise employers using reverse-engineered Workday CXS JSON lanes and parametric local Firecrawl crawls.
 
 ---
 
@@ -52,7 +52,7 @@ Principal Data Scientist and Agentic Systems Architect with 10+ years in Linux s
 - **Systems Engineering (2006 - Present):** Linux/UNIX servers, firewall/routing topologies, encrypted backups, and 99.9%-uptime infrastructure.
 
 ### **Data Analyst (Enterprise PII Governance)** | Kemper | 2023
-- Built automated PII regex scanners and Informatica compliance pipelines across Oracle, MSSQL, Postgres, and Snowflake.
+- Built automated PII data security regex scanners and Informatica compliance pipelines across Oracle, MSSQL, Postgres, and Snowflake.
 
 ### **IT Automation Intern** | Mercedes-Benz | 2021
 - Engineered Java/Selenium workflow automation and SQL/Excel/Access parts-routing reports.
