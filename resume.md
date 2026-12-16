@@ -33,7 +33,7 @@ Principal Data Scientist and Agentic Systems Architect with 10+ years in Linux s
 - Deployed an autonomous multi-agent Telegram alert loop delivering shift interventions to floor supervisors.
 
 ### **OpenJarvis Multi-Agent Telemetry & Persona Harness** | Autonomous Systems
-- Built an air-gapped local LLM gateway router with exponential backoff, jitter, and failover.
+- Built an air-gapped local LLM gateway router with exponential backoff, jitter, and failover across Anthropic API, OpenAI API, and Gemini API, with automated agent evals.
 - Implemented a 7-day SQLite semantic cooldown firewall for the Dr. Cox analytics persona with deterministic Python ML tooling.
 - Engineered a 15-minute observability and telemetry daemon with local RAG semantic memory consuming zero LLM tokens during nominal operations.
 
@@ -48,8 +48,8 @@ Principal Data Scientist and Agentic Systems Architect with 10+ years in Linux s
 ## Experience
 
 ### **Principal Consultant, Data Scientist & Systems Architect** | Allen.Tools | 2002 - Present
-- **Data Science & Agentic Systems (2015 - Present):** Autonomous agent harnesses, econometric depletion models, predictive ML (`scikit-learn`, `scipy`, `PyTorch`, `TensorFlow`), Tableau executive reporting, Git CI/CD workflows, and GCP data pipelines.
-- **Systems Engineering (2006 - Present):** Linux/UNIX servers, firewall/routing topologies, encrypted backups, and 99.9%-uptime infrastructure.
+- **Data Science & Agentic Systems (2015 - Present):** Autonomous agent harnesses, Model Context Protocol (MCP) Google Drive data backup workflows, econometric depletion models, predictive ML (`scikit-learn`, `scipy`, `PyTorch`, `TensorFlow`), Tableau executive reporting, Git CI/CD workflows, and GCP/AWS data pipelines.
+- **Systems Engineering (2006 - Present):** Linux/UNIX servers, Kubernetes orchestration, firewall/routing topologies, encrypted backups, and 99.9%-uptime infrastructure.
 
 ### **Data Analyst (Enterprise PII Governance)** | Kemper | 2023
 - Built automated PII data security regex scanners and Informatica compliance pipelines across Oracle, MSSQL, Postgres, and Snowflake.
