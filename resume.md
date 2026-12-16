@@ -49,7 +49,7 @@ Principal Data Scientist and Agentic Systems Architect with 10+ years in Linux s
 
 ### **Principal Consultant, Data Scientist & Systems Architect** | Allen.Tools | 2002 - Present
 - **Data Science & Agentic Systems (2015 - Present):** Autonomous agent harnesses, Model Context Protocol (MCP) Google Drive data backup workflows, econometric depletion models, predictive ML (`scikit-learn`, `scipy`, `PyTorch`, `TensorFlow`), Tableau executive reporting, Git CI/CD workflows, and GCP/AWS data pipelines.
-- **Systems Engineering (2006 - Present):** Linux/UNIX servers, Kubernetes orchestration, firewall/routing topologies, encrypted backups, and 99.9%-uptime infrastructure.
+- **Systems Engineering (2006 - Present):** Linux/UNIX servers, firewall/routing topologies, encrypted backups, and 99.9%-uptime infrastructure.
 
 ### **Data Analyst (Enterprise PII Governance)** | Kemper | 2023
 - Built automated PII data security regex scanners and Informatica compliance pipelines across Oracle, MSSQL, Postgres, and Snowflake.
