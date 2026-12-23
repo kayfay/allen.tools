@@ -1092,14 +1092,6 @@ summary:focus-visible,
   mix-blend-mode: multiply;
   background: var(--bg-paper);
 }
-.cv-sample-thumb {
-  width: 96px;
-  height: 96px;
-  border: 1px solid var(--border-hairline);
-  mix-blend-mode: multiply;
-  margin-top: 0.65rem;
-  display: block;
-}
 
 .table-scroll { overflow-x: auto; margin: 1rem 0 1.4rem; }
 .editorial-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
@@ -1250,8 +1242,12 @@ summary:focus-visible,
 .cmd-url { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: var(--text-secondary); }
 .cmd-empty { padding: 0.9rem 1rem; font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; color: var(--text-secondary); }
 
+@media (max-width: 1020px) {
+  .demo-grid--cv { grid-template-columns: minmax(0, 1fr); }
+}
+
 @media (max-width: 860px) {
   .exec-proof-bar, .key-numbers-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .demo-grid--cv, .case-pagination { grid-template-columns: minmax(0, 1fr); }
+  .case-pagination { grid-template-columns: minmax(0, 1fr); }
   .case-page-link--next { text-align: left; }
 }

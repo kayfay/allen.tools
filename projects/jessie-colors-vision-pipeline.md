@@ -81,8 +81,7 @@ Converting photographs into calm, sensory-safe color-by-number vector canvases f
       <div class="readout-row"><span>Boundary Seam Status</span><output id="cv-seam-out" class="gate-ok">CLOSED (+0.55px)</output></div>
       <div class="readout-row"><span>Label Placement</span><output id="cv-edt-out">EDT MAX-INSCRIBED</output></div>
       <div class="readout-row"><span>Perceptual Space</span><output>CIE-LAB (5&times; Face)</output></div>
-      <div class="readout-row"><span>Sample Input Plate</span><output>Origami Study (CC0)</output></div>
-      <img src="/assets/img/demo-jessie-subject.webp" alt="License-free geometric origami study plate used for perceptual quantization" class="cv-sample-thumb" width="96" height="96" loading="lazy" decoding="async">
+      <div class="readout-row"><span>Renderer Target</span><output>Android Vector (Offline)</output></div>
     </div>
   </div>
   <noscript><p>Static fallback: Shifting closed Bezier control points outward by +0.55px along surface normals eliminates sub-pixel white fill seams, while EDT locates the maximum-inscribed interior circle center for concave region badges.</p></noscript>
