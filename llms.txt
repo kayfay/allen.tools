@@ -1,0 +1,23 @@
+# Allen Christopher Tools — Principal Data Scientist & Agentic Systems Architect
+
+> Last updated: 2026-12-23 | Location: Jacksonville, FL (US Eastern Time, Remote US) | Contact: mr@allen.tools | GitHub: https://github.com/kayfay
+
+Core thesis: "LLMs plan, route, and synthesize; deterministic Python, SQL, and verification gates own every number, state transition, and operational action."
+
+## Canonical Pages
+- [Executive Dossier](https://allen.tools/): Positioning, 3-pillar competency triad, 4 production systems, Tufte career timeline, and interactive Skill-to-Proof matrix.
+- [Curriculum Vitae (Web)](https://allen.tools/resume): Single-source ATS-safe CV with PDF, 80-column TXT, and JSON Resume downloads.
+- [Contact & Engagement Router](https://allen.tools/contact): Two-track inquiry router for Principal/Staff roles and focused technical advisory.
+- [Architecture Notes & ADRs](https://allen.tools/writing): Technical essays on PAL invariants, zero-token telemetry, local VRAM budgeting, SDD gates, and 300k-run CV optimization.
+
+## Production Case Studies
+- [Commercial Hospitality Operations & POS/COGS Platform (Confidential Commercial Client)](https://allen.tools/projects/hospitality-pos-intelligence): Deterministic Python yield depletion (44-52% brisket shrink), US Foods MOXE invoice reconciliation, autonomous Telegram alert loop, interactive PAL simulator.
+- [OpenJarvis Multi-Agent Telemetry & Persona Harness](https://allen.tools/projects/openjarvis-agent-harness): Air-gapped local LLM gateway, ~670 MB combined VRAM footprint on 4 GB GPU, 15-min zero-token daemon, 7-day SQLite cooldown firewall, 76/76 passing tests.
+- [Jessie Colors Sensory-Safe Computer Vision Pipeline](https://allen.tools/projects/jessie-colors-vision-pipeline): Offline Python v5 vectorizer, bilateral filtering, 5x facial-attention CIE-LAB quantization, +0.55px outward normal Bezier splines, EDT Pole of Inaccessibility badges.
+- [CareerScout Automated Employer Intelligence Engine](https://allen.tools/projects/careerscout-employer-intelligence): ATS fingerprinting across 140+ enterprise employers via reverse-engineered Workday CXS JSON fast-lane and parametric local Firecrawl fallback.
+
+## Full Machine-Readable Exports
+- [Full Plain-Text System Dossier](https://allen.tools/llms-full.txt)
+- [Portfolio Proof JSON](https://allen.tools/portfolio.json)
+- [ATS Plain-Text Resume](https://allen.tools/assets/downloads/Allen_Tools_Resume.txt)
+- [Structured JSON Resume](https://allen.tools/assets/downloads/resume.json)

@@ -1,0 +1,153 @@
+---
+layout: default
+title: Contact & Engagement Router
+description: Direct contact, Principal Data Scientist / Agentic Systems roles, and focused technical advisory inquiries for Allen Christopher Tools.
+---
+
+<header class="page-header">
+  <span class="chapter-eyebrow">06 / Direct Engagement &amp; Availability</span>
+  <h1>Start a Direct Engineering Conversation</h1>
+  <p class="lead-paragraph">
+    Direct principal response within 1 business day &mdash; zero agency middlemen. Based in <strong>Jacksonville, FL (US Eastern Time)</strong>, open to Remote US and selective hybrid/travel.
+  </p>
+</header>
+
+<section class="chapter" id="tracks">
+  <span class="chapter-eyebrow">Two Engagement Tracks</span>
+  <h2 class="chapter-title">Choose the Track That Matches Your Need</h2>
+
+  <div class="dual-track-grid">
+    <div class="track-card">
+      <span class="triad-pillar-num">Track A &bull; Full-Time Roles</span>
+      <h3>Principal / Staff DS &amp; Agentic Systems Architect</h3>
+      <p>
+        Hands-on technical leadership owning autonomous multi-agent harnesses, deterministic Python/PAL analytics pipelines, LLM evals, and specification-driven engineering gates.
+      </p>
+      <ul class="editorial-list">
+        <li><strong>Target Titles:</strong> Principal Data Scientist, Staff ML/AI Systems Architect, Lead Agentic Engineer</li>
+        <li><strong>Strengths:</strong> Production reliability, unit economics (0-token daemons), enterprise PII governance</li>
+        <li><strong>Logistics:</strong> Remote US &bull; Selective hybrid/travel (EST)</li>
+      </ul>
+      <div class="track-actions">
+        <a href="mailto:mr@allen.tools?subject=Principal%20DS%20%2F%20Agentic%20Systems%20Role&body=Hi%20Allen%2C%0A%0ARole%20%26%20Team%3A%20%0ATimeline%3A%20%0AKey%20Constraints%20%2F%20Stack%3A%20" class="btn-editorial">Email About a Role &rarr;</a>
+        <button type="button" class="btn-editorial-secondary" data-copy-email="mr@allen.tools">Copy mr@allen.tools</button>
+      </div>
+    </div>
+
+    <div class="track-card">
+      <span class="triad-pillar-num">Track B &bull; Focused Technical Advisory</span>
+      <h3>Architecture Audits &amp; PAL Pipeline Sprints</h3>
+      <p>
+        High-leverage, time-boxed engagements for COOs, VPs of Engineering, and founders solving silent margin/data leakage, unbounded AI token bills, or fragile agent/ETL loops.
+      </p>
+      <ul class="editorial-list">
+        <li><strong>1&ndash;2 Weeks:</strong> Written Architecture, Token-Cost &amp; PAL Risk Audit</li>
+        <li><strong>4&ndash;8 Weeks:</strong> Deterministic Verification Harness Blueprint &amp; Production Prototype</li>
+        <li><strong>Topics:</strong> Local-first agent harnesses, SDD test gates, enterprise PII scanning</li>
+      </ul>
+      <div class="track-actions">
+        <a href="mailto:mr@allen.tools?subject=Advisory%20Architecture%20Inquiry&body=Hi%20Allen%2C%0A%0AProblem%20Scope%3A%20%0ATarget%20Timeline%3A%20%0AData%20%2F%20System%20Constraints%3A%20" class="btn-editorial">Email About Advisory &rarr;</a>
+        <button type="button" class="btn-editorial-secondary" data-copy-forward>Copy 5-Line Brief</button>
+      </div>
+    </div>
+  </div>
+
+  <p class="boundary-note">
+    <strong>Scope Boundary:</strong> Selective on Principal/Staff roles and deterministic systems advisory. Not pursuing prompt-only wrapper gigs or unverified hype demos. All commercial engagements operate under strict confidentiality and NDA hygiene.
+  </p>
+</section>
+
+<section class="chapter" id="packet">
+  <span class="chapter-eyebrow">Interview Readiness Assets</span>
+  <h2 class="chapter-title">Build a Complete Evaluation Packet in 5 Seconds</h2>
+
+  <div class="asset-grid-4">
+    <a href="{{ '/assets/downloads/Allen_Tools_Resume.pdf' | relative_url }}" class="asset-cell" download>
+      <span class="asset-cell-eyebrow">ATS-Verified PDF</span>
+      <span class="asset-cell-title">Download CV (PDF)</span>
+      <span class="asset-cell-meta">2 pages &middot; selectable text</span>
+    </a>
+    <a href="{{ '/assets/downloads/Allen_Tools_Resume.txt' | relative_url }}" class="asset-cell" download>
+      <span class="asset-cell-eyebrow">80-Column Plain Text</span>
+      <span class="asset-cell-title">Download CV (TXT)</span>
+      <span class="asset-cell-meta">Parser-safe ASCII</span>
+    </a>
+    <a href="{{ '/#case-studies' | relative_url }}" class="asset-cell">
+      <span class="asset-cell-eyebrow">4 Production Systems</span>
+      <span class="asset-cell-title">Blueprints &amp; Demos</span>
+      <span class="asset-cell-meta">Interactive SVG + Canvas</span>
+    </a>
+    <a href="https://github.com/kayfay" target="_blank" rel="noopener noreferrer" class="asset-cell">
+      <span class="asset-cell-eyebrow">Public Source</span>
+      <span class="asset-cell-title">GitHub @kayfay</span>
+      <span class="asset-cell-meta">Code, specs &amp; verification</span>
+    </a>
+  </div>
+
+  <h3 class="section-heading">How to Verify My Work in 2 Minutes</h3>
+  <ol class="editorial-ordered">
+    <li>Inspect the interactive <a href="{{ '/projects/hospitality-pos-intelligence' | relative_url }}">Hospitality PAL Yield/COGS micro-demo</a> to verify deterministic math separation.</li>
+    <li>Explore the <a href="{{ '/projects/openjarvis-agent-harness' | relative_url }}">OpenJarvis 0-token daemon &amp; 7-day cooldown simulator</a> and its 76/76 test suite architecture.</li>
+    <li>Check cross-surface source consistency on <a href="{{ '/resume' | relative_url }}">Web CV (/resume)</a> or raw machine-readable <a href="{{ '/llms-full.txt' | relative_url }}">llms-full.txt</a>.</li>
+    <li>Copy a tailored <a href="{{ '/#proof-matcher' | relative_url }}">JD-to-Proof link</a> or grab <code>mr@allen.tools</code> directly.</li>
+  </ol>
+</section>
+
+<section class="chapter" id="direct-details">
+  <span class="chapter-eyebrow">Direct Channel &amp; Frequently Asked</span>
+  <h2 class="chapter-title">Logistics &amp; What to Include</h2>
+
+  <div class="contact-split">
+    <div>
+      <h3>Direct Email (Fastest)</h3>
+      <p>
+        <code>mr@allen.tools</code> on custom domain with HTTPS &mdash; replies come directly from Allen within 1 business day. Phone: <code>209-677-7869</code>. References and live architecture walkthroughs available upon request.
+      </p>
+      <div class="cta-bar">
+        <button type="button" class="btn-editorial" data-copy-email="mr@allen.tools">Copy mr@allen.tools</button>
+        <a href="mailto:mr@allen.tools?subject=Direct%20Engineering%20Inquiry" class="btn-editorial-secondary">Open Mail Client</a>
+      </div>
+    </div>
+    <div>
+      <h3>What to Include in Your Note</h3>
+      <ul class="editorial-list">
+        <li>Role/team context or specific operational problem scope</li>
+        <li>Target timeline or urgency</li>
+        <li>Key data stack, scale, or governance constraints</li>
+      </ul>
+    </div>
+  </div>
+
+  <details class="arch-diagram" id="contact-faq">
+    <summary>Quick Answers: Location, Availability, Stack &amp; Confidentiality</summary>
+    <div class="faq-body">
+      <p><strong>Where are you based &amp; do you work remotely?</strong> Jacksonville, FL (US Eastern Time). Open to Remote US and selective hybrid/travel for Principal/Staff roles and focused advisory sprints.</p>
+      <p><strong>Why are some client metrics anonymized?</strong> Commercial operational systems (such as the Hospitality POS/COGS Platform) protect client trade names and proprietary margin figures under strict NDA hygiene while preserving accurate econometric ranges and architectural invariants.</p>
+      <p><strong>What technical stack do you specialize in?</strong> Python (`scipy`, `scikit-learn`, `numpy`, `pandas`, `PyTorch`), SQL (Snowflake, Postgres, Oracle, MSSQL, SQLite), autonomous agent harnesses (MCP, local routing, SQLite firewalls, evals), Debian/Linux, Bash, Git, Docker, and FastAPI.</p>
+    </div>
+  </details>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where is Allen Christopher Tools based and is remote work supported?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Based in Jacksonville, FL (US Eastern Time). Open to Remote US and selective hybrid/travel for Principal/Staff Data Scientist, Agentic Systems Architect, and focused advisory engagements." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is the Hospitality POS/COGS Platform client anonymized?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Strict NDA and client confidentiality protection: commercial brand names are redacted while preserving verifiable econometric yield ranges and deterministic PAL architecture." }
+    },
+    {
+      "@type": "Question",
+      "name": "What core stack does Allen specialize in?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Deterministic Python ML (scipy, scikit-learn, numpy, pandas, PyTorch), SQL (Snowflake, Postgres, Oracle, MSSQL, SQLite), multi-agent harnesses (MCP, local model routing, 0-token telemetry, automated evals), Linux, Docker, Git, and FastAPI." }
+    }
+  ]
+}
+</script>

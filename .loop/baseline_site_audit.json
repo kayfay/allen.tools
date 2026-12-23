@@ -1,0 +1,130 @@
+{
+  "files": {
+    "index.md": {
+      "bytes": 19910,
+      "lines": 397
+    },
+    "resume.md": {
+      "bytes": 4604,
+      "lines": 71
+    },
+    "writing.md": {
+      "bytes": 767,
+      "lines": 11
+    },
+    "projects/hospitality-pos-intelligence.md": {
+      "bytes": 1415,
+      "lines": 19
+    },
+    "projects/openjarvis-agent-harness.md": {
+      "bytes": 1208,
+      "lines": 19
+    },
+    "_layouts/default.html": {
+      "bytes": 9962,
+      "lines": 201
+    },
+    "assets/css/style.css": {
+      "bytes": 17130,
+      "lines": 859
+    },
+    "assets/css/mobile-dossier.css": {
+      "bytes": 12307,
+      "lines": 568
+    },
+    "me.jpg": {
+      "bytes": 55405,
+      "lines": null
+    },
+    "allen_tools_logo.jfif": {
+      "bytes": 2622,
+      "lines": null
+    },
+    "assets/downloads/Allen_Tools_Resume.pdf": {
+      "bytes": 9773,
+      "lines": null
+    },
+    "assets/downloads/Allen_Tools_Resume.txt": {
+      "bytes": 4351,
+      "lines": 88
+    },
+    "robots.txt": {
+      "bytes": 65,
+      "lines": 4
+    },
+    "sitemap.xml": {
+      "bytes": 489,
+      "lines": 18
+    }
+  },
+  "links": [
+    {
+      "source": "writing.md",
+      "target": "/projects/hospitality-pos-intelligence",
+      "exists": true
+    },
+    {
+      "source": "writing.md",
+      "target": "/projects/openjarvis-agent-harness",
+      "exists": true
+    }
+  ],
+  "broken_internal_links": [],
+  "images": [],
+  "css_bytes": {},
+  "pages": {
+    "index.md": {
+      "words": 1253,
+      "h1": 1,
+      "h2": 5,
+      "h3": 9,
+      "details": 9,
+      "svg": 0,
+      "canvas": 0
+    },
+    "resume.md": {
+      "words": 546,
+      "h1": 1,
+      "h2": 6,
+      "h3": 9,
+      "details": 0,
+      "svg": 0,
+      "canvas": 0
+    },
+    "writing.md": {
+      "words": 68,
+      "h1": 1,
+      "h2": 0,
+      "h3": 0,
+      "details": 0,
+      "svg": 0,
+      "canvas": 0
+    },
+    "projects/hospitality-pos-intelligence.md": {
+      "words": 143,
+      "h1": 1,
+      "h2": 3,
+      "h3": 0,
+      "details": 0,
+      "svg": 0,
+      "canvas": 0
+    },
+    "projects/openjarvis-agent-harness.md": {
+      "words": 134,
+      "h1": 1,
+      "h2": 3,
+      "h3": 0,
+      "details": 0,
+      "svg": 0,
+      "canvas": 0
+    }
+  },
+  "issues": [],
+  "parity_check": {
+    "returncode": 0,
+    "stdout": "PASS: YAML valid, 0 privacy leaks, 0 forbidden links, 31/31 parity tokens matched, 4 ASCII diagrams verified, PDF + TXT valid.",
+    "stderr": ""
+  },
+  "sitemap": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url>\n    <loc>https://allen.tools/</loc>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>\n  <url>\n    <loc>https://allen.tools/resume.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n  <url>\n    <loc>https://allen.tools/contact.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>\n</urlset>",
+  "robots": "User-agent: *\nAllow: /\n\nSitemap: https://allen.tools/sitemap.xml"
+}

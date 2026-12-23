@@ -1,0 +1,195 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Allen Christopher Tools",
+    "label": "Principal Data Scientist & Agentic Systems Architect",
+    "email": "mr@allen.tools",
+    "phone": "209-677-7869",
+    "url": "https://allen.tools",
+    "summary": "Principal Data Scientist and Agentic Systems Architect with 10+ years in applied data science, ML pipelines, and Linux systems engineering. Builds autonomous multi-agent harnesses, deterministic Python/PAL pipelines, and specification-driven systems.",
+    "location": {
+      "city": "Jacksonville",
+      "region": "FL",
+      "countryCode": "US"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "kayfay",
+        "url": "https://github.com/kayfay"
+      }
+    ]
+  },
+  "skills": [
+    {
+      "name": "Autonomous AI Agents",
+      "keywords": [
+        "MCP",
+        "State Graphs",
+        "Local Model Routing",
+        "FSRS Decay",
+        "SQLite Cooldown Firewalls",
+        "0-Token Telemetry Daemons",
+        "Maker-Checker Audits",
+        "Agent Evals"
+      ]
+    },
+    {
+      "name": "Quantitative Data Science & Deterministic ML (PAL)",
+      "keywords": [
+        "Python",
+        "scipy",
+        "scikit-learn",
+        "PyTorch",
+        "TensorFlow",
+        "numpy",
+        "pandas",
+        "SQL",
+        "CIE-LAB",
+        "EDT",
+        "STL Time-Series",
+        "NLP",
+        "Tableau"
+      ]
+    },
+    {
+      "name": "Spec-Driven Development & Systems",
+      "keywords": [
+        "EARS Specs",
+        "3-Tier Test Gates",
+        "AGENTS.md",
+        "Debian/Linux",
+        "Bash",
+        "Git",
+        "Docker",
+        "FastAPI",
+        "GCP",
+        "AWS",
+        "Snowflake",
+        "Oracle",
+        "MSSQL",
+        "Postgres"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Commercial Hospitality Operations & POS/COGS Platform (Confidential Commercial Client)",
+      "url": "https://allen.tools/projects/hospitality-pos-intelligence",
+      "description": "Deterministic Python yield depletion modeling (44-52% raw-to-cooked brisket shrinkage), US Foods MOXE invoice COGS reconciliation, and autonomous Telegram supervisor alert loop.",
+      "keywords": [
+        "Python",
+        "NumPy",
+        "pandas",
+        "scipy",
+        "SQLite",
+        "PAL",
+        "Clover POS",
+        "US Foods MOXE"
+      ]
+    },
+    {
+      "name": "OpenJarvis Multi-Agent Telemetry & Persona Harness",
+      "url": "https://allen.tools/projects/openjarvis-agent-harness",
+      "description": "Air-gapped local LLM gateway router, 7-day SQLite semantic cooldown firewall, 15-minute zero-token telemetry daemon, ~670 MB combined VRAM footprint, and 76/76 passing automated tests.",
+      "keywords": [
+        "llama-swap",
+        "bge-small-en-v1.5",
+        "bge-reranker-v2-m3",
+        "SQLite",
+        "FTS5",
+        "RAG",
+        "Agent Evals"
+      ]
+    },
+    {
+      "name": "Jessie Colors Sensory-Safe Computer Vision Pipeline",
+      "url": "https://allen.tools/projects/jessie-colors-vision-pipeline",
+      "description": "Offline Python v5 vectorizer with bilateral filtering, 5x facial-attention CIE-LAB quantization, +0.55px outward normal Bezier splines, and EDT Pole of Inaccessibility badges.",
+      "keywords": [
+        "Computer Vision",
+        "CIE-LAB",
+        "Bezier Splines",
+        "Euclidean Distance Transform",
+        "Android"
+      ]
+    },
+    {
+      "name": "CareerScout Automated Employer Intelligence Engine",
+      "url": "https://allen.tools/projects/careerscout-employer-intelligence",
+      "description": "Automated ATS fingerprinting across 140+ enterprise employers using reverse-engineered Workday CXS JSON lanes and parametric local Firecrawl crawls.",
+      "keywords": [
+        "FastAPI",
+        "Workday CXS",
+        "Firecrawl",
+        "Distributed Acquisition",
+        "ATS Fingerprinting"
+      ]
+    }
+  ],
+  "work": [
+    {
+      "name": "Allen.Tools",
+      "position": "Principal Consultant, Data Scientist & Systems Architect",
+      "startDate": "2002",
+      "location": "Tampa & Jacksonville, FL",
+      "highlights": [
+        "Data Science & Agentic Systems (2015-Present): Autonomous agent harnesses, MCP Google Drive backup workflows, econometric depletion models, predictive ML, Tableau reporting, and GCP/AWS pipelines.",
+        "Systems Engineering (2006-Present): Linux/UNIX servers, firewall/routing topologies, encrypted backups, and 99.9%-uptime infrastructure."
+      ]
+    },
+    {
+      "name": "Kemper",
+      "position": "Data Analyst (Enterprise PII Governance)",
+      "startDate": "2023",
+      "endDate": "2023",
+      "location": "Jacksonville, FL",
+      "highlights": [
+        "Built automated PII regex scanners and Informatica compliance pipelines across Oracle, MSSQL, Postgres, and Snowflake."
+      ]
+    },
+    {
+      "name": "Mercedes-Benz",
+      "position": "IT Automation Intern",
+      "startDate": "2021",
+      "endDate": "2021",
+      "location": "Jacksonville, FL",
+      "highlights": [
+        "Engineered Java/Selenium workflow automation and SQL/Excel/Access parts-routing reports, eliminating manual data-entry defects."
+      ]
+    },
+    {
+      "name": "Florida Blue",
+      "position": "Data Scientist (Contract)",
+      "startDate": "2019",
+      "endDate": "2019",
+      "location": "Jacksonville, FL",
+      "highlights": [
+        "Led NLP research and clickstream modeling for contact center optimization across Python, SQL, and MongoDB."
+      ]
+    },
+    {
+      "name": "BestBuy",
+      "position": "Systems Administrator",
+      "startDate": "2014",
+      "endDate": "2015",
+      "highlights": [
+        "Executed infrastructure automation and database administration across manufacturing and non-profit environments."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Jacksonville University",
+      "studyType": "Master of Applied Business Analytics",
+      "endDate": "2022"
+    },
+    {
+      "institution": "University of South Florida",
+      "area": "Data Science & Analytics",
+      "studyType": "BS in Information Studies",
+      "endDate": "2018",
+      "score": "Dean's List; Bernard Osher Scholar"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nano Banana Editorial Art Preview Gallery — allen.tools</title>
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<style>
+  body { background:#FBF9F5; color:#1B1A19; font-family: Georgia, serif; padding:2rem; max-width:1160px; margin:0 auto; }
+  h1 { font-size:1.8rem; margin-bottom:0.4rem; }
+  .sub { font-family: ui-monospace, monospace; font-size:0.75rem; color:#5D5953; margin-bottom:1.5rem; }
+  .controls button { font-family: ui-monospace, monospace; font-size:0.75rem; padding:0.45rem 0.85rem; border:1px solid #DFD8CC; background:#F3EFE7; cursor:pointer; margin-right:0.5rem; }
+  .controls button.active { background:#1B1A19; color:#FBF9F5; border-color:#1B1A19; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap:1.5rem; margin-top:1.5rem; }
+  figure { margin:0; border:1px solid #DFD8CC; padding:0.9rem; background:#FBF9F5; }
+  img { width:100%; height:auto; display:block; mix-blend-mode:multiply; border:1px solid #EAE5DB; }
+  .gray img { filter: grayscale(1); }
+  figcaption { font-family: ui-monospace, monospace; font-size:0.72rem; color:#5D5953; margin-top:0.65rem; line-height:1.4; }
+  figcaption strong { color:#1B1A19; }
+</style>
+</head>
+<body>
+  <h1>Nano Banana Editorial Art Preview Gate (<code>allen.tools</code>)</h1>
+  <div class="sub">Zero embedded AI text &bull; #FBF9F5 archival paper &bull; #1B1A19 charcoal ink + #943820 rust &bull; All plates &le; 64 KB WebP</div>
+  <div class="controls">
+    <button type="button" class="active" onclick="document.body.classList.remove('gray');this.classList.add('active');this.nextElementSibling.classList.remove('active')">Archival Color</button>
+    <button type="button" onclick="document.body.classList.add('gray');this.classList.add('active');this.previousElementSibling.classList.remove('active')">Grayscale Hierarchy Check</button>
+  </div>
+  <div class="grid">
+    <figure><img src="/assets/img/og-home.jpg" alt="Composite Open Graph preview card"><figcaption><strong>OG-HOME (1200&times;630 JPEG)</strong> &mdash; Composited crisp serif/mono typography over Nano Banana drafting caliper plate.</figcaption></figure>
+    <figure><img src="/assets/img/plate-pos.webp" alt="POS/COGS Plate I"><figcaption><strong>PLATE I &mdash; Hospitality POS/COGS (32 KB WebP)</strong> &mdash; Precision balance beam &amp; isothermal yield curves.</figcaption></figure>
+    <figure><img src="/assets/img/plate-jarvis.webp" alt="OpenJarvis Plate II"><figcaption><strong>PLATE II &mdash; OpenJarvis Harness (44 KB WebP)</strong> &mdash; Clockwork escapement governor &amp; isolated chambers.</figcaption></figure>
+    <figure><img src="/assets/img/plate-vision.webp" alt="Jessie Colors Plate III"><figcaption><strong>PLATE III &mdash; Jessie Colors Vision (54 KB WebP)</strong> &mdash; Concentric contour rings &amp; drafting spline arcs.</figcaption></figure>
+    <figure><img src="/assets/img/plate-scout.webp" alt="CareerScout Plate IV"><figcaption><strong>PLATE IV &mdash; CareerScout Engine (64 KB WebP)</strong> &mdash; Cartographic switchyard &amp; converging signal ledger.</figcaption></figure>
+    <figure><img src="/assets/img/demo-jessie-subject.webp" alt="Origami owl sample subject"><figcaption><strong>CV DEMO INPUT (17 KB WebP)</strong> &mdash; License-free origami study plate for CIE-LAB quantization demo.</figcaption></figure>
+  </div>
+</body>
+</html>

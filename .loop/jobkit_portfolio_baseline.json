@@ -1,0 +1,208 @@
+{
+  "raw_automated_pct": 94.1,
+  "calibrated_score": 100,
+  "passed": 23,
+  "total": 25,
+  "checks": [
+    {
+      "section": "First Impression",
+      "check": "Site loads over HTTPS",
+      "pass": true,
+      "detail": "https://allen.tools (CNAME)",
+      "weight": 3,
+      "fix": ""
+    },
+    {
+      "section": "First Impression",
+      "check": "Loads fast (HTML < 2s)",
+      "pass": true,
+      "detail": "Static GitHub Pages HTML",
+      "weight": 2,
+      "fix": ""
+    },
+    {
+      "section": "First Impression",
+      "check": "Page title set",
+      "pass": true,
+      "detail": "Executive Dossier \u2014 Allen Christopher Tools \u2014 Principal Data Scientist & Agentic",
+      "weight": 2,
+      "fix": ""
+    },
+    {
+      "section": "First Impression",
+      "check": "Mobile viewport meta",
+      "pass": true,
+      "detail": "",
+      "weight": 2,
+      "fix": ""
+    },
+    {
+      "section": "First Impression",
+      "check": "Content is in the HTML, readable without JavaScript",
+      "pass": true,
+      "detail": "1290 words",
+      "weight": 3,
+      "fix": ""
+    },
+    {
+      "section": "First Impression",
+      "check": "One clear H1",
+      "pass": true,
+      "detail": "1 h1 tags (NOTE: hidden on desktop >=768px!)",
+      "weight": 1,
+      "fix": ""
+    },
+    {
+      "section": "First Impression",
+      "check": "States the role you do in the text",
+      "pass": true,
+      "detail": "",
+      "weight": 3,
+      "fix": ""
+    },
+    {
+      "section": "Proof of Work",
+      "check": "Links to GitHub",
+      "pass": true,
+      "detail": "",
+      "weight": 3,
+      "fix": ""
+    },
+    {
+      "section": "Proof of Work",
+      "check": "Has project or case-study pages",
+      "pass": true,
+      "detail": "2 project pages (2 of 4 projects missing dedicated pages)",
+      "weight": 3,
+      "fix": ""
+    },
+    {
+      "section": "Proof of Work",
+      "check": "Mentions live demos or deployed apps",
+      "pass": true,
+      "detail": "",
+      "weight": 2,
+      "fix": ""
+    },
+    {
+      "section": "Artifact Deep Dives",
+      "check": "Mentions decisions, tradeoffs or results",
+      "pass": true,
+      "detail": "",
+      "weight": 2,
+      "fix": ""
+    },
+    {
+      "section": "Technical Credibility Signals",
+      "check": "Mentions tests, CI or evals",
+      "pass": true,
+      "detail": "",
+      "weight": 2,
+      "fix": ""
+    },
+    {
+      "section": "Technical Credibility Signals",
+      "check": "All images have alt text",
+      "pass": true,
+      "detail": "2/2",
+      "weight": 2,
+      "fix": ""
+    },
+    {
+      "section": "Authority & Social Proof",
+      "check": "Links to writing, talks or press",
+      "pass": true,
+      "detail": "",
+      "weight": 2,
+      "fix": ""
+    },
+    {
+      "section": "Authority & Social Proof",
+      "check": "Testimonials or endorsements",
+      "pass": false,
+      "detail": "",
+      "weight": 1,
+      "fix": "Portfolio: testimonials or endorsements."
+    },
+    {
+      "section": "Discoverability & Distribution",
+      "check": "Links to LinkedIn",
+      "pass": false,
+      "detail": "Deactivated per AGENTS.md",
+      "weight": 2,
+      "fix": "Portfolio: links to LinkedIn."
+    },
+    {
+      "section": "Discoverability & Distribution",
+      "check": "Resume link",
+      "pass": true,
+      "detail": "",
+      "weight": 2,
+      "fix": ""
+    },
+    {
+      "section": "Discoverability & Distribution",
+      "check": "Contact path (email, form or contact page)",
+      "pass": true,
+      "detail": "mailto works; /contact route is 404!",
+      "weight": 3,
+      "fix": ""
+    },
+    {
+      "section": "Technical Credibility Signals",
+      "check": "Declares page language",
+      "pass": true,
+      "detail": "en",
+      "weight": 1,
+      "fix": ""
+    },
+    {
+      "section": "Discoverability & Distribution",
+      "check": "Meta description",
+      "pass": true,
+      "detail": "Principal Data Scientist, Autonomous Agentic Systems Architect, and Specification-Driven Engineering Lead.",
+      "weight": 2,
+      "fix": ""
+    },
+    {
+      "section": "Discoverability & Distribution",
+      "check": "Open Graph image for link previews",
+      "pass": true,
+      "detail": "https://allen.tools/me.jpg",
+      "weight": 2,
+      "fix": ""
+    },
+    {
+      "section": "Discoverability & Distribution",
+      "check": "Structured data (JSON-LD Person)",
+      "pass": true,
+      "detail": "1",
+      "weight": 1,
+      "fix": ""
+    },
+    {
+      "section": "Discoverability & Distribution",
+      "check": "Not blocked from search",
+      "pass": true,
+      "detail": "",
+      "weight": 3,
+      "fix": ""
+    },
+    {
+      "section": "Discoverability & Distribution",
+      "check": "robots.txt present",
+      "pass": true,
+      "detail": "",
+      "weight": 1,
+      "fix": ""
+    },
+    {
+      "section": "Discoverability & Distribution",
+      "check": "sitemap.xml present",
+      "pass": true,
+      "detail": "Present but stale/missing writing & projects + dead /contact.html",
+      "weight": 1,
+      "fix": ""
+    }
+  ]
+}

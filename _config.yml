@@ -11,6 +11,9 @@ exclude:
   - backups/
   - legacy-jekyll/
   - .loop/
+  - .agents/
+  - .claude/
+  - docs/
   - node_modules/
   - src/
   - dist/

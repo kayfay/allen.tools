@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "last_updated": "2026-12-23",
+  "profile": {
+    "name": "Allen Christopher Tools",
+    "headline": "Principal Data Scientist & Agentic Systems Architect",
+    "location": "Jacksonville, FL (US Eastern Time)",
+    "remote_status": "Remote US / selective hybrid",
+    "email": "mr@allen.tools",
+    "phone": "209-677-7869",
+    "url": "https://allen.tools",
+    "github": "https://github.com/kayfay",
+    "resume_pdf": "https://allen.tools/assets/downloads/Allen_Tools_Resume.pdf",
+    "resume_txt": "https://allen.tools/assets/downloads/Allen_Tools_Resume.txt",
+    "onet_lanes": ["15-2051.00", "15-1252.00", "15-1221.00"]
+  },
+  "artifacts": [
+    {
+      "name": "hospitality-pos-intelligence",
+      "title": "Commercial Hospitality Operations & POS/COGS Platform (Confidential Commercial Client)",
+      "type": "production-system",
+      "visibility": "private-sanitized",
+      "depth": 3,
+      "url": "https://allen.tools/projects/hospitality-pos-intelligence",
+      "proof_anchor": "https://allen.tools/projects/hospitality-pos-intelligence#proof-pal-yield",
+      "verified_claims": [
+        "44-52% raw-to-cooked brisket shrinkage modeled in deterministic Python",
+        "Automated US Foods MOXE electronic invoice COGS reconciliation",
+        "0 LLM tokens consumed during nominal 15-minute telemetry intervals"
+      ],
+      "skills": ["Python", "SQL", "NumPy", "pandas", "scipy", "SQLite", "PAL"]
+    },
+    {
+      "name": "openjarvis-agent-harness",
+      "title": "OpenJarvis Multi-Agent Telemetry & Persona Harness",
+      "type": "production-system",
+      "visibility": "sanitized-architecture",
+      "depth": 3,
+      "url": "https://allen.tools/projects/openjarvis-agent-harness",
+      "proof_anchor": "https://allen.tools/projects/openjarvis-agent-harness#proof-zero-token",
+      "verified_claims": [
+        "76/76 automated runtime and webhook router tests passing",
+        "~670 MB combined VRAM footprint on 4 GB local GPU via llama-swap",
+        "7-day rolling SQLite semantic cooldown firewall and 0-token nominal daemon"
+      ],
+      "skills": ["MCP", "RAG", "SQLite", "FTS5", "Python", "Agent Evals", "Local Routing"]
+    },
+    {
+      "name": "jessie-colors-vision-pipeline",
+      "title": "Jessie Colors Sensory-Safe Computer Vision Pipeline",
+      "type": "production-system",
+      "visibility": "sanitized-architecture",
+      "depth": 3,
+      "url": "https://allen.tools/projects/jessie-colors-vision-pipeline",
+      "proof_anchor": "https://allen.tools/projects/jessie-colors-vision-pipeline#proof-cv-bezier",
+      "verified_claims": [
+        "5x facial-attention weighted CIE-LAB perceptual quantization",
+        "+0.55px outward normal Bezier spline shift eliminating anti-aliasing seams",
+        "Euclidean Distance Transform (EDT) Pole of Inaccessibility badge placement"
+      ],
+      "skills": ["Python", "Computer Vision", "CIE-LAB", "Computational Geometry", "Android"]
+    },
+    {
+      "name": "careerscout-employer-intelligence",
+      "title": "CareerScout Automated Employer Intelligence Engine",
+      "type": "production-system",
+      "visibility": "sanitized-architecture",
+      "depth": 3,
+      "url": "https://allen.tools/projects/careerscout-employer-intelligence",
+      "proof_anchor": "https://allen.tools/projects/careerscout-employer-intelligence#proof-ats-cxs",
+      "verified_claims": [
+        "140+ enterprise employers fingerprinted across heterogeneous ATS platforms",
+        "Reverse-engineered Workday CXS JSON fast-lane with parametric local Firecrawl fallback"
+      ],
+      "skills": ["Python", "FastAPI", "Workday CXS", "Data Engineering", "Distributed Acquisition"]
+    }
+  ],
+  "verification": {
+    "privacy_leaks": 0,
+    "parity_tokens": 31,
+    "zero_build": true
+  }
+}

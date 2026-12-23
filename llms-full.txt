@@ -1,0 +1,66 @@
+# Allen Christopher Tools — Full Plain-Text Executive Dossier (llms-full.txt)
+Last Updated: 2026-12-23
+Canonical URL: https://allen.tools
+Contact: mr@allen.tools | Phone: 209-677-7869 | Location: Jacksonville, FL (US Eastern, Remote US)
+GitHub: https://github.com/kayfay
+
+## Positioning & Thesis
+Principal Data Scientist and Agentic Systems Architect with 10+ years in applied data science, deterministic ML pipelines (PAL), and Linux systems engineering (foundational systems roots since 2002).
+Thesis: "LLMs plan, route, and synthesize; deterministic Python, SQL, and verification gates own every number, state transition, and operational action."
+
+## Target Roles & Advisory
+- Full-Time Track: Principal Data Scientist, Staff ML/AI Systems Architect, Lead Agentic Systems Engineer (Remote US / selective hybrid).
+- Advisory Track: 1-2 week Architecture, Token-Cost & PAL Risk Audits; 4-8 week Deterministic Verification Harness Blueprints & Production Prototypes.
+
+## Core Competency Triad
+1. Autonomous AI Agents & Multi-Agent Systems: State-machine loops, local model routing, MCP tool contracts, FSRS memory decay, SQLite cooldown firewalls, zero-token telemetry daemons, maker-checker isolation, automated agent evals.
+2. Quantitative Data Science & Deterministic ML (PAL): Econometric yield depletion, STL time-series forecasting, CIE-LAB/EDT computer vision, NLP, Tableau dashboards, hypothesis testing in deterministic Python (scipy, scikit-learn, PyTorch, TensorFlow, numpy, pandas, SQL).
+3. Specification-Driven Development (SDD) & Reliability: EARS specifications, behavioral invariants, 3-tier deterministic sensor gates, AGENTS.md blueprints, Debian/Linux, Python, Bash, Git, Docker, FastAPI, GCP, AWS, Snowflake, Oracle, MSSQL, Postgres.
+
+## Verified Production Systems (4 Deep Dives)
+### 1. Commercial Hospitality Operations & POS/COGS Platform (Confidential Commercial Client)
+URL: https://allen.tools/projects/hospitality-pos-intelligence
+- Live Clover POS ticket stream into deterministic Python (NumPy, pandas, scipy) yield depletion modeling tracking 44-52% raw-to-cooked brisket shrinkage and trim loss.
+- Automated US Foods MOXE electronic invoice COGS reconciliation and rolling-baseline price-spike detection.
+- Autonomous multi-agent Telegram alert loop delivering concise shift interventions to floor supervisors.
+- Zero LLM tokens spent during nominal 15-minute telemetry intervals.
+- Privacy Note: Client trade name redacted under strict NDA hygiene.
+
+### 2. OpenJarvis Multi-Agent Telemetry & Persona Harness
+URL: https://allen.tools/projects/openjarvis-agent-harness
+- Hardware constraint: 4 GB VRAM, 11 GiB RAM. Shared local GPU gateway (llama-swap on 127.0.0.1:8091) serving bge-small-en-v1.5 and bge-reranker-v2-m3 (~670 MB combined VRAM, auto-evicting on idle) with FTS5 graceful fallback.
+- Air-gapped local LLM gateway router with exponential backoff, jitter, and failover.
+- 7-day rolling SQLite semantic cooldown firewall powering the Dr. Cox analytics persona to prevent alarm fatigue.
+- 15-minute telemetry daemon consuming 0 LLM tokens during nominal states.
+- Verification: 76/76 automated runtime and webhook router tests passing.
+
+### 3. Jessie Colors Sensory-Safe Computer Vision Pipeline
+URL: https://allen.tools/projects/jessie-colors-vision-pipeline
+- Offline Python v5 vectorizer engineered for native Android rendering.
+- Bilateral edge-preserving filtering + 5x facial-attention weighted CIE-LAB quantization preserves portrait expressions without visual clutter.
+- Outward normal Bezier spline shift (+0.55px) eliminates anti-aliasing fill seams between neighboring regions.
+- Euclidean Distance Transform (EDT) Pole of Inaccessibility anchors region number badges at maximum-inscribed interior points.
+
+### 4. CareerScout Automated Employer Intelligence Engine
+URL: https://allen.tools/projects/careerscout-employer-intelligence
+- Distributed acquisition engine fingerprinting ATS platforms across 140+ enterprise employers.
+- Fast-lane reverse-engineered Workday CXS JSON endpoint ingestion paired with parametric local Firecrawl headless fallback.
+- Deterministic schema normalization, job-ID hashing, delta tracking, and FastAPI role-intelligence API.
+
+## Experience History
+- Principal Consultant, Data Scientist & Systems Architect | Allen.Tools | 2002-Present (Data Science & Agentic Systems 2015-Present; Systems Engineering 2006-Present: 99.9%-uptime Linux/UNIX, networking, encrypted backups)
+- Data Analyst (Enterprise PII Governance) | Kemper | 2023 (Automated PII regex scanners and Informatica compliance pipelines across Oracle, MSSQL, Postgres, and Snowflake)
+- IT Automation Intern | Mercedes-Benz | 2021 (Java/Selenium workflow automation and SQL/Excel/Access parts-routing reports)
+- Data Scientist (Contract) | Florida Blue | 2019 (NLP research and clickstream modeling for contact center optimization across Python, SQL, and MongoDB)
+- Systems Administrator | BestBuy | 2014-2015 (Infrastructure automation and database administration across manufacturing and non-profit environments)
+
+## Education & Honors
+- Master of Applied Business Analytics | Jacksonville University | 2022
+- BS Information Studies (Data Science & Analytics) | University of South Florida | 2018 (Dean's List; Bernard Osher Scholar)
+
+## Architecture Notes (/writing)
+- https://allen.tools/writing/pal-invariants — Why LLMs Never Touch Financial Math
+- https://allen.tools/writing/zero-token-telemetry — Zero-Token Telemetry & 7-Day Cooldown Firewalls
+- https://allen.tools/writing/local-vram-budgeting — Sharing 4 GB of Local VRAM Across Embeddings & Rerankers
+- https://allen.tools/writing/sdd-verification-gates — EARS Invariants & 3-Tier Deterministic Test Gates
+- https://allen.tools/writing/cv-monte-carlo-optimization — Optimizing a Zero-Build Executive CV with 300,000 Monte Carlo Simulations

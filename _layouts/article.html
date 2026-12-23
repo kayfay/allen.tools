@@ -1,0 +1,48 @@
+---
+layout: default
+---
+<article class="article-post">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ '/' | relative_url }}">Dossier</a>
+    <span aria-hidden="true">/</span>
+    <a href="{{ '/writing' | relative_url }}">Architecture Notes</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">{{ page.short_title }}</span>
+  </nav>
+
+  <header class="page-header">
+    <span class="chapter-eyebrow">{{ page.eyebrow }}</span>
+    <h1>{{ page.title }}</h1>
+    <p class="lead-paragraph">{{ page.subtitle }}</p>
+    <div class="artifact-meta-bar">
+      <div><span class="meta-label">Topic</span><span class="meta-val">{{ page.topic }}</span></div>
+      <div><span class="meta-label">Read Time</span><span class="meta-val">{{ page.read_time }}</span></div>
+      <div><span class="meta-label">Published</span><span class="meta-val"><time datetime="{{ page.date_iso }}">{{ page.date_label }}</time></span></div>
+    </div>
+  </header>
+
+  {{ content }}
+
+  <div class="signoff-box project-cta-strip">
+    <h3>Building Deterministic AI or Agentic Pipelines?</h3>
+    <p>Explore the live interactive production case studies or reach out directly for Principal roles and focused advisory sprints.</p>
+    <div class="signoff-actions">
+      <a href="{{ '/#case-studies' | relative_url }}" class="btn-editorial">Explore Production Systems</a>
+      <a href="{{ '/contact' | relative_url }}" class="btn-editorial-secondary">Contact Allen &rarr;</a>
+      <a href="{{ '/writing' | relative_url }}" class="btn-editorial-secondary">All Architecture Notes</a>
+    </div>
+  </div>
+</article>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "{{ page.title }}",
+  "description": "{{ page.description }}",
+  "datePublished": "{{ page.date_iso }}",
+  "dateModified": "2026-12-23",
+  "author": { "@type": "Person", "name": "Allen Christopher Tools", "url": "https://allen.tools" },
+  "url": "{{ page.url | absolute_url }}"
+}
+</script>

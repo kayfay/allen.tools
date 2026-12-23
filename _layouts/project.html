@@ -1,0 +1,66 @@
+---
+layout: default
+---
+<article class="project-article">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ '/' | relative_url }}">Dossier</a>
+    <span aria-hidden="true">/</span>
+    <a href="{{ '/#case-studies' | relative_url }}">Production Systems</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">{{ page.short_title }}</span>
+  </nav>
+
+  <header class="page-header project-header">
+    <span class="chapter-eyebrow">{{ page.eyebrow }}</span>
+    <h1>{{ page.title }}</h1>
+    <p class="lead-paragraph">{{ page.subtitle }}</p>
+
+    <div class="artifact-meta-bar" aria-label="Artifact metadata">
+      <div><span class="meta-label">Type</span><span class="meta-val">{{ page.artifact_type }}</span></div>
+      <div><span class="meta-label">Role</span><span class="meta-val">{{ page.role }}</span></div>
+      <div><span class="meta-label">Visibility</span><span class="meta-val">{{ page.visibility }}</span></div>
+      <div><span class="meta-label">Read Time</span><span class="meta-val">{{ page.read_time }}</span></div>
+      <div><span class="meta-label">Last Verified</span><span class="meta-val"><time datetime="2026-12-23">Dec 2026</time></span></div>
+    </div>
+  </header>
+
+  {{ content }}
+
+  <nav class="case-pagination" aria-label="Adjacent case studies">
+    {% if page.prev_url %}
+    <a href="{{ page.prev_url | relative_url }}" class="case-page-link">
+      <span class="meta-label">&larr; Previous System</span>
+      <strong>{{ page.prev_title }}</strong>
+    </a>
+    {% endif %}
+    {% if page.next_url %}
+    <a href="{{ page.next_url | relative_url }}" class="case-page-link case-page-link--next">
+      <span class="meta-label">Next System &rarr;</span>
+      <strong>{{ page.next_title }}</strong>
+    </a>
+    {% endif %}
+  </nav>
+
+  <div class="signoff-box project-cta-strip">
+    <h3>Discuss This Architecture</h3>
+    <p>Questions about trade-offs, failure boundaries, or applying deterministic PAL patterns to your team's stack?</p>
+    <div class="signoff-actions">
+      <a href="mailto:mr@allen.tools?subject=Architecture%20Discussion%3A%20{{ page.short_title }}" class="btn-editorial">Email About This System</a>
+      <button type="button" class="btn-editorial-secondary" data-copy-link>Copy Direct Link</button>
+      <a href="{{ '/assets/downloads/Allen_Tools_Resume.pdf' | relative_url }}" class="btn-editorial-secondary" download>Download CV (PDF)</a>
+    </div>
+  </div>
+</article>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "{{ page.title }}",
+  "description": "{{ page.description }}",
+  "url": "{{ page.url | absolute_url }}",
+  "applicationCategory": "Data Science & Agentic Systems Architecture",
+  "author": { "@type": "Person", "name": "Allen Christopher Tools", "url": "https://allen.tools" },
+  "dateModified": "2026-12-23"
+}
+</script>

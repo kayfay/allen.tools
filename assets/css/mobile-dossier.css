@@ -212,9 +212,34 @@
   /* Hide duplicate desktop hero headings on mobile */
   #positioning > .chapter-eyebrow,
   #positioning > .chapter-title,
+  #positioning > .hero-h1,
   #positioning > .lead-paragraph,
   #positioning > .thesis-quote {
     display: none;
+  }
+
+  .lens-tabs button,
+  .demo-preset-btn,
+  .topic-filter-bar button,
+  .skill-chip,
+  .resume-format-tabs button,
+  .case-deep-links a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .exec-proof-bar,
+  .key-numbers-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .demo-panel {
+    padding: 0.9rem;
+  }
+
+  .demo-controls input[type="range"] {
+    min-height: 40px;
   }
 
   #positioning > p:last-of-type {
