@@ -123,7 +123,14 @@ description: Direct contact, Principal Data Scientist / Agentic Systems roles, a
     <div class="faq-body">
       <p><strong>Where are you based &amp; do you work remotely?</strong> Jacksonville, FL (US Eastern Time). Open to Remote US and selective hybrid/travel for Principal/Staff roles and focused advisory sprints.</p>
       <p><strong>Why are some client metrics anonymized?</strong> Commercial operational systems (such as the Hospitality POS/COGS Platform) protect client trade names and proprietary margin figures under strict NDA hygiene while preserving accurate econometric ranges and architectural invariants.</p>
-      <p><strong>What technical stack do you specialize in?</strong> Python (`scipy`, `scikit-learn`, `numpy`, `pandas`, `PyTorch`), SQL (Snowflake, Postgres, Oracle, MSSQL, SQLite), autonomous agent harnesses (MCP, local routing, SQLite firewalls, evals), Debian/Linux, Bash, Git, Docker, and FastAPI.</p>
+      <p><strong>What technical stack do you specialize in?</strong> Organized across five production pillars:</p>
+      <ul class="editorial-list" style="margin:0.5rem 0 0;">
+        <li><strong>Agentic Engineering &amp; Multi-Agent Harnesses:</strong> State-machine orchestration, <code>MCP</code> tool contracts, <code>FSRS</code> memory decay, air-gapped local model routing (<code>llama-swap</code>, <code>bge-small-en-v1.5</code>, <code>bge-reranker-v2-m3</code>, <code>FTS5</code> fallback), exponential backoff/jitter failover across Anthropic, OpenAI, and Gemini APIs, 7-day SQLite cooldown firewalls, zero-token telemetry daemons, maker-checker isolation, and automated agent evals.</li>
+        <li><strong>Specification-Driven Development (SDD) &amp; Verification:</strong> <code>EARS</code> requirement syntax, <code>PAL</code> (Program-Aided Language) deterministic boundaries, centralized <code>AGENTS.md</code> blueprints, 3-tier deterministic sensor gates (0-token static/privacy/YAML, parity/unit tests, read-only adversarial critic &ge;9/10), and automated hook guardrails.</li>
+        <li><strong>Quantitative Data Science, ML &amp; Computer Vision:</strong> Python (<code>scipy</code>, <code>scikit-learn</code>, <code>PyTorch</code>, <code>TensorFlow</code>, <code>numpy</code>, <code>pandas</code>), decision models &amp; optimization (probabilistic scoring, Monte Carlo, Pareto bundles, Latin-Hypercube sensitivity), econometric yield depletion, STL time-series forecasting, hypothesis testing, NLP &amp; clickstream modeling, <code>CIE-LAB</code> perceptual quantization, bilateral filtering, Bezier splines, <code>EDT</code> Pole of Inaccessibility, and Tableau.</li>
+        <li><strong>Data Engineering, Databases &amp; Governance:</strong> SQL across Snowflake, PostgreSQL, Oracle, MSSQL, and SQLite (<code>FTS5</code>), MongoDB, Informatica PII compliance pipelines, regex security scanners, Clover POS &amp; US Foods MOXE ETL, reverse-engineered Workday CXS JSON APIs, parametric local Firecrawl, and FastAPI.</li>
+        <li><strong>Systems, Cloud &amp; Zero-Build Web:</strong> Debian/Linux administration, Bash, Git CI/CD, Docker, GCP, AWS, Java/Selenium workflow automation, and zero-build HTML/CSS/Vanilla JS/SVG/Canvas instrumentation.</li>
+      </ul>
     </div>
   </details>
 </section>
@@ -146,7 +153,7 @@ description: Direct contact, Principal Data Scientist / Agentic Systems roles, a
     {
       "@type": "Question",
       "name": "What core stack does Allen specialize in?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Deterministic Python ML (scipy, scikit-learn, numpy, pandas, PyTorch), SQL (Snowflake, Postgres, Oracle, MSSQL, SQLite), multi-agent harnesses (MCP, local model routing, 0-token telemetry, automated evals), Linux, Docker, Git, and FastAPI." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Five core pillars: (1) Agentic Engineering & Multi-Agent Harnesses (MCP, state graphs, FSRS decay, llama-swap local GPU routing with bge-small/reranker & FTS5 fallback, backoff/jitter failover across Anthropic/OpenAI/Gemini APIs, 7-day SQLite cooldowns, 0-token telemetry, maker-checker isolation, agent evals); (2) Specification-Driven Development (EARS specs, PAL boundaries, AGENTS.md blueprints, 3-tier deterministic test gates, adversarial critic checks); (3) Quantitative DS, ML & Computer Vision (Python, scipy, scikit-learn, PyTorch, TensorFlow, numpy, pandas, decision models, Monte Carlo/Pareto optimization, econometrics, STL forecasting, NLP, CIE-LAB, Bezier, EDT, Tableau); (4) Data Engineering & Governance (Snowflake, Postgres, Oracle, MSSQL, SQLite, MongoDB, Informatica PII pipelines, FastAPI, Workday CXS JSON, Firecrawl); (5) Systems & Cloud (Debian/Linux, Bash, Git CI/CD, Docker, GCP, AWS, Java/Selenium, zero-build HTML/CSS/JS/SVG/Canvas)." }
     }
   ]
 }

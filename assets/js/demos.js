@@ -129,10 +129,12 @@
 
       // Draw HiDPI Tufte shrink corridor bar
       var dpr = Math.min(window.devicePixelRatio || 1, 2);
-      var rectW = Math.min(700, posCanvas.parentElement.clientWidth - 4 || 680);
+      var boxStyle = getComputedStyle(posCanvas.parentElement);
+      var padH = (parseFloat(boxStyle.paddingLeft) || 0) + (parseFloat(boxStyle.paddingRight) || 0);
+      var rectW = Math.max(260, Math.min(700, (posCanvas.parentElement.clientWidth - padH - 2) || 680));
       var h = 155;
-      posCanvas.style.width = rectW + 'px';
-      posCanvas.style.height = h + 'px';
+      posCanvas.style.width = '100%';
+      posCanvas.style.height = 'auto';
       posCanvas.width = Math.round(rectW * dpr);
       posCanvas.height = Math.round(h * dpr);
       var ctx = posCanvas.getContext('2d');
@@ -245,10 +247,11 @@
     var cvState = { seam: true, edt: true };
     function drawCv() {
       var dpr = Math.min(window.devicePixelRatio || 1, 2);
-      var w = Math.min(460, cvCanvas.parentElement.clientWidth - 4 || 440);
+      var styleW = cvCanvas.parentElement.clientWidth;
+      var w = Math.max(260, Math.min(700, styleW > 0 ? styleW - 2 : 440));
       var h = 230;
-      cvCanvas.style.width = w + 'px';
-      cvCanvas.style.height = h + 'px';
+      cvCanvas.style.width = '100%';
+      cvCanvas.style.height = 'auto';
       cvCanvas.width = Math.round(w * dpr);
       cvCanvas.height = Math.round(h * dpr);
       var ctx = cvCanvas.getContext('2d');
@@ -290,9 +293,9 @@
         ctx.stroke();
       }
 
-      // Label Badge: EDT Pole (deep inside crescent) vs Naive Centroid (falls near/outside edge!)
-      var bx = cvState.edt ? cx - 44 : cx + 10;
-      var by = cvState.edt ? cy + 8 : cy - 8;
+      // Label Badge: EDT Pole (deep inside crescent) vs Naive Centroid (lands on boundary!)
+      var bx = cvState.edt ? cx - 44 : cx - 10;
+      var by = cvState.edt ? cy + 8 : cy - 36;
       if (cvState.edt) {
         ctx.strokeStyle = '#1B1A19';
         ctx.setLineDash([3, 3]);

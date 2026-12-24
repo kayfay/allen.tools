@@ -338,7 +338,7 @@ def render_json_resume() -> str:
             },
             {
                 "name": "Quantitative Data Science & Deterministic ML (PAL)",
-                "keywords": ["Python", "scipy", "scikit-learn", "PyTorch", "TensorFlow", "numpy", "pandas", "SQL", "CIE-LAB", "EDT", "STL Time-Series", "NLP", "Tableau"],
+                "keywords": ["Python", "Decision Models", "Monte Carlo", "Pareto Optimization", "scipy", "scikit-learn", "PyTorch", "TensorFlow", "numpy", "pandas", "SQL", "CIE-LAB", "EDT", "STL Time-Series", "NLP", "Tableau"],
             },
             {
                 "name": "Spec-Driven Development & Systems",

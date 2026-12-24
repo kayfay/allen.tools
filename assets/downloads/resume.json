@@ -38,6 +38,9 @@
       "name": "Quantitative Data Science & Deterministic ML (PAL)",
       "keywords": [
         "Python",
+        "Decision Models",
+        "Monte Carlo",
+        "Pareto Optimization",
         "scipy",
         "scikit-learn",
         "PyTorch",

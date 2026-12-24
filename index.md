@@ -101,10 +101,10 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
       <span class="triad-pillar-num">Pillar II &bull; Statistical Rigor</span>
       <h3>Deterministic ML &amp; Data Science (PAL)</h3>
       <p>
-        Econometric yield depletion, STL time-series forecasting, <abbr title="Perceptually uniform color space">CIE-LAB</abbr>/<abbr title="Euclidean Distance Transform">EDT</abbr> computer vision, and hypothesis testing&mdash;strictly offloaded to deterministic Python rather than probabilistic LLM math.
+        Decision models (Monte Carlo, Pareto optimization, sensitivity analysis), econometric yield depletion, STL time-series forecasting, <abbr title="Perceptually uniform color space">CIE-LAB</abbr>/<abbr title="Euclidean Distance Transform">EDT</abbr> computer vision, and hypothesis testing&mdash;strictly offloaded to deterministic Python rather than probabilistic LLM math.
       </p>
       <div class="triad-stack">
-        Python &bull; scipy &bull; scikit-learn &bull; numpy &bull; pandas &bull; CIE-LAB / EDT &bull; SQL / Snowflake / Postgres
+        Python &bull; Decision Models &bull; scipy &bull; scikit-learn &bull; numpy &bull; pandas &bull; CIE-LAB / EDT &bull; SQL / Snowflake
       </div>
     </div>
 
@@ -125,21 +125,21 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
     <div class="viz-title">LLMs Plan &amp; Synthesize; Deterministic Python &amp; SQL Own Every Number and State Transition</div>
     <div class="viz-sub">FIG 01 &bull; ARCHITECTURAL INVARIANT SWIMLANE &bull; PRE-ATTENTIVE BOUNDARY</div>
     <svg viewBox="0 0 760 128" role="img" aria-label="Swimlane diagram showing probabilistic LLM tasks separated from deterministic Python and SQL invariants by a hard verification boundary">
-      <rect x="8" y="14" width="352" height="96" fill="#F3EFE7" stroke="#DFD8CC"/>
-      <text x="24" y="36" font-family="JetBrains Mono, monospace" font-size="10" fill="#5D5953">PROBABILISTIC LAYER (LLM)</text>
-      <text x="24" y="60" font-family="Newsreader, Georgia, serif" font-size="14" font-weight="600" fill="#1B1A19">Plan, Route &amp; Synthesize</text>
-      <text x="24" y="82" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#5D5953">Decompose tasks &bull; Compress anomaly briefs</text>
-      <text x="24" y="98" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#5D5953">Draft shift interventions &bull; Voice adaptation</text>
+      <rect x="8" y="14" width="322" height="96" fill="#F3EFE7" stroke="#DFD8CC"/>
+      <text x="22" y="36" font-family="JetBrains Mono, monospace" font-size="10" fill="#5D5953">PROBABILISTIC LAYER (LLM)</text>
+      <text x="22" y="60" font-family="Newsreader, Georgia, serif" font-size="14" font-weight="600" fill="#1B1A19">Plan, Route &amp; Synthesize</text>
+      <text x="22" y="82" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#5D5953">Decompose tasks &bull; Compress anomaly briefs</text>
+      <text x="22" y="98" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#5D5953">Draft shift interventions &bull; Voice adaptation</text>
+
+      <rect x="430" y="14" width="322" height="96" fill="#FBF9F5" stroke="#1B1A19" stroke-width="1.2"/>
+      <text x="444" y="36" font-family="JetBrains Mono, monospace" font-size="10" fill="#943820">DETERMINISTIC LAYER (PYTHON / SQL)</text>
+      <text x="444" y="60" font-family="Newsreader, Georgia, serif" font-size="14" font-weight="600" fill="#1B1A19">Verify, Calculate &amp; Commit</text>
+      <text x="444" y="82" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#5D5953">Yield math &bull; Rolling z-scores &bull; Invoice parsing</text>
+      <text x="444" y="98" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#5D5953">SQLite cooldowns &bull; Unit &amp; parity gates (76/76)</text>
 
       <line x1="380" y1="8" x2="380" y2="116" stroke="#943820" stroke-width="2" stroke-dasharray="5,3"/>
-      <rect x="344" y="47" width="72" height="22" rx="2" fill="#943820"/>
+      <rect x="342" y="47" width="76" height="22" rx="2" fill="#943820"/>
       <text x="380" y="62" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="500" fill="#FBF9F5">PAL GATE</text>
-
-      <rect x="400" y="14" width="352" height="96" fill="#FBF9F5" stroke="#1B1A19" stroke-width="1.2"/>
-      <text x="416" y="36" font-family="JetBrains Mono, monospace" font-size="10" fill="#943820">DETERMINISTIC LAYER (PYTHON / SQL)</text>
-      <text x="416" y="60" font-family="Newsreader, Georgia, serif" font-size="14" font-weight="600" fill="#1B1A19">Verify, Calculate &amp; Commit</text>
-      <text x="416" y="82" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#5D5953">Yield math &bull; Rolling z-scores &bull; Invoice parsing</text>
-      <text x="416" y="98" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#5D5953">SQLite cooldowns &bull; Unit &amp; parity gates (76/76)</text>
     </svg>
   </figure>
 

@@ -14,7 +14,7 @@ Thesis: "LLMs plan, route, and synthesize; deterministic Python, SQL, and verifi
 
 ## Core Competency Triad
 1. Autonomous AI Agents & Multi-Agent Systems: State-machine loops, local model routing, MCP tool contracts, FSRS memory decay, SQLite cooldown firewalls, zero-token telemetry daemons, maker-checker isolation, automated agent evals.
-2. Quantitative Data Science & Deterministic ML (PAL): Econometric yield depletion, STL time-series forecasting, CIE-LAB/EDT computer vision, NLP, Tableau dashboards, hypothesis testing in deterministic Python (scipy, scikit-learn, PyTorch, TensorFlow, numpy, pandas, SQL).
+2. Quantitative Data Science & Deterministic ML (PAL): Decision models (Monte Carlo, Pareto optimization, sensitivity sweeps), econometric yield depletion, STL time-series forecasting, CIE-LAB/EDT computer vision, NLP, Tableau dashboards, hypothesis testing in deterministic Python (scipy, scikit-learn, PyTorch, TensorFlow, numpy, pandas, SQL).
 3. Specification-Driven Development (SDD) & Reliability: EARS specifications, behavioral invariants, 3-tier deterministic sensor gates, AGENTS.md blueprints, Debian/Linux, Python, Bash, Git, Docker, FastAPI, GCP, AWS, Snowflake, Oracle, MSSQL, Postgres.
 
 ## Verified Production Systems (4 Deep Dives)

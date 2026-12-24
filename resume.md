@@ -35,7 +35,7 @@ Principal Data Scientist and Agentic Systems Architect with 10+ years in applied
 ## Skills
 
 - **Autonomous AI Agents:** State-machine loops, local model routing, MCP tool contracts, FSRS memory decay, SQLite cooldown firewalls, zero-token telemetry daemons, maker-checker audits, automated agent evals.
-- **Quantitative DS & Deterministic ML (PAL):** Econometric yield depletion, STL time-series forecasting, CIE-LAB/EDT computer vision, NLP, Tableau dashboards, and hypothesis testing in deterministic Python (`scipy`, `scikit-learn`, `PyTorch`, `TensorFlow`, `numpy`, `pandas`, SQL).
+- **Quantitative DS & Deterministic ML (PAL):** Decision models (Monte Carlo, Pareto optimization, sensitivity sweeps), econometric yield depletion, STL time-series forecasting, CIE-LAB/EDT computer vision, NLP, Tableau dashboards, and hypothesis testing in deterministic Python (`scipy`, `scikit-learn`, `PyTorch`, `TensorFlow`, `numpy`, `pandas`, SQL).
 - **Spec-Driven Development & Systems:** EARS specifications, behavioral invariants, 3-tier sensor gates, `AGENTS.md` blueprints, Debian/Linux, Python, Bash, Git, Docker, FastAPI, GCP, AWS, Snowflake, Oracle, MSSQL, Postgres.
 
 ---
