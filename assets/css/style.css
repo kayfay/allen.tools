@@ -1231,10 +1231,18 @@ summary:focus-visible,
 .inspection-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; margin: 0.9rem 0 1.25rem; padding: 0.75rem 0.95rem; background: var(--bg-rail); border: 1px solid var(--border-hairline); }
 .inspection-strip .ins-k { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-secondary); margin-bottom: 0.2rem; }
 .inspection-strip .ins-v { font-size: 0.82rem; color: var(--text-ink); }
+.inspection-strip code { white-space: nowrap; }
+.highlighter-rouge, .highlight, pre { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.highlight pre { margin: 0; padding: 0.9rem 1rem; background: var(--code-bg); border: 1px solid var(--border-hairline); font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; line-height: 1.5; }
+.formula-box { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .tradeoff-log { margin: 1.25rem 0; border: 1px solid var(--border-hairline); background: var(--bg-paper); padding: 0.65rem 0.95rem; }
 .tradeoff-log summary { cursor: pointer; font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--accent-rust); font-weight: 600; }
 .tradeoff-log p { font-size: 0.86rem; color: var(--text-secondary); margin: 0.55rem 0 0.2rem; }
-@media (max-width: 720px) { .inspection-strip { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 767px) {
+  .inspection-strip { grid-template-columns: minmax(0, 1fr); }
+  .inspection-strip a { display: inline-flex; align-items: center; min-height: 44px; padding: 0.25rem 0; }
+  table { display: block; width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+}
 .colophon-audit summary { cursor: pointer; font-size: 0.68rem; color: var(--text-secondary); }
 .colophon-audit p { font-size: 0.72rem; margin: 0.4rem 0 0; }
 
