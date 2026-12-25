@@ -2,13 +2,14 @@
 layout: default
 title: Contact & Engagement Router
 description: Direct contact, Principal Data Scientist / Agentic Systems roles, and focused technical advisory inquiries for Allen Christopher Tools.
+authorship: human-edited
 ---
 
 <header class="page-header">
   <span class="chapter-eyebrow">06 / Direct Engagement &amp; Availability</span>
   <h1>Start a Direct Engineering Conversation</h1>
   <p class="lead-paragraph">
-    Direct principal response within 1 business day &mdash; zero agency middlemen. Based in <strong>Jacksonville, FL (US Eastern Time)</strong>, open to Remote US and selective hybrid/travel.
+    Replies come directly from me within 1 business day, with no agency middlemen. I'm based in <strong>Jacksonville, FL (US Eastern Time)</strong> and open to Remote US or selective hybrid/travel.
   </p>
 </header>
 
@@ -53,7 +54,7 @@ description: Direct contact, Principal Data Scientist / Agentic Systems roles, a
   </div>
 
   <p class="boundary-note">
-    <strong>Scope Boundary:</strong> Selective on Principal/Staff roles and deterministic systems advisory. Not pursuing prompt-only wrapper gigs or unverified hype demos. All commercial engagements operate under strict confidentiality and NDA hygiene.
+    <strong>How I think about fit:</strong> I've been in this long enough to spot outsourced recruiter blasts, and those rarely pan out. That's a big reason I built a crawler to find the freshest nearby roles and skip lanes under a 30% response rate. I care more about real opportunity than picky titles, but I'm not looking for prompt-only wrapper gigs. Commercial client work stays under NDA.
   </p>
 </section>
 
@@ -101,7 +102,7 @@ description: Direct contact, Principal Data Scientist / Agentic Systems roles, a
     <div>
       <h3>Direct Email (Fastest)</h3>
       <p>
-        <code>mr@allen.tools</code> on custom domain with HTTPS &mdash; replies come directly from Allen within 1 business day. Phone: <code>209-677-7869</code>. References and live architecture walkthroughs available upon request.
+        <code>mr@allen.tools</code> on my own domain with HTTPS. Replies come straight from me within 1 business day. Phone: <code>209-677-7869</code>. References and live architecture walkthroughs are available if you want them.
       </p>
       <div class="cta-bar">
         <button type="button" class="btn-editorial" data-copy-email="mr@allen.tools">Copy mr@allen.tools</button>
@@ -111,9 +112,9 @@ description: Direct contact, Principal Data Scientist / Agentic Systems roles, a
     <div>
       <h3>What to Include in Your Note</h3>
       <ul class="editorial-list">
-        <li>Role/team context or specific operational problem scope</li>
-        <li>Target timeline or urgency</li>
-        <li>Key data stack, scale, or governance constraints</li>
+        <li>A general idea of what you want built or fixed (just a starting point)</li>
+        <li>What your data handling and storage setup looks like</li>
+        <li>What tools you use and whether you provide agentic engineering infrastructure (that affects my timelines)</li>
       </ul>
     </div>
   </div>

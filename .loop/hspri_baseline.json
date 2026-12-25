@@ -1,6 +1,6 @@
 {
   "colophon_live": true,
-  "site_avg": 56.7,
+  "site_avg": 62.0,
   "resume_hspri": 76.1,
   "pages": {
     "index.md": {
@@ -82,17 +82,17 @@
       "tier": "A-ATS"
     },
     "contact.md": {
-      "prose_words": 706,
-      "em_dash_per_1k": 2.83,
-      "colon_per_1k": 21.25,
-      "parens_per_1k": 22.66,
-      "contractions_per_1k": 0.0,
-      "first_person_per_1k": 1.42,
-      "ai_words_per_1k": 11.33,
+      "prose_words": 770,
+      "em_dash_per_1k": 0.0,
+      "colon_per_1k": 19.48,
+      "parens_per_1k": 23.38,
+      "contractions_per_1k": 5.19,
+      "first_person_per_1k": 14.29,
+      "ai_words_per_1k": 9.09,
       "top_ai_words": [
         [
           "deterministic",
-          6
+          5
         ],
         [
           "silent",
@@ -103,23 +103,23 @@
           1
         ]
       ],
-      "burstiness_cv": 0.75,
+      "burstiness_cv": 0.77,
       "code_blocks": 0,
       "svg_math_canvas": 0,
       "interactive_demos": 0,
-      "numbers_count": 24,
+      "numbers_count": 25,
       "has_tradeoff": false,
       "has_eng_log": false,
       "has_inspection_strip": false,
       "has_repo_link": false,
       "privacy_leaks": 0,
-      "authorship_tag": "untagged",
+      "authorship_tag": "human-edited",
       "hspri": {
-        "total": 43.1,
-        "band": "High Friction",
-        "p1_voice": 9.1,
+        "total": 62.9,
+        "band": "Over-Polished",
+        "p1_voice": 22.9,
         "p2_proof": 12.0,
-        "p3_provenance": 5.0,
+        "p3_provenance": 11.0,
         "p4_inspect": 17.0
       },
       "tier": "B-Prose"
@@ -336,31 +336,31 @@
       "tier": "C-Project"
     },
     "writing/cv-monte-carlo-optimization.md": {
-      "prose_words": 300,
-      "em_dash_per_1k": 3.33,
-      "colon_per_1k": 26.67,
-      "parens_per_1k": 56.67,
-      "contractions_per_1k": 0.0,
-      "first_person_per_1k": 3.33,
+      "prose_words": 319,
+      "em_dash_per_1k": 0.0,
+      "colon_per_1k": 15.67,
+      "parens_per_1k": 25.08,
+      "contractions_per_1k": 12.54,
+      "first_person_per_1k": 34.48,
       "ai_words_per_1k": 0.0,
       "top_ai_words": [],
-      "burstiness_cv": 0.37,
+      "burstiness_cv": 0.34,
       "code_blocks": 0,
       "svg_math_canvas": 0,
       "interactive_demos": 0,
-      "numbers_count": 41,
+      "numbers_count": 27,
       "has_tradeoff": true,
       "has_eng_log": false,
       "has_inspection_strip": false,
       "has_repo_link": false,
       "privacy_leaks": 0,
-      "authorship_tag": "untagged",
+      "authorship_tag": "human-drafted",
       "hspri": {
-        "total": 52.0,
-        "band": "High Friction",
-        "p1_voice": 13.0,
+        "total": 73.8,
+        "band": "Over-Polished",
+        "p1_voice": 28.8,
         "p2_proof": 12.0,
-        "p3_provenance": 10.0,
+        "p3_provenance": 16.0,
         "p4_inspect": 17.0
       },
       "tier": "B-Prose"
@@ -426,40 +426,31 @@
       "tier": "B-Prose"
     },
     "writing/sdd-verification-gates.md": {
-      "prose_words": 125,
+      "prose_words": 246,
       "em_dash_per_1k": 0.0,
-      "colon_per_1k": 32.0,
-      "parens_per_1k": 40.0,
-      "contractions_per_1k": 0.0,
-      "first_person_per_1k": 0.0,
-      "ai_words_per_1k": 24.0,
-      "top_ai_words": [
-        [
-          "deterministic",
-          2
-        ],
-        [
-          "eliminates",
-          1
-        ]
-      ],
-      "burstiness_cv": 0.41,
+      "colon_per_1k": 20.33,
+      "parens_per_1k": 24.39,
+      "contractions_per_1k": 4.07,
+      "first_person_per_1k": 52.85,
+      "ai_words_per_1k": 0.0,
+      "top_ai_words": [],
+      "burstiness_cv": 0.52,
       "code_blocks": 0,
       "svg_math_canvas": 0,
       "interactive_demos": 0,
-      "numbers_count": 13,
+      "numbers_count": 17,
       "has_tradeoff": false,
       "has_eng_log": false,
       "has_inspection_strip": false,
       "has_repo_link": false,
       "privacy_leaks": 0,
-      "authorship_tag": "untagged",
+      "authorship_tag": "human-drafted",
       "hspri": {
-        "total": 40.5,
-        "band": "High Friction",
-        "p1_voice": 10.0,
-        "p2_proof": 8.5,
-        "p3_provenance": 5.0,
+        "total": 66.8,
+        "band": "Over-Polished",
+        "p1_voice": 27.7,
+        "p2_proof": 11.1,
+        "p3_provenance": 11.0,
         "p4_inspect": 17.0
       },
       "tier": "B-Prose"
