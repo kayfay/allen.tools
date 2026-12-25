@@ -22,6 +22,12 @@ next_title: OpenJarvis Agent Harness
   <div><span class="kn-val">PAL</span><span class="kn-lbl">Python owns 100% of math &amp; thresholds</span></div>
 </div>
 
+<div class="inspection-strip" aria-label="Public inspection and verification artifacts">
+  <div><span class="ins-k">Visibility</span><span class="ins-v">Private Client (NDA) &middot; Synthetic Companion Planned</span></div>
+  <div><span class="ins-k">Verifiable Proof</span><span class="ins-v">Interactive PAL Model &middot; MathML &middot; Unit Assertions</span></div>
+  <div><span class="ins-k">Inspect</span><span class="ins-v"><a href="#demo-pos-pal">Run Live Simulator</a> &middot; <a href="https://github.com/kayfay" target="_blank" rel="noopener noreferrer">@kayfay</a></span></div>
+</div>
+
 <p class="confidential-note">
   <strong>Confidentiality Notice:</strong> Commercial client trade names and raw proprietary dollar ledgers are redacted under strict NDA hygiene. Architectural invariants, statistical yield corridors, and deterministic verification patterns reflect the real production system.
 </p>

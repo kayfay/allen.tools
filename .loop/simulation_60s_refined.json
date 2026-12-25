@@ -1,0 +1,150 @@
+{
+  "seed": 20261225,
+  "budget_sec": 60.0,
+  "actual_runtime_sec": 60.19,
+  "total_project_trials": 77250000,
+  "total_hosting_trials": 77250000,
+  "total_combined_evaluations": 1467750000,
+  "hardware": "CPU NumPy 2.5.2 (8 cores) \u2014 GPU GTX 1650 idle (no CUDA Python lib installed)",
+  "projects_ranked_by_impact": [
+    {
+      "project": "yellow-rose-bbq (NEW synthetic PAL benchmark repo)",
+      "effort_hrs": 6.0,
+      "impact_score": 95.38,
+      "roi_score": 38.94,
+      "mean_rank": 1.65,
+      "top3_win_pct": 95.59
+    },
+    {
+      "project": "jessie-colors (pipeline/ + tests/ ONLY, ~150 KB)",
+      "effort_hrs": 3.0,
+      "impact_score": 93.0,
+      "roi_score": 53.69,
+      "mean_rank": 2.23,
+      "top3_win_pct": 87.69
+    },
+    {
+      "project": "openjarvis (EXTRACT generic harness ONLY \u2014 no upstream!)",
+      "effort_hrs": 8.0,
+      "impact_score": 90.78,
+      "roi_score": 32.1,
+      "mean_rank": 2.85,
+      "top3_win_pct": 72.75
+    },
+    {
+      "project": "job_search_app (CareerScout CXS normalizer ONLY)",
+      "effort_hrs": 4.0,
+      "impact_score": 87.74,
+      "roi_score": 43.87,
+      "mean_rank": 3.72,
+      "top3_win_pct": 36.59
+    },
+    {
+      "project": "upside-timeseries (already public R pipeline, polish)",
+      "effort_hrs": 1.5,
+      "impact_score": 83.04,
+      "roi_score": 67.8,
+      "mean_rank": 5.06,
+      "top3_win_pct": 6.78
+    },
+    {
+      "project": "agent-comms (strip .env, audit first)",
+      "effort_hrs": 3.0,
+      "impact_score": 77.86,
+      "roi_score": 44.95,
+      "mean_rank": 6.7,
+      "top3_win_pct": 0.43
+    },
+    {
+      "project": "clover_api_module (Polars SDK, strip .env)",
+      "effort_hrs": 2.0,
+      "impact_score": 75.93,
+      "roi_score": 53.69,
+      "mean_rank": 7.38,
+      "top3_win_pct": 0.13
+    },
+    {
+      "project": "lm2tv (clean MPV TUI controller)",
+      "effort_hrs": 1.5,
+      "impact_score": 73.35,
+      "roi_score": 59.89,
+      "mean_rank": 8.29,
+      "top3_win_pct": 0.02
+    },
+    {
+      "project": "data-viz (AI-scaffolded Dec 14 \u2014 REVIEW FIRST!)",
+      "effort_hrs": 2.5,
+      "impact_score": 72.59,
+      "roi_score": 45.91,
+      "mean_rank": 8.52,
+      "top3_win_pct": 0.02
+    },
+    {
+      "project": "tips-game (Android Kotlin, strip 22 APKs)",
+      "effort_hrs": 2.5,
+      "impact_score": 72.33,
+      "roi_score": 45.75,
+      "mean_rank": 8.63,
+      "top3_win_pct": 0.01
+    },
+    {
+      "project": "weed-site-search (strip .env/.db, cannabis optics)",
+      "effort_hrs": 4.0,
+      "impact_score": 60.25,
+      "roi_score": 30.12,
+      "mean_rank": 10.98,
+      "top3_win_pct": 0.0
+    },
+    {
+      "project": "yellow-rose-bbq RAW (PUBLIC w/ live COGS JSON!)",
+      "effort_hrs": 0.0,
+      "impact_score": 23.11,
+      "roi_score": 32.68,
+      "mean_rank": 12.01,
+      "top3_win_pct": 0.0
+    },
+    {
+      "project": "business_automation_system (secrets in git history!)",
+      "effort_hrs": 12.0,
+      "impact_score": 19.49,
+      "roi_score": 5.63,
+      "mean_rank": 12.99,
+      "top3_win_pct": 0.0
+    },
+    {
+      "project": "openjarvis RAW (upstream 2.2 GB + smokehouse + dirty!)",
+      "effort_hrs": 1.0,
+      "impact_score": 9.77,
+      "roi_score": 9.77,
+      "mean_rank": 14.0,
+      "top3_win_pct": 0.0
+    }
+  ],
+  "hosting_ranked": [
+    {
+      "option": "Cloudflare Pages + Access Zero Trust (private GH repo)",
+      "score": 95.09,
+      "win_pct": 89.87
+    },
+    {
+      "option": "Self-hosted Debian/Tunnel + Access (private repo)",
+      "score": 88.96,
+      "win_pct": 6.88
+    },
+    {
+      "option": "Cloudflare Pages (private GH repo, secret URL/no Access)",
+      "score": 82.6,
+      "win_pct": 2.74
+    },
+    {
+      "option": "GitHub Enterprise Cloud (true private GH Pages, $$$)",
+      "score": 74.4,
+      "win_pct": 0.5
+    },
+    {
+      "option": "GitHub Pages (keep PUBLIC \u2014 current state!)",
+      "score": 38.55,
+      "win_pct": 0.0
+    }
+  ]
+}

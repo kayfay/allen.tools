@@ -1,7 +1,8 @@
 ---
 layout: default
 title: Curriculum Vitae
-description: Single-source-of-truth CV for Allen Christopher Tools — Principal Data Scientist & Agentic Systems Architect.
+description: Single-source-of-truth CV for Allen Christopher Tools. Principal Data Scientist and Agentic Systems Architect.
+authorship: human-drafted
 ---
 
 <div class="resume-action-bar">

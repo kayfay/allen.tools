@@ -22,6 +22,12 @@ next_title: CareerScout ATS Intelligence
   <div><span class="kn-val">Offline</span><span class="kn-lbl">Zero cloud inference needed on Android</span></div>
 </div>
 
+<div class="inspection-strip" aria-label="Public inspection and verification artifacts">
+  <div><span class="ins-k">Visibility</span><span class="ins-v">Sanitized Core Extracted (<code>cie-lab-vectorizer</code>)</span></div>
+  <div><span class="ins-k">Verifiable Proof</span><span class="ins-v">Live Canvas Seam &amp; EDT Demo &middot; ~72 KB Pipeline</span></div>
+  <div><span class="ins-k">Inspect</span><span class="ins-v"><a href="https://github.com/kayfay/cie-lab-vectorizer" target="_blank" rel="noopener noreferrer">cie-lab-vectorizer</a> &middot; <a href="#demo-cv">Run Live Demo</a></span></div>
+</div>
+
 <figure class="editorial-plate-fig">
   <img src="/assets/img/plate-vision.webp" alt="Minimalist copperplate etching depicting concentric perceptual color rings, drafting compass arcs, and smooth spline curves" class="editorial-plate-img" width="1200" height="675" loading="lazy" decoding="async">
   <figcaption><strong>PLATE III &mdash;</strong> Conceptual optical-geometry plate illustrating perceptual contour quantization &amp; smooth spline fitting. Live Canvas demo below.</figcaption>

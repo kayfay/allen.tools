@@ -22,6 +22,12 @@ next_title: Jessie Colors Vision
   <div><span class="kn-val">7 Days</span><span class="kn-lbl">Rolling SQLite semantic cooldown window</span></div>
 </div>
 
+<div class="inspection-strip" aria-label="Public inspection and verification artifacts">
+  <div><span class="ins-k">Visibility</span><span class="ins-v">Sanitized Core Extracted (<code>agent-harness-core</code>)</span></div>
+  <div><span class="ins-k">Verifiable Proof</span><span class="ins-v">76/76 Harness Tests &middot; Live Cooldown Simulator</span></div>
+  <div><span class="ins-k">Inspect</span><span class="ins-v"><a href="https://github.com/kayfay/agent-harness-core" target="_blank" rel="noopener noreferrer">agent-harness-core</a> &middot; <a href="#demo-jarvis">Run Live Model</a></span></div>
+</div>
+
 <figure class="editorial-plate-fig">
   <img src="/assets/img/plate-jarvis.webp" alt="Minimalist archival copperplate schematic depicting a precision clockwork escapement governor and isolated chambers" class="editorial-plate-img" width="1200" height="675" loading="lazy" decoding="async">
   <figcaption><strong>PLATE II &mdash;</strong> Conceptual editorial plate representing bounded 15-minute daemon cadence &amp; isolated agent chambers. Interactive simulator below.</figcaption>

@@ -78,6 +78,7 @@
   "verification": {
     "privacy_leaks": 0,
     "parity_tokens": 31,
-    "zero_build": true
+    "zero_build": true,
+    "authorship_policy": "Human-built systems and decisions; AI-assisted documentation maintenance, deterministically verified."
   }
 }

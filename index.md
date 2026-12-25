@@ -42,6 +42,9 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
   <p class="lead-paragraph">
     Architecting <strong>autonomous agent harnesses</strong>, <strong>deterministic ML pipelines (<abbr title="Program-Aided Language">PAL</abbr>)</strong>, and <strong>specification-driven systems</strong> built for real-world operations.
   </p>
+  <p class="lead-human-note" style="font-size:0.95rem;color:var(--text-secondary);margin:-0.45rem 0 1.05rem;">
+    The short version: I have a master&rsquo;s in analytics, a bachelor&rsquo;s in information studies (data science) with a minor in psychology, and when that feels like a mouthful I just say I do math with programming and science stuff as a data scientist or AI engineer.
+  </p>
 
   <!-- 7.4-Second Executive Proof Bar (TheLadders F-Pattern Anchor) -->
   <div class="exec-proof-bar" aria-label="Verified production metrics at a glance">

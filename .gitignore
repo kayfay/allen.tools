@@ -11,6 +11,8 @@ node_modules
 dist
 dist-ssr
 backups
+.loop/voice_corpus/
+.loop/templates/voice_profile.md
 *.local
 
 # Editor directories and files

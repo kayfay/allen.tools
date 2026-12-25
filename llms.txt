@@ -4,6 +4,8 @@
 
 Core thesis: "LLMs plan, route, and synthesize; deterministic Python, SQL, and verification gates own every number, state transition, and operational action."
 
+Authorship & verification: Systems, code, architecture decisions, and production metrics are Allen's; AI coding and drafting tools assist documentation maintenance and are reviewed against deterministic code and tests.
+
 ## Canonical Pages
 - [Executive Dossier](https://allen.tools/): Positioning, 3-pillar competency triad, 4 production systems, Tufte career timeline, and interactive Skill-to-Proof matrix.
 - [Curriculum Vitae (Web)](https://allen.tools/resume): Single-source ATS-safe CV with PDF, 80-column TXT, and JSON Resume downloads.

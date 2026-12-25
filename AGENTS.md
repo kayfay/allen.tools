@@ -22,6 +22,7 @@
 - **Loop State & Catalog:** `.loop/{contract.json, patterns.md, log.md, recommendations_300.md, stitch_exports/}`
 - **Deterministic Guardrails:** `.agents/mcp_config.json`, `.agents/hooks.json`, `.claude/settings.json`, `.agents/hooks/`
 - **Resume Compiler & Parity:** `generate_resume.py`, `read_resume_source.py`
+- **Human-Voice & EditLens Guardrail:** `.agents/skills/human-voice-audit/SKILL.md`, `.loop/score_human_signal.py`
 
 ## 5. Verification & Anti-Scope-Creep Guardrails
 - Always diff changes against `docs/specs/mobile-dossier/tasks.md` before finishing.

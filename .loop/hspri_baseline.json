@@ -1,0 +1,498 @@
+{
+  "colophon_live": true,
+  "site_avg": 56.7,
+  "resume_hspri": 76.1,
+  "pages": {
+    "index.md": {
+      "prose_words": 1542,
+      "em_dash_per_1k": 3.89,
+      "colon_per_1k": 15.56,
+      "parens_per_1k": 27.24,
+      "contractions_per_1k": 0.0,
+      "first_person_per_1k": 2.59,
+      "ai_words_per_1k": 10.38,
+      "top_ai_words": [
+        [
+          "deterministic",
+          14
+        ],
+        [
+          "strictly",
+          1
+        ],
+        [
+          "eliminate",
+          1
+        ]
+      ],
+      "burstiness_cv": 0.63,
+      "code_blocks": 0,
+      "svg_math_canvas": 2,
+      "interactive_demos": 0,
+      "numbers_count": 86,
+      "has_tradeoff": false,
+      "has_eng_log": false,
+      "has_inspection_strip": false,
+      "has_repo_link": false,
+      "privacy_leaks": 0,
+      "authorship_tag": "untagged",
+      "hspri": {
+        "total": 52.5,
+        "band": "High Friction",
+        "p1_voice": 8.5,
+        "p2_proof": 22.0,
+        "p3_provenance": 5.0,
+        "p4_inspect": 17.0
+      },
+      "tier": "B-Prose"
+    },
+    "resume.md": {
+      "prose_words": 750,
+      "em_dash_per_1k": 0.0,
+      "colon_per_1k": 21.33,
+      "parens_per_1k": 30.67,
+      "contractions_per_1k": 0.0,
+      "first_person_per_1k": 0.0,
+      "ai_words_per_1k": 8.0,
+      "top_ai_words": [
+        [
+          "deterministic",
+          6
+        ]
+      ],
+      "burstiness_cv": 0.6,
+      "code_blocks": 0,
+      "svg_math_canvas": 0,
+      "interactive_demos": 0,
+      "numbers_count": 36,
+      "has_tradeoff": false,
+      "has_eng_log": false,
+      "has_inspection_strip": false,
+      "has_repo_link": false,
+      "privacy_leaks": 0,
+      "authorship_tag": "human-drafted",
+      "hspri": {
+        "total": 76.1,
+        "band": "Strong",
+        "p1_voice": 23.1,
+        "p2_proof": 22.0,
+        "p3_provenance": 11.0,
+        "p4_inspect": 20.0
+      },
+      "tier": "A-ATS"
+    },
+    "contact.md": {
+      "prose_words": 706,
+      "em_dash_per_1k": 2.83,
+      "colon_per_1k": 21.25,
+      "parens_per_1k": 22.66,
+      "contractions_per_1k": 0.0,
+      "first_person_per_1k": 1.42,
+      "ai_words_per_1k": 11.33,
+      "top_ai_words": [
+        [
+          "deterministic",
+          6
+        ],
+        [
+          "silent",
+          1
+        ],
+        [
+          "leverage",
+          1
+        ]
+      ],
+      "burstiness_cv": 0.75,
+      "code_blocks": 0,
+      "svg_math_canvas": 0,
+      "interactive_demos": 0,
+      "numbers_count": 24,
+      "has_tradeoff": false,
+      "has_eng_log": false,
+      "has_inspection_strip": false,
+      "has_repo_link": false,
+      "privacy_leaks": 0,
+      "authorship_tag": "untagged",
+      "hspri": {
+        "total": 43.1,
+        "band": "High Friction",
+        "p1_voice": 9.1,
+        "p2_proof": 12.0,
+        "p3_provenance": 5.0,
+        "p4_inspect": 17.0
+      },
+      "tier": "B-Prose"
+    },
+    "writing.md": {
+      "prose_words": 427,
+      "em_dash_per_1k": 7.03,
+      "colon_per_1k": 21.08,
+      "parens_per_1k": 35.13,
+      "contractions_per_1k": 0.0,
+      "first_person_per_1k": 2.34,
+      "ai_words_per_1k": 16.39,
+      "top_ai_words": [
+        [
+          "deterministic",
+          5
+        ],
+        [
+          "strictly",
+          1
+        ],
+        [
+          "eliminates",
+          1
+        ]
+      ],
+      "burstiness_cv": 0.51,
+      "code_blocks": 0,
+      "svg_math_canvas": 0,
+      "interactive_demos": 0,
+      "numbers_count": 30,
+      "has_tradeoff": false,
+      "has_eng_log": false,
+      "has_inspection_strip": false,
+      "has_repo_link": false,
+      "privacy_leaks": 0,
+      "authorship_tag": "untagged",
+      "hspri": {
+        "total": 36.5,
+        "band": "High Friction",
+        "p1_voice": 2.5,
+        "p2_proof": 12.0,
+        "p3_provenance": 5.0,
+        "p4_inspect": 17.0
+      },
+      "tier": "B-Prose"
+    },
+    "projects/careerscout-employer-intelligence.md": {
+      "prose_words": 324,
+      "em_dash_per_1k": 6.17,
+      "colon_per_1k": 21.6,
+      "parens_per_1k": 12.35,
+      "contractions_per_1k": 0.0,
+      "first_person_per_1k": 0.0,
+      "ai_words_per_1k": 12.35,
+      "top_ai_words": [
+        [
+          "deterministic",
+          3
+        ],
+        [
+          "silently",
+          1
+        ]
+      ],
+      "burstiness_cv": 0.7,
+      "code_blocks": 0,
+      "svg_math_canvas": 0,
+      "interactive_demos": 1,
+      "numbers_count": 10,
+      "has_tradeoff": false,
+      "has_eng_log": false,
+      "has_inspection_strip": true,
+      "has_repo_link": false,
+      "privacy_leaks": 0,
+      "authorship_tag": "untagged",
+      "hspri": {
+        "total": 44.2,
+        "band": "High Friction",
+        "p1_voice": 4.7,
+        "p2_proof": 14.5,
+        "p3_provenance": 5.0,
+        "p4_inspect": 20.0
+      },
+      "tier": "C-Project"
+    },
+    "projects/hospitality-pos-intelligence.md": {
+      "prose_words": 617,
+      "em_dash_per_1k": 4.86,
+      "colon_per_1k": 25.93,
+      "parens_per_1k": 21.07,
+      "contractions_per_1k": 0.0,
+      "first_person_per_1k": 1.62,
+      "ai_words_per_1k": 22.69,
+      "top_ai_words": [
+        [
+          "deterministic",
+          10
+        ],
+        [
+          "strictly",
+          2
+        ],
+        [
+          "silent",
+          1
+        ],
+        [
+          "silently",
+          1
+        ]
+      ],
+      "burstiness_cv": 0.86,
+      "code_blocks": 0,
+      "svg_math_canvas": 3,
+      "interactive_demos": 1,
+      "numbers_count": 27,
+      "has_tradeoff": true,
+      "has_eng_log": false,
+      "has_inspection_strip": true,
+      "has_repo_link": false,
+      "privacy_leaks": 0,
+      "authorship_tag": "untagged",
+      "hspri": {
+        "total": 60.5,
+        "band": "Over-Polished",
+        "p1_voice": 0.5,
+        "p2_proof": 30.0,
+        "p3_provenance": 10.0,
+        "p4_inspect": 20.0
+      },
+      "tier": "C-Project"
+    },
+    "projects/jessie-colors-vision-pipeline.md": {
+      "prose_words": 468,
+      "em_dash_per_1k": 2.14,
+      "colon_per_1k": 36.32,
+      "parens_per_1k": 23.5,
+      "contractions_per_1k": 0.0,
+      "first_person_per_1k": 2.14,
+      "ai_words_per_1k": 2.14,
+      "top_ai_words": [
+        [
+          "eliminates",
+          1
+        ]
+      ],
+      "burstiness_cv": 0.72,
+      "code_blocks": 0,
+      "svg_math_canvas": 2,
+      "interactive_demos": 1,
+      "numbers_count": 18,
+      "has_tradeoff": false,
+      "has_eng_log": false,
+      "has_inspection_strip": true,
+      "has_repo_link": true,
+      "privacy_leaks": 0,
+      "authorship_tag": "untagged",
+      "hspri": {
+        "total": 68.8,
+        "band": "Over-Polished",
+        "p1_voice": 14.1,
+        "p2_proof": 29.7,
+        "p3_provenance": 5.0,
+        "p4_inspect": 20.0
+      },
+      "tier": "C-Project"
+    },
+    "projects/openjarvis-agent-harness.md": {
+      "prose_words": 579,
+      "em_dash_per_1k": 3.45,
+      "colon_per_1k": 29.36,
+      "parens_per_1k": 13.82,
+      "contractions_per_1k": 0.0,
+      "first_person_per_1k": 0.0,
+      "ai_words_per_1k": 12.09,
+      "top_ai_words": [
+        [
+          "deterministic",
+          3
+        ],
+        [
+          "silently",
+          2
+        ],
+        [
+          "strictly",
+          1
+        ],
+        [
+          "eliminates",
+          1
+        ]
+      ],
+      "burstiness_cv": 0.77,
+      "code_blocks": 0,
+      "svg_math_canvas": 1,
+      "interactive_demos": 1,
+      "numbers_count": 46,
+      "has_tradeoff": true,
+      "has_eng_log": false,
+      "has_inspection_strip": true,
+      "has_repo_link": true,
+      "privacy_leaks": 0,
+      "authorship_tag": "untagged",
+      "hspri": {
+        "total": 60.8,
+        "band": "Over-Polished",
+        "p1_voice": 5.8,
+        "p2_proof": 25.0,
+        "p3_provenance": 10.0,
+        "p4_inspect": 20.0
+      },
+      "tier": "C-Project"
+    },
+    "writing/cv-monte-carlo-optimization.md": {
+      "prose_words": 300,
+      "em_dash_per_1k": 3.33,
+      "colon_per_1k": 26.67,
+      "parens_per_1k": 56.67,
+      "contractions_per_1k": 0.0,
+      "first_person_per_1k": 3.33,
+      "ai_words_per_1k": 0.0,
+      "top_ai_words": [],
+      "burstiness_cv": 0.37,
+      "code_blocks": 0,
+      "svg_math_canvas": 0,
+      "interactive_demos": 0,
+      "numbers_count": 41,
+      "has_tradeoff": true,
+      "has_eng_log": false,
+      "has_inspection_strip": false,
+      "has_repo_link": false,
+      "privacy_leaks": 0,
+      "authorship_tag": "untagged",
+      "hspri": {
+        "total": 52.0,
+        "band": "High Friction",
+        "p1_voice": 13.0,
+        "p2_proof": 12.0,
+        "p3_provenance": 10.0,
+        "p4_inspect": 17.0
+      },
+      "tier": "B-Prose"
+    },
+    "writing/local-vram-budgeting.md": {
+      "prose_words": 221,
+      "em_dash_per_1k": 0.0,
+      "colon_per_1k": 4.52,
+      "parens_per_1k": 9.05,
+      "contractions_per_1k": 9.05,
+      "first_person_per_1k": 58.82,
+      "ai_words_per_1k": 0.0,
+      "top_ai_words": [],
+      "burstiness_cv": 0.27,
+      "code_blocks": 0,
+      "svg_math_canvas": 0,
+      "interactive_demos": 0,
+      "numbers_count": 11,
+      "has_tradeoff": true,
+      "has_eng_log": false,
+      "has_inspection_strip": false,
+      "has_repo_link": false,
+      "privacy_leaks": 0,
+      "authorship_tag": "human-drafted",
+      "hspri": {
+        "total": 70.2,
+        "band": "Over-Polished",
+        "p1_voice": 30.0,
+        "p2_proof": 7.2,
+        "p3_provenance": 16.0,
+        "p4_inspect": 17.0
+      },
+      "tier": "B-Prose"
+    },
+    "writing/pal-invariants.md": {
+      "prose_words": 210,
+      "em_dash_per_1k": 0.0,
+      "colon_per_1k": 9.52,
+      "parens_per_1k": 4.76,
+      "contractions_per_1k": 14.29,
+      "first_person_per_1k": 28.57,
+      "ai_words_per_1k": 0.0,
+      "top_ai_words": [],
+      "burstiness_cv": 0.54,
+      "code_blocks": 1,
+      "svg_math_canvas": 0,
+      "interactive_demos": 0,
+      "numbers_count": 0,
+      "has_tradeoff": true,
+      "has_eng_log": false,
+      "has_inspection_strip": false,
+      "has_repo_link": false,
+      "privacy_leaks": 0,
+      "authorship_tag": "human-drafted",
+      "hspri": {
+        "total": 68.0,
+        "band": "Over-Polished",
+        "p1_voice": 30.0,
+        "p2_proof": 5.0,
+        "p3_provenance": 16.0,
+        "p4_inspect": 17.0
+      },
+      "tier": "B-Prose"
+    },
+    "writing/sdd-verification-gates.md": {
+      "prose_words": 125,
+      "em_dash_per_1k": 0.0,
+      "colon_per_1k": 32.0,
+      "parens_per_1k": 40.0,
+      "contractions_per_1k": 0.0,
+      "first_person_per_1k": 0.0,
+      "ai_words_per_1k": 24.0,
+      "top_ai_words": [
+        [
+          "deterministic",
+          2
+        ],
+        [
+          "eliminates",
+          1
+        ]
+      ],
+      "burstiness_cv": 0.41,
+      "code_blocks": 0,
+      "svg_math_canvas": 0,
+      "interactive_demos": 0,
+      "numbers_count": 13,
+      "has_tradeoff": false,
+      "has_eng_log": false,
+      "has_inspection_strip": false,
+      "has_repo_link": false,
+      "privacy_leaks": 0,
+      "authorship_tag": "untagged",
+      "hspri": {
+        "total": 40.5,
+        "band": "High Friction",
+        "p1_voice": 10.0,
+        "p2_proof": 8.5,
+        "p3_provenance": 5.0,
+        "p4_inspect": 17.0
+      },
+      "tier": "B-Prose"
+    },
+    "writing/zero-token-telemetry.md": {
+      "prose_words": 228,
+      "em_dash_per_1k": 0.0,
+      "colon_per_1k": 4.39,
+      "parens_per_1k": 0.0,
+      "contractions_per_1k": 13.16,
+      "first_person_per_1k": 43.86,
+      "ai_words_per_1k": 0.0,
+      "top_ai_words": [],
+      "burstiness_cv": 0.48,
+      "code_blocks": 0,
+      "svg_math_canvas": 0,
+      "interactive_demos": 0,
+      "numbers_count": 10,
+      "has_tradeoff": false,
+      "has_eng_log": false,
+      "has_inspection_strip": false,
+      "has_repo_link": false,
+      "privacy_leaks": 0,
+      "authorship_tag": "human-drafted",
+      "hspri": {
+        "total": 64.5,
+        "band": "Over-Polished",
+        "p1_voice": 30.0,
+        "p2_proof": 6.5,
+        "p3_provenance": 11.0,
+        "p4_inspect": 17.0
+      },
+      "tier": "B-Prose"
+    }
+  }
+}
