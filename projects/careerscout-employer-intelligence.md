@@ -13,6 +13,8 @@ prev_url: /projects/jessie-colors-vision-pipeline
 prev_title: Jessie Colors Vision
 next_url: /projects/hospitality-pos-intelligence
 next_title: Hospitality POS/COGS
+repo_url: https://github.com/kayfay/careerscout-core
+repo_label: careerscout-core
 ---
 
 <div class="key-numbers-strip" id="proof-ats-cxs">
@@ -23,9 +25,9 @@ next_title: Hospitality POS/COGS
 </div>
 
 <div class="inspection-strip" aria-label="Public inspection and verification artifacts">
-  <div><span class="ins-k">Visibility</span><span class="ins-v">Sanitized Architecture (Live Target List Private)</span></div>
-  <div><span class="ins-k">Verifiable Proof</span><span class="ins-v">Interactive ATS Tracer &middot; FastAPI Schema Contract</span></div>
-  <div><span class="ins-k">Inspect</span><span class="ins-v"><a href="#demo-scout">Run Live Tracer</a> &middot; Private Repo (Local Only)</span></div>
+  <div><span class="ins-k">Visibility</span><span class="ins-v">Sanitized Core Public (<code>careerscout-core</code>)</span></div>
+  <div><span class="ins-k">Verifiable Proof</span><span class="ins-v">Interactive ATS Tracer &middot; Deterministic Filter Tests</span></div>
+  <div><span class="ins-k">Inspect</span><span class="ins-v"><a href="https://github.com/kayfay/careerscout-core" target="_blank" rel="noopener noreferrer">careerscout-core</a> &middot; <a href="#demo-scout">Run Live Tracer</a></span></div>
 </div>
 
 <figure class="editorial-plate-fig">

@@ -13,6 +13,8 @@ prev_url: /projects/careerscout-employer-intelligence
 prev_title: CareerScout ATS Intelligence
 next_url: /projects/openjarvis-agent-harness
 next_title: OpenJarvis Agent Harness
+repo_url: https://github.com/kayfay/hospitality-pal-benchmark
+repo_label: hospitality-pal-benchmark
 ---
 
 <div class="key-numbers-strip" id="proof-pal-yield">
@@ -23,9 +25,9 @@ next_title: OpenJarvis Agent Harness
 </div>
 
 <div class="inspection-strip" aria-label="Public inspection and verification artifacts">
-  <div><span class="ins-k">Visibility</span><span class="ins-v">Private Client (NDA) &middot; Synthetic Companion Planned</span></div>
-  <div><span class="ins-k">Verifiable Proof</span><span class="ins-v">Interactive PAL Model &middot; MathML &middot; Unit Assertions</span></div>
-  <div><span class="ins-k">Inspect</span><span class="ins-v"><a href="#demo-pos-pal">Run Live Simulator</a> &middot; Private Repo (NDA)</span></div>
+  <div><span class="ins-k">Visibility</span><span class="ins-v">Private Client (NDA) &middot; Synthetic Companion Public</span></div>
+  <div><span class="ins-k">Verifiable Proof</span><span class="ins-v">Interactive PAL Model &middot; MathML &middot; 4/4 Benchmark Tests</span></div>
+  <div><span class="ins-k">Inspect</span><span class="ins-v"><a href="https://github.com/kayfay/hospitality-pal-benchmark" target="_blank" rel="noopener noreferrer">hospitality-pal-benchmark</a> &middot; <a href="#demo-pos-pal">Run Live Simulator</a></span></div>
 </div>
 
 <p class="confidential-note">

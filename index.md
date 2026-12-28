@@ -231,7 +231,7 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
     <div class="case-deep-links">
       <a href="{{ '/projects/hospitality-pos-intelligence' | relative_url }}" class="deep-dive-link">Read Architecture Deep Dive &rarr;</a>
       <a href="{{ '/projects/hospitality-pos-intelligence#demo-pos-pal' | relative_url }}" class="demo-link">Launch Interactive PAL Yield Demo &rarr;</a>
-      <span class="meta-label" style="align-self:center;">Repo: Private (NDA)</span>
+      <a href="https://github.com/kayfay/hospitality-pal-benchmark" target="_blank" rel="noopener noreferrer" class="demo-link">GitHub: hospitality-pal-benchmark &nearr;</a>
     </div>
 
     <details class="arch-diagram">
@@ -380,7 +380,7 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
     <div class="case-deep-links">
       <a href="{{ '/projects/careerscout-employer-intelligence' | relative_url }}" class="deep-dive-link">Read Architecture Deep Dive &rarr;</a>
       <a href="{{ '/projects/careerscout-employer-intelligence#demo-scout' | relative_url }}" class="demo-link">Launch ATS Router Tracer &rarr;</a>
-      <span class="meta-label" style="align-self:center;">Repo: Private (Local Only)</span>
+      <a href="https://github.com/kayfay/careerscout-core" target="_blank" rel="noopener noreferrer" class="demo-link">GitHub: careerscout-core &nearr;</a>
     </div>
 
     <details class="arch-diagram">
