@@ -25,7 +25,7 @@ next_title: Hospitality POS/COGS
 <div class="inspection-strip" aria-label="Public inspection and verification artifacts">
   <div><span class="ins-k">Visibility</span><span class="ins-v">Sanitized Architecture (Live Target List Private)</span></div>
   <div><span class="ins-k">Verifiable Proof</span><span class="ins-v">Interactive ATS Tracer &middot; FastAPI Schema Contract</span></div>
-  <div><span class="ins-k">Inspect</span><span class="ins-v"><a href="#demo-scout">Run Live Tracer</a> &middot; <a href="https://github.com/kayfay" target="_blank" rel="noopener noreferrer">@kayfay</a></span></div>
+  <div><span class="ins-k">Inspect</span><span class="ins-v"><a href="#demo-scout">Run Live Tracer</a> &middot; Private Repo (Local Only)</span></div>
 </div>
 
 <figure class="editorial-plate-fig">

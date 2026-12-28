@@ -13,6 +13,8 @@ prev_url: /projects/openjarvis-agent-harness
 prev_title: OpenJarvis Agent Harness
 next_url: /projects/careerscout-employer-intelligence
 next_title: CareerScout ATS Intelligence
+repo_url: https://github.com/kayfay/cie-lab-vectorizer
+repo_label: cie-lab-vectorizer
 ---
 
 <div class="key-numbers-strip" id="proof-cv-bezier">

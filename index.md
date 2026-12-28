@@ -231,6 +231,7 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
     <div class="case-deep-links">
       <a href="{{ '/projects/hospitality-pos-intelligence' | relative_url }}" class="deep-dive-link">Read Architecture Deep Dive &rarr;</a>
       <a href="{{ '/projects/hospitality-pos-intelligence#demo-pos-pal' | relative_url }}" class="demo-link">Launch Interactive PAL Yield Demo &rarr;</a>
+      <span class="meta-label" style="align-self:center;">Repo: Private (NDA)</span>
     </div>
 
     <details class="arch-diagram">
@@ -281,6 +282,7 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
     <div class="case-deep-links">
       <a href="{{ '/projects/openjarvis-agent-harness' | relative_url }}" class="deep-dive-link">Read Architecture Deep Dive &rarr;</a>
       <a href="{{ '/projects/openjarvis-agent-harness#demo-jarvis' | relative_url }}" class="demo-link">Launch Cooldown Firewall Simulator &rarr;</a>
+      <a href="https://github.com/kayfay/agent-harness-core" target="_blank" rel="noopener noreferrer" class="demo-link">GitHub: agent-harness-core &nearr;</a>
     </div>
 
     <details class="arch-diagram">
@@ -329,6 +331,7 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
     <div class="case-deep-links">
       <a href="{{ '/projects/jessie-colors-vision-pipeline' | relative_url }}" class="deep-dive-link">Read Architecture Deep Dive &rarr;</a>
       <a href="{{ '/projects/jessie-colors-vision-pipeline#demo-jessie' | relative_url }}" class="demo-link">Launch Geometry Canvas Demo &rarr;</a>
+      <a href="https://github.com/kayfay/cie-lab-vectorizer" target="_blank" rel="noopener noreferrer" class="demo-link">GitHub: cie-lab-vectorizer &nearr;</a>
     </div>
 
     <details class="arch-diagram">
@@ -377,6 +380,7 @@ description: Principal Data Scientist, Autonomous Agentic Systems Architect, and
     <div class="case-deep-links">
       <a href="{{ '/projects/careerscout-employer-intelligence' | relative_url }}" class="deep-dive-link">Read Architecture Deep Dive &rarr;</a>
       <a href="{{ '/projects/careerscout-employer-intelligence#demo-scout' | relative_url }}" class="demo-link">Launch ATS Router Tracer &rarr;</a>
+      <span class="meta-label" style="align-self:center;">Repo: Private (Local Only)</span>
     </div>
 
     <details class="arch-diagram">

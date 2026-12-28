@@ -25,7 +25,7 @@ next_title: OpenJarvis Agent Harness
 <div class="inspection-strip" aria-label="Public inspection and verification artifacts">
   <div><span class="ins-k">Visibility</span><span class="ins-v">Private Client (NDA) &middot; Synthetic Companion Planned</span></div>
   <div><span class="ins-k">Verifiable Proof</span><span class="ins-v">Interactive PAL Model &middot; MathML &middot; Unit Assertions</span></div>
-  <div><span class="ins-k">Inspect</span><span class="ins-v"><a href="#demo-pos-pal">Run Live Simulator</a> &middot; <a href="https://github.com/kayfay" target="_blank" rel="noopener noreferrer">@kayfay</a></span></div>
+  <div><span class="ins-k">Inspect</span><span class="ins-v"><a href="#demo-pos-pal">Run Live Simulator</a> &middot; Private Repo (NDA)</span></div>
 </div>
 
 <p class="confidential-note">

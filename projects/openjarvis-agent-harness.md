@@ -13,6 +13,8 @@ prev_url: /projects/hospitality-pos-intelligence
 prev_title: Hospitality POS/COGS
 next_url: /projects/jessie-colors-vision-pipeline
 next_title: Jessie Colors Vision
+repo_url: https://github.com/kayfay/agent-harness-core
+repo_label: agent-harness-core
 ---
 
 <div class="key-numbers-strip" id="proof-zero-token">
